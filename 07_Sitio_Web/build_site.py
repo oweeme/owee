@@ -379,39 +379,43 @@ if PUBLICO:
     NAV = [it for it in NAV if it[0] != "Proyecto"] + [("descargas.html", "Descargas", "gura")]
 
 CSS = r"""
-:root{--bg:#fbfaf7;--surface:#fff;--ink:#1c2430;--ink2:#566170;--rule:#e2dfd7;--accent:#2F6FB0;--accent-ink:#fff;--soft:#eaf1f9;--warn:#a65f00;--ok:#2d7a4b;--owee-size:1.6rem}
-@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#14181e;--surface:#1b2129;--ink:#e8ebef;--ink2:#9aa6b4;--rule:#2b3440;--accent:#6aa8e6;--accent-ink:#0c1620;--soft:#1e2a38;--warn:#e0a24a;--ok:#6ccf93}}
-:root[data-theme=dark]{--bg:#14181e;--surface:#1b2129;--ink:#e8ebef;--ink2:#9aa6b4;--rule:#2b3440;--accent:#6aa8e6;--accent-ink:#0c1620;--soft:#1e2a38;--warn:#e0a24a;--ok:#6ccf93}
+:root{--bg:#f2eee2;--surface:#faf7ee;--ink:#252223;--ink2:#5f5a55;--rule:#d6cfbb;--accent:#3d7a49;--accent-ink:#fff;--soft:#ebe6d6;--elev:#fffdf7;--sel:#9cd5a3;--sel-ink:#0f1d0b;--link:#1d62a0;--coral:#c9412c;--warn:#8f5f00;--ok:#2b7a4b;--radio:12px;--agua:url(estilo/img/agua-claro.jpg);--onda:rgba(255,255,255,.55);--owee-size:1.6rem}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#2d2a2c;--surface:#262325;--ink:#ece6d6;--ink2:#b8b0a1;--rule:#55514f;--accent:#93cf9b;--accent-ink:#0f1d0b;--soft:#353234;--elev:#3d3a3c;--sel:#8cc093;--link:#7cb9f0;--coral:#f58a76;--warn:#e8b65c;--ok:#7bd88f;--agua:url(estilo/img/agua-oscuro.jpg);--onda:rgba(236,230,214,.32)}}
+:root[data-theme=dark]{--bg:#2d2a2c;--surface:#262325;--ink:#ece6d6;--ink2:#b8b0a1;--rule:#55514f;--accent:#93cf9b;--accent-ink:#0f1d0b;--soft:#353234;--elev:#3d3a3c;--sel:#8cc093;--link:#7cb9f0;--coral:#f58a76;--warn:#e8b65c;--ok:#7bd88f;--agua:url(estilo/img/agua-oscuro.jpg);--onda:rgba(236,230,214,.32)}
+@font-face{font-family:Inter;font-weight:400;font-display:swap;src:url(estilo/fonts/Inter-Regular.woff2) format("woff2")}
+@font-face{font-family:Inter;font-weight:600;font-display:swap;src:url(estilo/fonts/Inter-SemiBold.woff2) format("woff2")}
+@font-face{font-family:Inter;font-weight:700;font-display:swap;src:url(estilo/fonts/Inter-Bold.woff2) format("woff2")}
+html{scroll-behavior:smooth}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-a{color:var(--accent)}
-header.top{position:sticky;top:0;z-index:5;background:var(--surface);border-bottom:1px solid var(--rule)}
+body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.65 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--link)}
+header.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 84%,transparent);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid var(--rule)}
 header.top .in{max-width:1100px;margin:0 auto;padding:10px 16px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px}
 .brand{display:flex;align-items:baseline;gap:10px;text-decoration:none;color:var(--ink)}
 .brand .logo{align-self:center;border-radius:50%}.brand b{font-size:1.25rem}html[data-ui=script] .brand .mark{display:none}.seg button .o{font-family:'Owee Sans',sans-serif;font-size:1em;line-height:1}.brand .mark{font-family:'Owee Sans';font-size:1.7rem;color:var(--accent);line-height:1}
 nav{display:flex;flex-wrap:wrap;gap:4px}
 nav a{padding:6px 12px;border-radius:8px;text-decoration:none;color:var(--ink2);font-size:.95rem}
-nav a:hover{background:var(--soft)}nav a[aria-current=page]{background:var(--accent);color:var(--accent-ink)}
+nav a:hover{background:var(--soft)}nav a[aria-current=page]{background:var(--sel);color:var(--sel-ink)}
 main{max-width:1100px;margin:0 auto;padding:24px 16px 64px}
-h1{font-size:2rem;line-height:1.2;margin:.2em 0 .5em}h2{margin:2em 0 .5em;padding-top:.3em;border-top:1px solid var(--rule)}h3{margin:1.6em 0 .4em}
+h1{font-size:2rem;line-height:1.2;margin:.2em 0 .5em}h2{margin:2em 0 .5em;letter-spacing:-.015em}h2::before{content:"";display:inline-block;vertical-align:-.12em;width:.85em;height:.85em;margin-right:.5em;border-radius:50%;background:repeating-radial-gradient(circle,var(--accent) 0 2px,transparent 2px 6px);opacity:.85}h3{margin:1.6em 0 .4em}
 .o{font-family:'Owee Sans',system-ui;font-size:var(--owee-size);line-height:1.5;color:var(--ink)}
-code{font:.9em ui-monospace,"IBM Plex Mono",Menlo,monospace;background:var(--soft);padding:1px 5px;border-radius:5px}
+code{font:.9em ui-monospace,"JetBrains Mono","Fira Code",Menlo,monospace;background:var(--soft);padding:1px 5px;border-radius:5px}
 pre{background:var(--surface);border:1px solid var(--rule);border-radius:10px;padding:12px 14px;overflow:auto;font:.88rem/1.5 ui-monospace,Menlo,monospace}
 blockquote{margin:1em 0;padding:.2em 1em;border-left:4px solid var(--accent);background:var(--soft);border-radius:0 8px 8px 0}
 .tw{overflow-x:auto;margin:1em 0}table{border-collapse:collapse;width:100%;font-size:.95rem}
 th,td{border:1px solid var(--rule);padding:6px 10px;text-align:left;vertical-align:top}th{background:var(--soft)}
 .o{white-space:pre-wrap}td .o{font-size:1.3rem}
-.hero{display:grid;gap:12px;padding:28px 0 8px}.hero .big{font-family:'Owee Sans';font-size:clamp(3rem,10vw,5.5rem);line-height:1.1;color:var(--accent)}
+.hero{display:grid;gap:12px;padding:28px 0 8px}.hero.estanque{background:var(--agua) center/cover no-repeat;border-radius:var(--radio);border:1px solid var(--rule);padding:clamp(14px,4vw,40px);place-items:center;position:relative;overflow:hidden}.hero.estanque .ventana{max-width:640px;text-align:center;padding:22px 24px;background:color-mix(in srgb,var(--surface) 84%,transparent);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px);position:relative;z-index:1}.hero.estanque h1{letter-spacing:-.02em;margin:.2em 0}.anillo{position:absolute;width:190px;height:190px;border-radius:50%;border:1px solid var(--onda);opacity:0;animation:onda 9s ease-out infinite;pointer-events:none}.anillo::after{content:"";position:absolute;inset:22px;border-radius:50%;border:1px solid var(--onda)}.anillo:nth-of-type(1){left:4%;top:6%}.anillo:nth-of-type(2){right:5%;top:30%;animation-delay:3s;width:230px;height:230px}.anillo:nth-of-type(3){left:34%;bottom:2%;animation-delay:6s;width:160px;height:160px}@keyframes onda{0%{transform:scale(.35);opacity:0}15%{opacity:1}100%{transform:scale(1.25);opacity:0}}@media(prefers-reduced-motion:reduce){.anillo{animation:none;opacity:.7;transform:scale(.8)}}.hero .big{font-family:'Owee Sans';font-size:clamp(3rem,10vw,5.5rem);line-height:1.1;color:var(--accent)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px;margin:18px 0}
-.card{background:var(--surface);border:1px solid var(--rule);border-radius:12px;padding:16px;text-decoration:none;color:var(--ink);display:block}
+.card,.ventana{position:relative;background:var(--surface);border:1px solid var(--rule);border-radius:var(--radio);padding:16px;text-decoration:none;color:var(--ink);display:block}
 a.card:hover{border-color:var(--accent)}.card h3{margin:0 0 .3em;border:0}.card p{margin:.2em 0;color:var(--ink2);font-size:.93rem}
-.chip{display:inline-block;font-size:.72rem;letter-spacing:.04em;border-radius:99px;padding:1px 9px;background:var(--soft);color:var(--ink2);margin-right:4px}
+.card::after,.ventana::after{content:"";position:absolute;inset:3px;border:1px solid color-mix(in srgb,var(--rule) 45%,transparent);border-radius:calc(var(--radio) - 3px);pointer-events:none}.chip{display:inline-block;font-size:.72rem;letter-spacing:.04em;border-radius:99px;padding:1px 9px;background:var(--soft);color:var(--ink2);margin-right:4px}
 .chip.prov{background:transparent;border:1px solid var(--warn);color:var(--warn)}.chip.st{border:1px solid var(--ok);background:transparent;color:var(--ok)}
 .stats{display:flex;flex-wrap:wrap;gap:12px;margin:16px 0}.stats div{background:var(--surface);border:1px solid var(--rule);border-radius:12px;padding:10px 16px}.stats b{font-size:1.5rem;display:block}
 .controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:16px 0}
 .controls input[type=search],.controls select{font:inherit;padding:8px 12px;border:1px solid var(--rule);border-radius:8px;background:var(--surface);color:var(--ink)}
 .controls input[type=search]{flex:1 1 220px;min-width:0}
-.seg{display:inline-flex;border:1px solid var(--rule);border-radius:8px;overflow:hidden}.seg button{font:inherit;font-size:.9rem;border:0;background:var(--surface);color:var(--ink);padding:7px 12px;cursor:pointer}.seg button[aria-pressed=true]{background:var(--accent);color:var(--accent-ink)}
+.seg{display:inline-flex;border:1px solid var(--rule);border-radius:999px;overflow:hidden}.seg button{font:inherit;font-size:.9rem;border:0;background:var(--surface);color:var(--ink);padding:7px 12px;cursor:pointer}.seg button[aria-pressed=true]{background:var(--sel);color:var(--sel-ink)}
 .entry{background:var(--surface);border:1px solid var(--rule);border-radius:12px;padding:12px 14px;display:grid;grid-template-columns:auto 1fr;gap:4px 14px;align-items:center;scroll-margin-top:80px}
 .entry:target{border-color:var(--accent);box-shadow:0 0 0 3px var(--soft)}
 .entry{align-content:center}.entry .g{grid-row:1/5;font-size:2.4rem;min-width:3.2rem;text-align:center}
@@ -435,7 +439,7 @@ footer{max-width:1100px;margin:0 auto;padding:0 16px 40px;color:var(--ink2);font
 .n .o{font-size:1.2em;line-height:1}.n{white-space:nowrap}
 .nx{display:inline-flex;flex-wrap:wrap;align-items:baseline;gap:2px 14px}.nx .rd{display:inline-flex;flex-direction:column;line-height:1.25}.nx .rd .o{font-size:1.25rem}.nx .rd small{color:var(--ink2);font-size:.78rem}
 .dd{position:relative}.dd summary{list-style:none;cursor:pointer;padding:6px 12px;border-radius:8px;color:var(--ink2);font-size:.95rem}.dd summary::-webkit-details-marker{display:none}
-.dd summary:hover,.dd[open] summary{background:var(--soft)}.dd[data-on] summary{background:var(--accent);color:var(--accent-ink)}
+.dd summary:hover,.dd[open] summary{background:var(--soft)}.dd[data-on] summary{background:var(--sel);color:var(--sel-ink)}
 .dd .dm{position:absolute;top:100%;left:0;z-index:9;min-width:220px;background:var(--surface);border:1px solid var(--rule);border-radius:10px;padding:6px;display:flex;flex-direction:column;box-shadow:0 6px 20px rgba(0,0,0,.12)}
 .dd .dm a{white-space:nowrap}
 .say{cursor:pointer;border-bottom:1px dotted var(--accent)}.say:hover{background:var(--soft)}.playbtn{border:1px solid var(--rule);background:var(--surface);color:var(--accent);border-radius:50%;width:1.9rem;height:1.9rem;cursor:pointer;font-size:.7rem;margin-left:10px;vertical-align:middle;line-height:1}.playbtn:hover{background:var(--soft)}
@@ -460,7 +464,7 @@ html[data-ui=script] main p,html[data-ui=script] main li{line-height:1.9}
 .cp .mod{background:var(--soft)}.cp .o{font-size:2rem;line-height:1.1}.cp small{color:var(--ink2);font-size:.75rem}.cp .calco{color:#c9ced6}
 .lineas{margin:8px 0 14px}.lineas div{height:2.4rem;border-bottom:1px dashed #9aa6b4}
 .pb{break-before:page;height:0}
-.cover{min-height:250mm;display:flex;flex-direction:column;justify-content:center;gap:5mm;break-after:page}.cover .o{font-size:5rem;color:#2F6FB0;line-height:1.1}
+.cover{min-height:250mm;display:flex;flex-direction:column;justify-content:center;gap:5mm;break-after:page}.cover .o{font-size:5rem;color:#3d7a49;line-height:1.1}
 .cover h1{font-size:2.4rem;margin:0}.cover .sub{font-size:1.15rem;color:var(--ink2);margin:0}.cover .meta{color:var(--ink2);font-size:.95rem;border-top:1px solid var(--rule);padding-top:4mm}
 table.dic td{padding:1px 6px;vertical-align:middle}table.dic td .o{font-size:1.6rem;line-height:1.2}table.dic td:first-child{width:5.5rem;text-align:center}table.dic tr{break-inside:avoid}
 .idx{columns:2;column-gap:10mm;font-size:.9rem}.idx p{margin:0 0 2px;break-inside:avoid}
@@ -592,7 +596,7 @@ def page(fname, title, body, active=None, extra_head="", body_attrs="", chrome=T
         return f'<a href="{it[0]}"{" aria-current=page" if it[0] == active else ""}>{lab(it[1], it[2] if len(it) > 2 else None)}</a>'
     nav = "".join(navitem(it) for it in NAV)
     top = (f'<header class="top"><div class="in"><a class="brand" href="index.html"><img class="logo" src="assets/owee-logo.png" alt="" width="36" height="36"><span class="mark o" data-o="Ouee">Ouee</span><b data-ow="Ouee">Owee</b></a>'
-           f'<nav>{nav}</nav><span class="seg uimode noprint" role="group" aria-label="Idioma de la interfaz"><button data-ui="es" aria-pressed="true">ES</button><button data-ui="owee">Owee</button><button data-ui="script" class="o" title="Owee Script" aria-label="Owee Script"><span class="o" data-o="beka">beka</span></button></span><button id="theme" class="noprint" style="font:inherit;border:1px solid var(--rule);background:var(--surface);color:var(--ink);border-radius:8px;padding:5px 10px;cursor:pointer" aria-label="Cambiar tema">◐</button></div></header>') if chrome else ""
+           f'<nav>{nav}</nav><span class="seg uimode noprint" role="group" aria-label="Idioma de la interfaz"><button data-ui="es" aria-pressed="true">ES</button><button data-ui="owee">Owee</button><button data-ui="script" class="o" title="Owee Script" aria-label="Owee Script"><span class="o" data-o="beka">beka</span></button></span><button id="theme" class="noprint" style="font:inherit;border:1px solid var(--rule);background:var(--surface);color:var(--ink);border-radius:999px;padding:5px 12px;cursor:pointer" aria-label="Cambiar tema">◐</button></div></header>') if chrome else ""
     foot = f'<footer><p>Owee · sitio generado desde el Registro Maestro y el Diccionario Base · Owee Script/Sans {VERSION}. La romanización es la forma oficial; los glifos requieren la fuente Owee (incluida en esta página). Licencias: texto y datos CC BY-SA 4.0 · fuentes SIL OFL 1.1 · código MIT.</p></footer>' if chrome else ""
     doc = f"""<!doctype html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -624,10 +628,10 @@ def build_index(stats):
     else:
         proy_href, proy_t, proy_p = "estado.html", "Proyecto", "Estado, pendientes, plan de ampliación, integración con Linux y la web, descargas."
     body = f"""
-<div class="hero"><img src="assets/owee-logo-512.png" alt="Logo de Owee: un koi y la palabra ouee en Owee Script" width="168" height="168" style="border-radius:50%"><div class="big o" data-o="Ouee suma">Ouee suma</div>
+<div class="hero estanque"><i class="anillo"></i><i class="anillo"></i><i class="anillo"></i><div class="ventana"><img src="assets/owee-logo-512.png" alt="Logo de Owee: un koi y la palabra ouee en Owee Script" width="168" height="168" style="border-radius:50%"><div class="big o" data-o="Ouee suma">Ouee suma</div>
 <h1>Owee — aprende un idioma construido, fácil y completo</h1>
 <p>4 vocales, 14 consonantes, 60 sílabas, gramática sin género ni conjugaciones y una escritura propia donde <strong>1 sílaba = 1 bloque</strong>.
-Empieza aquí: sumérgete en el idioma con glifos, romanización, pronunciación y traducción en cada frase.</p></div>
+Empieza aquí: sumérgete en el idioma con glifos, romanización, pronunciación y traducción en cada frase.</p></div></div>
 {frases_html()}
 <h2>Tu ruta de aprendizaje</h2>
 <div class="ruta">
@@ -1332,6 +1336,7 @@ def main():
     for f in (GM / "package/fonts").iterdir(): shutil.copy2(f, OUT / "assets/fonts" / f.name)
     for n in ("owee.css", "owee.js", "owee-glyph-map.json"): shutil.copy2(GM / "package" / n, OUT / "assets" / n)
     shutil.copytree(GM / "web", OUT / "pad")
+    shutil.copytree(Path(__file__).resolve().parent / "estilo", OUT / "estilo")
     shutil.copy2(ROOT / "06_Logo/owee-logo-128.png", OUT / "assets" / "owee-logo.png")
     shutil.copy2(ROOT / "06_Logo/owee-logo-512.png", OUT / "assets" / "owee-logo-512.png")
     lit_html, lit_toc, poems = md(LIT.read_text(encoding="utf8"))
