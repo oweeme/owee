@@ -1,0 +1,143 @@
+{
+ "regla": "Cada letra suena como en español; nada de sonidos del inglés.",
+ "acento": "primera sílaba de cada palabra o elemento de un compuesto",
+ "estructura": "solo V o CV; sin consonantes finales ni grupos",
+ "r": "simple /ɾ/ (no existe rr)",
+ "g": "siempre /ɡ/",
+ "s": "siempre sorda /s/",
+ "vocales_largas": "aa ee oo uu = doble duración, misma calidad",
+ "silabas": {
+  "a": "a",
+  "e": "e",
+  "o": "o",
+  "u": "u",
+  "pa": "pa",
+  "pe": "pe",
+  "po": "po",
+  "pu": "pu",
+  "ba": "ba",
+  "be": "be",
+  "bo": "bo",
+  "bu": "bu",
+  "ta": "ta",
+  "te": "te",
+  "to": "to",
+  "tu": "tu",
+  "da": "da",
+  "de": "de",
+  "do": "do",
+  "du": "du",
+  "ka": "ka",
+  "ke": "ke",
+  "ko": "ko",
+  "ku": "ku",
+  "ga": "ɡa",
+  "ge": "ɡe",
+  "go": "ɡo",
+  "gu": "ɡu",
+  "fa": "fa",
+  "fe": "fe",
+  "fo": "fo",
+  "fu": "fu",
+  "sa": "sa",
+  "se": "se",
+  "so": "so",
+  "su": "su",
+  "ma": "ma",
+  "me": "me",
+  "mo": "mo",
+  "mu": "mu",
+  "na": "na",
+  "ne": "ne",
+  "no": "no",
+  "nu": "nu",
+  "la": "la",
+  "le": "le",
+  "lo": "lo",
+  "lu": "lu",
+  "ra": "ɾa",
+  "re": "ɾe",
+  "ro": "ɾo",
+  "ru": "ɾu",
+  "sha": "ʃa",
+  "she": "ʃe",
+  "sho": "ʃo",
+  "shu": "ʃu",
+  "cha": "tʃa",
+  "che": "tʃe",
+  "cho": "tʃo",
+  "chu": "tʃu"
+ },
+ "alofonos_aceptados": {
+  "p": [
+   "p"
+  ],
+  "b": [
+   "b",
+   "v",
+   "β"
+  ],
+  "t": [
+   "t",
+   "t̪"
+  ],
+  "d": [
+   "d",
+   "d̪",
+   "ð"
+  ],
+  "k": [
+   "k"
+  ],
+  "ɡ": [
+   "g",
+   "ɡ",
+   "ɣ"
+  ],
+  "f": [
+   "f"
+  ],
+  "s": [
+   "s"
+  ],
+  "m": [
+   "m"
+  ],
+  "n": [
+   "n",
+   "ŋ"
+  ],
+  "l": [
+   "l"
+  ],
+  "ɾ": [
+   "r",
+   "ɾ"
+  ],
+  "ʃ": [
+   "ʃ"
+  ],
+  "tʃ": [
+   "tʃ",
+   "t͡ʃ",
+   "ʧ"
+  ],
+  "a": [
+   "a",
+   "ä",
+   "ɑ"
+  ],
+  "e": [
+   "e",
+   "ɛ"
+  ],
+  "o": [
+   "o",
+   "ɔ"
+  ],
+  "u": [
+   "u",
+   "ʊ"
+  ]
+ }
+}

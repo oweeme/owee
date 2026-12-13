@@ -1,0 +1,135 @@
+owee	espanol	ingles	contexto	seccion
+# Lote 24 (propuesta): informática y sistema, vocabulario atómico más usado en menús, ajustes y consola. Solo compuestos de raíces existentes.
+# Las frases («archivo oculto», «modo oscuro», «barra de progreso») NO son palabras nuevas: se forman con espacio (concepto + modificador).
+luma-no	oculto (no percibido)	hidden	Interfaz	Estados
+dure-po	temporal (de poca duración)	temporary	Sistema	Estados
+saro-pase	público (de la comunidad)	public	Seguridad	Estados
+maku-dare	manual (hecho a mano)	manual	Interfaz	Estados
+galo-mado	servicio (proceso que ayuda)	service	Sistema	Procesos
+mado-palo	módulo (parte del programa)	module	Programación	Programación
+sena-pema	señal (signo que se envía)	signal	Sistema	Procesos
+fese-loka	borde (línea del límite)	border	Interfaz	Diseño
+fese-sapa	margen (espacio del límite)	margin	Interfaz	Diseño
+dore-mode	formato (manera de la forma)	format	Edición	Edición
+beka-palo	letra (signo de escritura; carácter de texto)	letter / character	Edición	Edición
+gade-seta	perfil (conjunto de identidad)	profile	Interfaz	Cuentas
+kasu-reda	efecto (resultado de una causa)	effect	Interfaz	Diseño
+beka-kema	documento (objeto de escritura)	document	Edición	Edición
+tabe-sora	capa (superficies en secuencia)	layer	Interfaz	Diseño
+luma-dore	vista (forma de percibir)	view	Interfaz	Interfaz
+lobe-dore	máscara (cubierta con forma)	mask	Interfaz	Diseño
+salo-sora	degradado (secuencia de luz)	gradient	Interfaz	Diseño
+mude-dare	relleno / rellenar (hacer lleno)	fill	Interfaz	Diseño
+loka-beka	trazo (línea de escritura)	stroke	Interfaz	Diseño
+loka-kade	pincel (usar la línea)	brush	Interfaz	Diseño
+dore-sora	patrón (formas en secuencia)	pattern	Interfaz	Diseño
+lobe-lafe	opacidad (cualidad de cubrir)	opacity	Interfaz	Diseño
+salo-bure	transparencia (luz abierta)	transparency	Interfaz	Diseño
+pota-salo	píxel (punto de luz)	pixel	Multimedia	Multimedia
+salo-lafe-feke	paleta (herramienta de colores)	palette	Interfaz	Diseño
+kose-sena	clave (signo de cierre)	key (cryptographic)	Seguridad	Seguridad
+nado-dese	autorización (decisión de acceso)	authorization	Seguridad	Seguridad
+fadu-po	vulnerabilidad (poca seguridad)	vulnerability	Seguridad	Seguridad
+bosa-faro	ataque (rotura con fuerza)	attack	Seguridad	Seguridad
+saku-pu	amenaza (peligro futuro)	threat	Seguridad	Seguridad
+ba-nara	intruso (persona de fuera)	intruder	Seguridad	Seguridad
+gu-mado	demonio (proceso de fondo)	daemon	Sistema	Procesos
+tera-daro	tarea programada (trabajo del tiempo)	scheduled task	Sistema	Procesos
+sule-pa	hibernar (dormir más)	hibernate	Sistema	Sistema
+rude-mado	parche (reparación de programa)	patch	Sistema	Sistema
+nate-kore	zona horaria (lugar de la hora)	time zone	Sistema	Sistema
+rude-kelo	mantenimiento (reparación cíclica)	maintenance	Sistema	Sistema
+meka-dore	máquina virtual (máquina hecha de programa)	virtual machine	Sistema	Sistema
+kopa-dore	extensión de archivo (forma del contenedor)	file extension	Archivos	Archivos
+mena-palo	partición (parte de la memoria)	partition	Archivos	Archivos
+nado-fena	montar (poner el acceso)	mount	Archivos	Archivos
+nado-gune	desmontar (fin del acceso)	unmount	Archivos	Archivos
+dore-fena	formatear (poner forma)	format (a disk)	Archivos	Archivos
+doke-gade	metadatos (datos de la identidad)	metadata	Archivos	Archivos
+tera-gogu	instantánea (fotografía del tiempo)	snapshot	Archivos	Archivos
+fese-bema	cuota (límite de cantidad)	quota	Archivos	Archivos
+funa-doke	parámetro / argumento (datos de la función)	parameter / argument	Programación	Consola
+tora-fena	redirigir (poner dirección)	redirect	Consola	Consola
+sena-gade	alias (signo de identidad)	alias	Consola	Consola
+meka-mude	autocompletar (la máquina llena)	autocomplete	Consola	Consola
+fela-beka	documentación (escritura que enseña; manual de instrucciones)	documentation	Consola	Consola
+delo-ba	extraer / expulsar (tomar hacia fuera)	extract / eject	Consola	Consola
+kelo-fena	repetir / iterar (poner en ciclo)	repeat / iterate	Programación	Consola
+fese-dure	tiempo límite (límite de duración)	timeout	Consola	Consola
+rela-no	desconectado (sin unión)	disconnected	Red	Estados
+rela-mora	conectado (la unión existe)	connected	Red	Estados
+nado-tare	disponible (acceso real)	available	Interfaz	Estados
+moke-tare	obligatorio (necesidad real)	required	Interfaz	Estados
+moke-no	opcional (sin necesidad)	optional	Interfaz	Estados
+fese-dare	completar (hacer completo)	complete	Interfaz	Estados
+pado-lare	básico (saber de comienzo)	basic	Interfaz	Estados
+dure-kose	pausar / pausa (cerrar la duración)	pause	Multimedia	Multimedia
+duma-pado	reproducir (iniciar el movimiento)	play	Multimedia	Multimedia
+mena-gura	grabar (recibir en la memoria)	record	Multimedia	Multimedia
+feke-seta	barra de herramientas (conjunto de herramientas)	toolbar	Interfaz	Interfaz
+daro-seta	barra de tareas (conjunto de tareas)	taskbar	Interfaz	Interfaz
+dure-loka	barra de progreso (línea de duración)	progress bar	Interfaz	Interfaz
+tabe-kopa	panel (superficie contenedora)	panel	Interfaz	Interfaz
+beka-pose	cursor de texto (posición de escritura)	text cursor	Interfaz	Interfaz
+du-tada	doble clic (dos toques)	double click	Interfaz	Interfaz
+le-dare	acercar (hacer cerca)	zoom in	Interfaz	Interfaz
+lu-dare	alejar (hacer lejos)	zoom out	Interfaz	Interfaz
+kare-kopa	casilla de verificación (contenedor de lo correcto)	checkbox	Interfaz	Interfaz
+kera-meka	buscador (máquina de buscar)	search engine	Interfaz	Interfaz
+lena-seta	favoritos (conjunto de lo agradable)	favorites	Interfaz	Interfaz
+maku-tada	tecla (contacto de mano)	key (keyboard)	Interfaz	Interfaz
+beka-gore-pa	mayúscula (escritura grande)	uppercase	Interfaz	Interfaz
+beka-gore-po	minúscula (escritura pequeña)	lowercase	Interfaz	Interfaz
+pota-bema	resolución (cantidad de puntos)	resolution	Interfaz	Interfaz
+nado-lafe	accesibilidad (calidad del acceso)	accessibility	Interfaz	Interfaz
+dore-duma	animación (movimiento de formas)	animation	Interfaz	Interfaz
+gore-pa-feke	lupa (herramienta de ampliar)	magnifier	Interfaz	Interfaz
+mado-lodu	intérprete (proceso de lectura)	interpreter	Programación	Programación
+bomo-feke	depurador (herramienta del bug)	debugger	Programación	Programación
+cho-be-seta	byte (conjunto de bits)	byte	Programación	Programación
+mado-sena	operador (signo de cálculo)	operator	Programación	Programación
+bado-pema	asignación (poner un valor)	assignment	Programación	Programación
+lafe-pa-dare	optimizar (hacer mejor)	optimize	Programación	Programación
+moke-rela	dependencia (unión por necesidad)	dependency	Programación	Programación
+mado-dare-pode	ejecutable (programa que puede ejecutarse)	executable	Programación	Programación
+fena-feke	instalador (herramienta de poner)	installer	Programación	Paquetes
+mado-kema	paquete de programa (objeto de programa)	software package	Programación	Paquetes
+pa-mado	complemento (más programa)	add-on	Programación	Paquetes
+reka-dure	latencia (duración de la comunicación)	latency	Red	Red
+sora-reka	transmitir / transmisión (comunicación en movimiento)	stream / transmission	Red	Red
+gura-kopa	bandeja de entrada (contenedor de lo recibido)	inbox	Red	Correo
+pema-kopa	bandeja de salida (contenedor de lo enviado)	outbox	Red	Correo
+reka-dabo	correo no deseado (comunicación sucia)	spam	Red	Correo
+doke-duma	transferencia de datos (movimiento de datos)	data transfer	Red	Red
+doma-tabe	placa base (superficie del centro)	motherboard	Hardware	Hardware
+salo-gura-meka	escáner (máquina que recibe luz)	scanner	Hardware	Hardware
+salo-pema-meka	proyector (máquina que da luz)	projector	Hardware	Hardware
+futege-feke	mando de juego (herramienta del juego)	game controller	Hardware	Hardware
+ba-meka	periférico (máquina de fuera)	peripheral	Hardware	Hardware
+fedo-sora	suscripción (pagos en secuencia)	subscription	Web	Web
+saro-tabe	foro (superficie de la comunidad)	forum	Web	Web
+mena-pose	marcador (posición en la memoria)	bookmark	Web	Web
+tora-duma	tendencia (dirección del movimiento)	trend	Web	Web
+mado-tabe	plataforma (superficie de programa)	platform	Web	Web
+dune-sena	emoji (signo del sentir)	emoji	Multimedia	Multimedia
+sone-sora	pista de audio (secuencia de sonido)	audio track	Multimedia	Multimedia
+paku-fena	enfocar (poner atención)	focus	Multimedia	Multimedia
+reka-lodu	subtítulos (lectura de lo dicho)	subtitles	Multimedia	Multimedia
+dore-lare	modelo (forma del saber)	model	IA	IA
+meka-galo	asistente virtual (máquina que ayuda)	virtual assistant	IA	IA
+lare-gade	reconocimiento (conocer la identidad)	recognition	IA	IA
+lare-pu	predicción (saber del futuro)	prediction	IA	IA
+fena-seta	clasificar / clasificación (poner en conjuntos)	classify / classification	IA	IA
+reka-galo	sugerencia (comunicación de ayuda)	suggestion	IA	IA
+maku-reka	gesto (comunicación de mano)	gesture	Móviles	Móviles
+tada-duma	deslizar (contacto en movimiento)	swipe	Móviles	Móviles
+kelo-duma	vibración / vibrar (ciclo de movimiento)	vibration	Móviles	Móviles
+shuse-sone	tono de llamada (sonido de llamada)	ringtone	Móviles	Móviles
+shuse-gura	contestar (recibir la llamada)	answer (a call)	Móviles	Móviles
+gura-no	rechazar (no recibir)	reject	Móviles	Móviles
+paku-mede	monitoreo (medir la atención)	monitoring	Servidores	Administración
+mede-doke	métrica (datos medidos)	metric	Servidores	Administración
+ka-doke	consulta (pregunta de datos)	query	Datos	Datos
+fese-sena	separador (signo del límite)	separator	Datos	Datos
+kare-dare	ajustar / ajuste (hacer correcto)	adjust	Interfaz	Interfaz
+paku-no	ignorar (sin atención)	ignore	Interfaz	Interfaz

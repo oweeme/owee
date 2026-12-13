@@ -557,7 +557,7 @@ bore = negro
 fale = blanco
 ```
 
-`kulo` y `kale` requieren todavía prueba auditiva final.
+`kulo` y `kale` quedaron estables (§111).
 
 ## 29. Familia
 
@@ -567,7 +567,7 @@ naku = descendiente / hijo
 sare = hermano/a
 ```
 
-`sare` es el candidato actual.
+`sare` quedó estable (§111).
 
 ## 30. Sociedad
 
@@ -1763,3 +1763,10 @@ El sitio tiene ahora **228 textos en Owee** (`07_Sitio_Web/ui_owee*.tsv`, valida
 - **Interfaz en Owee Script:** los glifos ocupan menos de la mitad de la caja de la letra; en el modo Script del sitio se escalan respecto del texto que reemplazan (×2,2 en párrafos, ×1,9 en menú y títulos) para leerse tan grandes como el español.
 - **Portafolio de maestros (requisito previo):** artículo en el blog de oweeme.com escrito **solo en Owee** (romano, Owee Script o ambos, sin traducción) sobre lo aprendido, la experiencia y su aplicación —300 palabras para maestro infantil, 600 para adultos, 800 para examinador— y un video en YouTube enseñando o hablando en Owee. Los enlaces se publican en el registro de certificados.
 - **Propuestas por correo (2026-10-25):** las palabras nuevas y las solicitudes de examen se envían a hector@oweeme.com (asuntos «Idioma Owee: nueva palabra» e «Idioma Owee: examen de nivel»); la página «Crear palabras» prepara el correo con la palabra, su significado, sus partes y cómo la usaría quien la propone.
+
+## §111 — Lote 24 de informática y cierre de provisionales (2026-12-13)
+
+- **Lote 24 (informática/SO):** 132 compuestos nuevos y 24 glosas ampliadas, sin raíces nuevas; analizador `02_Diccionario/datos/analizar_it.py` (fonología, partes, choques, vecinos acústicos) y medidores de cobertura `cobertura_it.py` y `escritorio/cobertura_interfaz.py` (palabras reales de 521 programas: 49 % → 57 %).
+- **Contexto en la interfaz:** el glosario lleva columna `contexto` (gettext `msgctxt`); «Mouse» sin contexto es el dispositivo y con contexto «animal» es `batupu`.
+- **Provisionales cerrados:** `mene`, `tune`, `rane`, `sare`, `lafe`, `kulo`, `kale` pasan a ESTABLE. Ninguno choca con otra forma (revisión de vecinos y de glosas) y el reconocedor fonético oyó `kulo` y `kale` con puntaje 1.00. `lafe` queda como «calidad / valoración» (neutro); lo positivo es `lafe-pa`.
+- **Audio:** voz femenina neutra (es_MX-claude-high, mejor de 6 tomas por forma, verificada con reconocedor de fonemas); reemplaza la voz masculina anterior. Herramientas en `03_Material_Ensenanza/Pronunciacion/herramientas/` (`generar_audio_verificado.py`, `narrar.py` para poemas y relatos).

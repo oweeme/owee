@@ -50,7 +50,7 @@ def glosario():
     g = {}
     for l in (aqui.parent / "datos/ui_glosario.tsv").read_text(encoding="utf8").splitlines()[1:]:
         c = l.split("\t")
-        if len(c) >= 3 and c[0] and c[2]: g[norm(c[0])] = c[2]
+        if len(c) >= 3 and c[0] and c[2] and not (len(c) > 4 and c[4].strip()): g[norm(c[0])] = c[2]   # los sentidos con contexto no son el sentido por defecto
     return g
 
 def acelerador(original, owee):

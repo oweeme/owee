@@ -1058,5 +1058,10 @@
   "es": "Bicicleta",
   "owee": "kalu-meka",
   "script": ""
+ },
+ "animal|Mouse": {
+  "es": "Ratón (animal)",
+  "owee": "batupu",
+  "script": ""
  }
 }

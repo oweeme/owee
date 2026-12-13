@@ -17,7 +17,8 @@ from owee_script import to_script
 def main(entrada, salida, script):
     gl = {}
     for l in (aqui.parent / "datos/ui_glosario.tsv").read_text(encoding="utf8").splitlines()[1:]:
-        en, es, owee, *_ = l.split("\t") + [""]
+        en, es, owee, nota, ctx, *_ = l.split("\t") + ["", ""]
+        if ctx.strip(): continue   # sentidos con contexto: no son el sentido por defecto
         gl[en.strip().rstrip(".…")] = to_script(owee) if script else owee
     arbol = ET.parse(entrada); raiz = arbol.getroot()
     raiz.set("language", "qow")

@@ -24,9 +24,9 @@ so	so	relación	sin	ESTABLE	Gramática y operadores
 pa	pa	operador escalar	más / incremento	ESTABLE	Gramática y operadores
 po	po	operador escalar	menos / reducción	ESTABLE	Gramática y operadores
 se	se	operador lógico	igualdad / similitud	ESTABLE	Gramática y operadores
-mene	me-ne	pronombre	nosotros	PROVISIONAL	Gramática y operadores
-tune	tu-ne	pronombre	ustedes	PROVISIONAL	Gramática y operadores
-rane	ra-ne	pronombre	ellos / ellas	PROVISIONAL	Gramática y operadores
+mene	me-ne	pronombre	nosotros	ESTABLE	Gramática y operadores
+tune	tu-ne	pronombre	ustedes	ESTABLE	Gramática y operadores
+rane	ra-ne	pronombre	ellos / ellas	ESTABLE	Gramática y operadores
 nara	na-ra	sustantivo conceptual	persona / individuo	ESTABLE	Conceptos fundamentales
 suma	su-ma	sustantivo conceptual	vida	ESTABLE	Conceptos fundamentales
 gora	go-ra	sustantivo conceptual	mundo / entorno	ESTABLE	Conceptos fundamentales
@@ -99,7 +99,7 @@ mela	me-la	concepto	familia	ESTABLE	Personas, familia y sociedad
 reme	re-me	concepto	amistad	ESTABLE	Personas, familia y sociedad
 pade	pa-de	relación	progenitor / padre-madre	ESTABLE	Personas, familia y sociedad
 naku	na-ku	relación	descendiente / hijo-a	ESTABLE	Personas, familia y sociedad
-sare	sa-re	relación	hermano-a	PROVISIONAL	Personas, familia y sociedad
+sare	sa-re	relación	hermano-a	ESTABLE	Personas, familia y sociedad
 saro	sa-ro	concepto	comunidad	ESTABLE	Personas, familia y sociedad
 bade	ba-de	concepto	autoridad	ESTABLE	Personas, familia y sociedad
 foma	fo-ma	concepto	regla	ESTABLE	Personas, familia y sociedad
@@ -125,7 +125,7 @@ lobe	lo-be	concepto	cubierta / techo	ESTABLE	Hogar y necesidades
 feke	fe-ke	concepto	herramienta	ESTABLE	Hogar y necesidades
 nado	na-do	concepto	acceso / paso	ESTABLE	Hogar y necesidades
 gore	go-re	escala	tamaño	ESTABLE	Cualidades y escalas
-lafe	la-fe	escala	calidad / valoración	PROVISIONAL	Cualidades y escalas
+lafe	la-fe	escala	calidad / valoración	ESTABLE	Cualidades y escalas
 sape	sa-pe	escala	velocidad	ESTABLE	Cualidades y escalas
 dema	de-ma	escala	dificultad	ESTABLE	Cualidades y escalas
 kare	ka-re	escala	corrección	ESTABLE	Cualidades y escalas
@@ -136,8 +136,8 @@ gule	gu-le	cualidad	viejo	ESTABLE	Cualidades y escalas
 fese	fe-se	concepto	límite / completitud	ESTABLE	Cualidades y escalas
 rale	ra-le	color	rojo	ESTABLE	Colores
 nede	ne-de	color	verde	ESTABLE	Colores
-kulo	ku-lo	color	azul	PROVISIONAL	Colores
-kale	ka-le	color	amarillo	PROVISIONAL	Colores
+kulo	ku-lo	color	azul	ESTABLE	Colores
+kale	ka-le	color	amarillo	ESTABLE	Colores
 bore	bo-re	color	negro	ESTABLE	Colores
 fale	fa-le	color	blanco	ESTABLE	Colores
 tase	ta-se	acción	aprender	ESTABLE	Conocimiento, información y tecnología

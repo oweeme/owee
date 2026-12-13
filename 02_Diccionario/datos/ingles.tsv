@@ -660,9 +660,9 @@ loke-suna	to cry
 sabe-lena	to laugh
 sabe-sone	to sing
 lena-duma	to play / game
-nume-reka	to ask for
+nume-reka	to ask for / request
 kera-nume	to search
-reka-pema	to answer
+reka-pema	to answer / response
 pu-dure	to wait
 reka-tera	story / narration
 sena-nara	name
@@ -772,8 +772,8 @@ nelo-doke	data tree
 rela-seta	graph
 doke-gura	data input
 doke-pema	data output
-nuse-dare	to delete
-dare-se	to copy
+nuse-dare	to delete / delete
+dare-se	to copy / duplicate
 tera-dore	version
 tera-dore-mena	version control
 rela-kuma	website
@@ -781,7 +781,7 @@ rela-foma	protocol
 nado-foma	API
 meka-pema	server
 meka-gura	client
-reka-rela	email
+reka-rela	email / mail
 sena-fadu	password
 doke-kose	to encrypt
 doke-bure	to decrypt
@@ -791,7 +791,7 @@ kare-mede	test
 meka-rena	artificial intelligence
 meka-tase	machine learning
 doke-fela	training data
-foma-fena	settings
+foma-fena	settings / configure
 meka-gune	to shut down
 meka-sule	to suspend
 saku-reka	warning
@@ -1068,7 +1068,7 @@ sone-sena	musical note
 sone-kelo	rhythm
 sone-duma	melody
 sone-rela	harmony
-sone-nuse	silence
+sone-nuse	silence / mute
 sabe-sone-nara	singer
 salo-sena-dare	drawing / painting
 mena-tera	history
@@ -1084,7 +1084,7 @@ meka-tabe-seta	virtual desktops
 luma-tada-tabe	touchpad
 sape-nado	shortcut
 fadu-kose	lock
-nara-pase	personal
+nara-pase	personal / private
 nara-meka-rela	interface
 loke-tabe-kera	screenshot
 mado-foma-kume	app store
@@ -1092,16 +1092,16 @@ gade-no	other / different
 lare-no	unknown / mystery
 bema-nuse	none
 pado-foma	default
-dese-seta	options
+dese-seta	options / option
 doke-reka	comment
 kare-fese	success
 pa-lare	advanced
-pode-no	disabled
-pode-tare	enabled
+pode-no	disabled / inactive
+pode-tare	enabled / active
 lafe-reka	description
 duma-nado	path
 go-sena	title
-kume-dare	replace
+kume-dare	replace / substitute
 sena-dore	font
 kore-doke	address
 foma-ko	normal
@@ -1114,11 +1114,11 @@ go-bado	priority
 delo-mado	filter
 sena-gore-po	icon
 meka-ko	automatic
-delo-nuse	cut
+delo-nuse	cut / trim / crop
 pado-kore	source
 gade-kare	authentication
 rela-nado	port
-pu-duma	continue
+pu-duma	continue / resume
 pode-beka	license
 beka-dare	print
 luma-duma	browse
@@ -1127,11 +1127,11 @@ dare-reka	command
 beka-nara	author
 loda-sena	date
 gu-tabe	background
-lafe-seta	attributes
+lafe-seta	attributes / properties
 sena-kema	label
 luma-pode	visible
-meka-pado	turn on
-dure-gune	stop
+meka-pado	turn on / boot
+dure-gune	stop / interrupt
 gore-pa-dare	maximize
 gore-po-dare	minimize
 salo-lafe	color
@@ -1227,7 +1227,7 @@ doke-kopa-seta	folder
 doke-kopa-foma	file system
 mado-tera	running process
 mado-raga	thread
-mena-sape	fast memory
+mena-sape	fast memory / cache
 mado-kore	processor
 mena-goda	disk
 mena-ba	external storage
@@ -1239,12 +1239,12 @@ mado-foma-kuma	software repository
 lu-doke-gura	to download
 lu-doke-pema	to upload
 dare-se-fadu	backup
-doke-rude	to restore
+doke-rude	to restore / recover
 meka-gora-bade	administrator
-nado-pode	permission
+nado-pode	permission / allow
 nara-kade-gade	user account
 kade-tera	session
-dese-kera	to select
+dese-kera	to select / selection
 dare-se-fena	to paste
 dare-se-kopa	clipboard
 to-pema	to send a message
@@ -1254,9 +1254,9 @@ reka-paku	notification
 sone-saku	alarm
 sone-gura-meka	microphone
 doke-sone	audio
-doke-gore-po	to compress
+doke-gore-po	to compress / compression
 doke-gore-pa	to decompress
-mado-foma-bosa	computer virus
+mado-foma-bosa	computer virus / malware
 mado-foma-fadu	antivirus
 rela-fadu	firewall
 meka-foma	device driver
@@ -1581,7 +1581,7 @@ lu-feke	remote control
 maku-salo	flashlight
 dulu-shuse	video call
 futege-meka	game console
-naro-pema	to post
+naro-pema	to post / post / publication
 reka-lobe	envelope
 fedo-sena	stamp
 kafosa-nara	mail carrier
@@ -1836,3 +1836,135 @@ mede-nara	examiner
 nelo-tame	sprout
 fela-foma	teaching methods
 fela-dure	class / lesson
+luma-no	hidden
+dure-po	temporary
+saro-pase	public
+maku-dare	manual
+galo-mado	service
+mado-palo	module
+sena-pema	signal
+fese-loka	border
+fese-sapa	margin
+dore-mode	format
+beka-palo	letter
+gade-seta	profile
+kasu-reda	effect
+beka-kema	document
+tabe-sora	layer
+luma-dore	view
+lobe-dore	mask
+salo-sora	gradient
+mude-dare	fill
+loka-beka	stroke
+loka-kade	brush
+dore-sora	pattern
+lobe-lafe	opacity
+salo-bure	transparency
+pota-salo	pixel
+salo-lafe-feke	palette
+kose-sena	key (cryptographic)
+nado-dese	authorization
+fadu-po	vulnerability
+bosa-faro	attack
+saku-pu	threat
+ba-nara	intruder
+gu-mado	daemon
+tera-daro	scheduled task
+sule-pa	hibernate
+rude-mado	patch
+nate-kore	time zone
+rude-kelo	maintenance
+meka-dore	virtual machine
+kopa-dore	file extension
+mena-palo	partition
+nado-fena	mount
+nado-gune	unmount
+dore-fena	format (a disk)
+doke-gade	metadata
+tera-gogu	snapshot
+fese-bema	quota
+funa-doke	parameter / argument
+tora-fena	redirect
+sena-gade	alias
+meka-mude	autocomplete
+fela-beka	documentation
+delo-ba	extract / eject
+kelo-fena	repeat / iterate
+fese-dure	timeout
+rela-no	disconnected
+rela-mora	connected
+nado-tare	available
+moke-tare	required
+moke-no	optional
+fese-dare	complete
+pado-lare	basic
+dure-kose	pause
+duma-pado	play
+mena-gura	record
+feke-seta	toolbar
+daro-seta	taskbar
+dure-loka	progress bar
+tabe-kopa	panel
+beka-pose	text cursor
+du-tada	double click
+le-dare	zoom in
+lu-dare	zoom out
+kare-kopa	checkbox
+kera-meka	search engine
+lena-seta	favorites
+maku-tada	key (keyboard)
+beka-gore-pa	uppercase
+beka-gore-po	lowercase
+pota-bema	resolution
+nado-lafe	accessibility
+dore-duma	animation
+gore-pa-feke	magnifier
+mado-lodu	interpreter
+bomo-feke	debugger
+cho-be-seta	byte
+mado-sena	operator
+bado-pema	assignment
+lafe-pa-dare	optimize
+moke-rela	dependency
+mado-dare-pode	executable
+fena-feke	installer
+mado-kema	software package
+pa-mado	add-on
+reka-dure	latency
+sora-reka	stream / transmission
+gura-kopa	inbox
+pema-kopa	outbox
+reka-dabo	spam
+doke-duma	data transfer
+doma-tabe	motherboard
+salo-gura-meka	scanner
+salo-pema-meka	projector
+futege-feke	game controller
+ba-meka	peripheral
+fedo-sora	subscription
+saro-tabe	forum
+mena-pose	bookmark
+tora-duma	trend
+mado-tabe	platform
+dune-sena	emoji
+sone-sora	audio track
+paku-fena	focus
+reka-lodu	subtitles
+dore-lare	model
+meka-galo	virtual assistant
+lare-gade	recognition
+lare-pu	prediction
+fena-seta	classify / classification
+reka-galo	suggestion
+maku-reka	gesture
+tada-duma	swipe
+kelo-duma	vibration
+shuse-sone	ringtone
+shuse-gura	answer (a call)
+gura-no	reject
+paku-mede	monitoring
+mede-doke	metric
+ka-doke	query
+fese-sena	separator
+kare-dare	adjust
+paku-no	ignore
