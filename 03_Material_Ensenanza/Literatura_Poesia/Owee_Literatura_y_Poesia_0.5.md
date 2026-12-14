@@ -938,3 +938,74 @@ doma malo, gora malo
 ### 11.8 Notas de vocabulario
 
 Todas las palabras ya existían; **no se creó ninguna**. Las que más trabajo hacen en estos textos: `nuse` (vacío), `kelo` (ciclo), `dure` (duración), `faro-po` (débil), `pu-dure` (esperar), `rela-dare` (conectar), `sone-nuse` (silencio), `suma-pado` (nacimiento), `suma-gune` (muerte), `taro-goda` (piedra), `nelo-gore-pa` (árbol). Lo que sigue **pendiente de decisión** (como siempre en este documento): la puntuación propia y la posición definitiva de los interrogativos (aquí `ka-kore` va al final).
+
+---
+
+## 12. Relatos del universo Owee
+
+*Autoría original (borrador, 2026-12-13).* Primer relato escrito con el vocabulario del lote 25 (narrativa y filosofía). Se puede narrar en audio con `03_Material_Ensenanza/Pronunciacion/herramientas/narrar.py`.
+
+### 12.1 Suma tera-fese — *La vida, siempre* (relato de la creación)
+
+**Idea:** en este relato **nada se crea**: la vida estuvo siempre, antes de toda forma, y no hay comienzo ni fin. No hay seres buenos ni malos; cada ser hace lo que le conviene, y de ese hacer sale el ciclo. El que pregunta por el bien y el mal recibe silencio y, después, una imagen. Es una idea de partida, no un dogma: se puede reescribir.
+
+```owee
+suma tera-fese mora
+pado no
+gune no
+
+nuse bo, suma mora
+gora bo, suma mora
+dore telo
+suma no telo
+
+suma sura-kelo
+suna ko duma
+taro-gu bo, suma sule
+nelo suma-pado
+salo gura
+ruma-suna suna bo mora
+ruma-kuna kuna bo duma
+
+ruma-kuna ruma-suna ruma-delo
+ruma-suna saku-duma
+ruma-suna suma-gune
+ruma-kuna pume
+ruma-kuna suma-gune
+taro ra gura
+nelo suma-pado
+kelo no gune
+
+nara pe rena
+«ruma-kuna lafe-po ka
+ruma-suna lafe-pa ka»
+nara taro-go to duma
+«taro-go, tu lare ka»
+taro-go sone-nuse
+nara suna-duma to duma
+«suna-duma, tu lare ka»
+suna-duma duma
+
+nara gule reka
+«suma lafe-pa no
+suma lafe-po no
+suma mora
+kema-fese moke-lafe dare
+sade kema-fese salo pema
+suna gu duma
+taro-gu mude»
+
+nara karo
+nara dare-no
+suma-kema fese mora
+
+suma tera-fese mora
+pado no
+gune no
+```
+
+*la vida existe siempre / no hay comienzo / no hay fin // en el vacío, la vida existe / en el mundo, la vida existe / las formas cambian / la vida no cambia // la vida respira / se mueve con el agua / en el valle, la vida duerme / la planta nace / recibe la luz / el pez existe en el agua / el pájaro se mueve en el cielo // el pájaro caza al pez / el pez huye / el pez muere / el pájaro come / el pájaro muere / la tierra lo recibe / la planta nace / el ciclo no termina // una persona pensó: «¿el pájaro es malo? ¿el pez es bueno?» / la persona fue a la montaña: «montaña, ¿tú sabes?» / la montaña, silencio / la persona fue al río: «río, ¿tú sabes?» / el río se movió // una persona vieja habló: «la vida no es buena / la vida no es mala / la vida existe / todo hace lo que le conviene / el sol da luz a todo / el agua baja / el valle se llena» // la persona entendió / la persona dejó ser / todos los seres existen // la vida existe siempre / no hay comienzo / no hay fin.*
+
+**Estructura:** es un **poema-ciclo** (§3): abre y cierra con los mismos tres versos, porque no hay principio. El único `pe` (pasado) aparece cuando entra la persona que pregunta (§9.5): lo anterior es atemporal. Las respuestas del mundo son el silencio de la montaña y el movimiento del río; la persona vieja no enseña una regla sino una imagen (el agua baja, el valle se llena). El final no concluye: `dare-no` («dejar ser») es la única acción de la persona.
+
+**Vocabulario nuevo (lote 25):** `sura-kelo` respirar, `ruma-delo` cazar, `saku-duma` huir, `suma-pado` nacer, `suma-gune` morir (glosas ampliadas), `dare-no` dejar ser, `moke-lafe` conveniencia. Pendiente de decisión (como siempre): la puntuación propia y la posición de `ka`.

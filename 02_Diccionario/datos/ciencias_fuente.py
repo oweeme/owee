@@ -90,7 +90,7 @@ COMPUESTOS += [
  ("sade-kelo","año (ciclo del sol)",COT),("mune-kelo","mes (ciclo de la luna)",COT),
  ("suna-gore-pa","mar",COT),("taro-go","montaña",COT),("nelo-gore-pa","árbol",COT),("sura-duma","viento",COT),
  ("sura-suna","nube",COT),("kuna-suna","lluvia",COT),("kuna-bore","noche",COT),("kuna-salo","luz del día (poético)",COT),("mune-salo","luz de luna",COT),
- ("suma-pado","nacimiento",COT),("suma-gune","muerte",COT),("doma-duma","emoción",COT),("doma-bosa","tristeza",COT),
+ ("suma-pado","nacimiento / nacer",COT),("suma-gune","muerte / morir",COT),("doma-duma","emoción",COT),("doma-bosa","tristeza",COT),
  ("dase-pa","largo",COT),("dase-po","corto",COT),
  # astronomia
  ("gora-fese","universo",AST),("sade-lu","estrella (sol lejano)",AST),("taro-duma","planeta (tierra que se mueve)",AST),("sade-lu-seta","galaxia",AST),
@@ -1620,4 +1620,24 @@ COMPUESTOS += [
  ("fese-sena","separador (signo del límite)",L_IT,"Datos"),
  ("kare-dare","ajustar / ajuste (hacer correcto)",L_IT,"Interfaz"),
  ("paku-no","ignorar (sin atención)",L_IT,"Interfaz"),
+]
+
+# Lote 25 narrativa: generado con analizar_it.py desde propuestas (contexto = dominio en que se usa). Compuestos de 2-3 elementos con raíces existentes.
+L_IT = "Lote 25 narrativa"
+COMPUESTOS += [
+ ("suma-kema","ser vivo (objeto de vida)",L_IT,"Vida"),
+ ("suma-no","muerto / inerte (sin vida)",L_IT,"Vida"),
+ ("salo-lobe","sombra (cubierta de la luz)",L_IT,"Naturaleza"),
+ ("sura-kelo","respirar (ciclo del aire)",L_IT,"Vida"),
+ ("saku-duma","huir (movimiento del miedo)",L_IT,"Acciones"),
+ ("duma-kera","perseguir (moverse para obtener)",L_IT,"Acciones"),
+ ("ruma-delo","cazar (tomar animal)",L_IT,"Acciones"),
+ ("luma-pado","descubrir (primera percepción)",L_IT,"Acciones"),
+ ("pelo-reka","prometer / promesa (palabra de deber)",L_IT,"Acciones"),
+ ("kefe-lore","cuidar (sostener con afecto)",L_IT,"Acciones"),
+ ("dure-fese","eterno (duración completa)",L_IT,"Tiempo"),
+ ("pa-po-se","equilibrio (más y menos iguales)",L_IT,"Filosofía"),
+ ("lare-malo","sabiduría (saber en calma)",L_IT,"Filosofía"),
+ ("dare-no","dejar ser / no actuar (no hacer)",L_IT,"Filosofía"),
+ ("moke-lafe","conveniencia (valor según la necesidad)",L_IT,"Filosofía"),
 ]

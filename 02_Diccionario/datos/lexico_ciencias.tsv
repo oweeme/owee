@@ -448,8 +448,8 @@ kuna-suna	kuna-suna	construcción	lluvia	APROBADA	Construcciones	Cotidiano 0.1
 kuna-bore	kuna-bore	construcción	noche	APROBADA	Construcciones	Cotidiano 0.1	
 kuna-salo	kuna-salo	construcción	luz del día (poético)	APROBADA	Construcciones	Cotidiano 0.1	
 mune-salo	mune-salo	construcción	luz de luna	APROBADA	Construcciones	Cotidiano 0.1	
-suma-pado	suma-pado	construcción	nacimiento	APROBADA	Construcciones	Cotidiano 0.1	
-suma-gune	suma-gune	construcción	muerte	APROBADA	Construcciones	Cotidiano 0.1	
+suma-pado	suma-pado	construcción	nacimiento / nacer	APROBADA	Construcciones	Cotidiano 0.1	
+suma-gune	suma-gune	construcción	muerte / morir	APROBADA	Construcciones	Cotidiano 0.1	
 doma-duma	doma-duma	construcción	emoción	APROBADA	Construcciones	Cotidiano 0.1	
 doma-bosa	doma-bosa	construcción	tristeza	APROBADA	Construcciones	Cotidiano 0.1	
 dase-pa	dase-pa	construcción	largo	APROBADA	Construcciones	Cotidiano 0.1	
@@ -1735,3 +1735,18 @@ ka-doke	ka-doke	construcción	consulta (pregunta de datos)	VERIFICADA	Datos	Info
 fese-sena	fese-sena	construcción	separador (signo del límite)	VERIFICADA	Datos	Informática y sistema (lote 24)	
 kare-dare	kare-dare	construcción	ajustar / ajuste (hacer correcto)	VERIFICADA	Interfaz	Informática y sistema (lote 24)	
 paku-no	paku-no	construcción	ignorar (sin atención)	VERIFICADA	Interfaz	Informática y sistema (lote 24)	
+suma-kema	suma-kema	construcción	ser vivo (objeto de vida)	VERIFICADA	Vida	Lote 25 narrativa	
+suma-no	suma-no	construcción	muerto / inerte (sin vida)	VERIFICADA	Vida	Lote 25 narrativa	
+salo-lobe	salo-lobe	construcción	sombra (cubierta de la luz)	VERIFICADA	Naturaleza	Lote 25 narrativa	
+sura-kelo	sura-kelo	construcción	respirar (ciclo del aire)	VERIFICADA	Vida	Lote 25 narrativa	
+saku-duma	saku-duma	construcción	huir (movimiento del miedo)	VERIFICADA	Acciones	Lote 25 narrativa	
+duma-kera	duma-kera	construcción	perseguir (moverse para obtener)	VERIFICADA	Acciones	Lote 25 narrativa	
+ruma-delo	ruma-delo	construcción	cazar (tomar animal)	VERIFICADA	Acciones	Lote 25 narrativa	
+luma-pado	luma-pado	construcción	descubrir (primera percepción)	VERIFICADA	Acciones	Lote 25 narrativa	
+pelo-reka	pelo-reka	construcción	prometer / promesa (palabra de deber)	VERIFICADA	Acciones	Lote 25 narrativa	
+kefe-lore	kefe-lore	construcción	cuidar (sostener con afecto)	VERIFICADA	Acciones	Lote 25 narrativa	
+dure-fese	dure-fese	construcción	eterno (duración completa)	VERIFICADA	Tiempo	Lote 25 narrativa	
+pa-po-se	pa-po-se	construcción	equilibrio (más y menos iguales)	VERIFICADA	Filosofía	Lote 25 narrativa	
+lare-malo	lare-malo	construcción	sabiduría (saber en calma)	VERIFICADA	Filosofía	Lote 25 narrativa	
+dare-no	dare-no	construcción	dejar ser / no actuar (no hacer)	VERIFICADA	Filosofía	Lote 25 narrativa	
+moke-lafe	moke-lafe	construcción	conveniencia (valor según la necesidad)	VERIFICADA	Filosofía	Lote 25 narrativa	

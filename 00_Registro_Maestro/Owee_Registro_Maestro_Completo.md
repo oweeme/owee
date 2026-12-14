@@ -1770,3 +1770,8 @@ El sitio tiene ahora **228 textos en Owee** (`07_Sitio_Web/ui_owee*.tsv`, valida
 - **Contexto en la interfaz:** el glosario lleva columna `contexto` (gettext `msgctxt`); «Mouse» sin contexto es el dispositivo y con contexto «animal» es `batupu`.
 - **Provisionales cerrados:** `mene`, `tune`, `rane`, `sare`, `lafe`, `kulo`, `kale` pasan a ESTABLE. Ninguno choca con otra forma (revisión de vecinos y de glosas) y el reconocedor fonético oyó `kulo` y `kale` con puntaje 1.00. `lafe` queda como «calidad / valoración» (neutro); lo positivo es `lafe-pa`.
 - **Audio:** voz femenina neutra (es_MX-claude-high, mejor de 6 tomas por forma, verificada con reconocedor de fonemas); reemplaza la voz masculina anterior. Herramientas en `03_Material_Ensenanza/Pronunciacion/herramientas/` (`generar_audio_verificado.py`, `narrar.py` para poemas y relatos).
+
+## §112 — Lote 25 narrativo y primer relato del universo (2026-12-13)
+
+- **Lote 25:** 15 compuestos de narrativa y filosofía sin raíces nuevas (`suma-kema` ser vivo, `suma-no`, `salo-lobe` sombra, `sura-kelo` respirar, `saku-duma` huir, `duma-kera` perseguir, `ruma-delo` cazar, `luma-pado` descubrir, `pelo-reka` prometer, `kefe-lore` cuidar, `dure-fese` eterno, `pa-po-se` equilibrio, `lare-malo` sabiduría, `dare-no` dejar ser, `moke-lafe` conveniencia) y glosas ampliadas `suma-pado` nacer, `suma-gune` morir. Propuesta en `propuestas_it_lote25.tsv`; 0 errores del analizador. Quedan VERIFICADAS hasta que el autor las apruebe.
+- **Relato 12.1 «Suma tera-fese — La vida, siempre»** (Literatura y Poesía §12): relato de creación sin creación; la vida estuvo siempre, no hay bien ni mal y cada ser hace lo que le conviene. Narración en audio en `03_Material_Ensenanza/Pronunciacion/audio_obras/`.

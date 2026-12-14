@@ -1,0 +1,232 @@
+{
+ "titulo": "12.1 Suma tera-fese — *La vida, siempre* (relato de la creación)",
+ "voz": "es_MX-claude-high",
+ "duracion": 81.7,
+ "versos": [
+  {
+   "verso": "suma tera-fese mora",
+   "inicio": 0.0,
+   "fin": 1.4
+  },
+  {
+   "verso": "pado no",
+   "inicio": 1.85,
+   "fin": 2.45
+  },
+  {
+   "verso": "gune no",
+   "inicio": 2.9,
+   "fin": 3.6
+  },
+  {
+   "verso": "nuse bo, suma mora",
+   "inicio": 4.6,
+   "fin": 6.32
+  },
+  {
+   "verso": "gora bo, suma mora",
+   "inicio": 6.77,
+   "fin": 8.5
+  },
+  {
+   "verso": "dore telo",
+   "inicio": 8.95,
+   "fin": 9.72
+  },
+  {
+   "verso": "suma no telo",
+   "inicio": 10.17,
+   "fin": 11.14
+  },
+  {
+   "verso": "suma sura-kelo",
+   "inicio": 12.14,
+   "fin": 13.32
+  },
+  {
+   "verso": "suna ko duma",
+   "inicio": 13.77,
+   "fin": 14.95
+  },
+  {
+   "verso": "taro-gu bo, suma sule",
+   "inicio": 15.4,
+   "fin": 17.39
+  },
+  {
+   "verso": "nelo suma-pado",
+   "inicio": 17.84,
+   "fin": 18.94
+  },
+  {
+   "verso": "salo gura",
+   "inicio": 19.39,
+   "fin": 20.2
+  },
+  {
+   "verso": "ruma-suna suna bo mora",
+   "inicio": 20.65,
+   "fin": 22.31
+  },
+  {
+   "verso": "ruma-kuna kuna bo duma",
+   "inicio": 22.76,
+   "fin": 24.43
+  },
+  {
+   "verso": "ruma-kuna ruma-suna ruma-delo",
+   "inicio": 25.43,
+   "fin": 27.37
+  },
+  {
+   "verso": "ruma-suna saku-duma",
+   "inicio": 27.82,
+   "fin": 29.12
+  },
+  {
+   "verso": "ruma-suna suma-gune",
+   "inicio": 29.57,
+   "fin": 30.88
+  },
+  {
+   "verso": "ruma-kuna pume",
+   "inicio": 31.33,
+   "fin": 32.47
+  },
+  {
+   "verso": "ruma-kuna suma-gune",
+   "inicio": 32.92,
+   "fin": 34.38
+  },
+  {
+   "verso": "taro ra gura",
+   "inicio": 34.83,
+   "fin": 35.81
+  },
+  {
+   "verso": "nelo suma-pado",
+   "inicio": 36.26,
+   "fin": 37.35
+  },
+  {
+   "verso": "kelo no gune",
+   "inicio": 37.8,
+   "fin": 38.8
+  },
+  {
+   "verso": "nara pe rena",
+   "inicio": 39.8,
+   "fin": 40.77
+  },
+  {
+   "verso": "«ruma-kuna lafe-po ka",
+   "inicio": 41.22,
+   "fin": 42.82
+  },
+  {
+   "verso": "ruma-suna lafe-pa ka»",
+   "inicio": 43.27,
+   "fin": 44.79
+  },
+  {
+   "verso": "nara taro-go to duma",
+   "inicio": 45.24,
+   "fin": 46.67
+  },
+  {
+   "verso": "«taro-go, tu lare ka»",
+   "inicio": 47.12,
+   "fin": 48.93
+  },
+  {
+   "verso": "taro-go sone-nuse",
+   "inicio": 49.38,
+   "fin": 50.6
+  },
+  {
+   "verso": "nara suna-duma to duma",
+   "inicio": 51.05,
+   "fin": 52.67
+  },
+  {
+   "verso": "«suna-duma, tu lare ka»",
+   "inicio": 53.12,
+   "fin": 55.04
+  },
+  {
+   "verso": "suna-duma duma",
+   "inicio": 55.49,
+   "fin": 56.5
+  },
+  {
+   "verso": "nara gule reka",
+   "inicio": 57.5,
+   "fin": 58.68
+  },
+  {
+   "verso": "«suma lafe-pa no",
+   "inicio": 59.13,
+   "fin": 60.26
+  },
+  {
+   "verso": "suma lafe-po no",
+   "inicio": 60.71,
+   "fin": 61.82
+  },
+  {
+   "verso": "suma mora",
+   "inicio": 62.27,
+   "fin": 63.1
+  },
+  {
+   "verso": "kema-fese moke-lafe dare",
+   "inicio": 63.55,
+   "fin": 65.27
+  },
+  {
+   "verso": "sade kema-fese salo pema",
+   "inicio": 65.72,
+   "fin": 67.5
+  },
+  {
+   "verso": "suna gu duma",
+   "inicio": 67.95,
+   "fin": 69.17
+  },
+  {
+   "verso": "taro-gu mude»",
+   "inicio": 69.62,
+   "fin": 70.63
+  },
+  {
+   "verso": "nara karo",
+   "inicio": 71.63,
+   "fin": 72.46
+  },
+  {
+   "verso": "nara dare-no",
+   "inicio": 72.91,
+   "fin": 73.81
+  },
+  {
+   "verso": "suma-kema fese mora",
+   "inicio": 74.26,
+   "fin": 75.77
+  },
+  {
+   "verso": "suma tera-fese mora",
+   "inicio": 76.77,
+   "fin": 78.17
+  },
+  {
+   "verso": "pado no",
+   "inicio": 78.62,
+   "fin": 79.22
+  },
+  {
+   "verso": "gune no",
+   "inicio": 79.67,
+   "fin": 80.37
+  }
+ ]
+}
