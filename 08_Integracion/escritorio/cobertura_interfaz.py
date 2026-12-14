@@ -12,7 +12,7 @@ Es una medida aproximada y optimista en lo morfológico (no distingue sentidos);
     python3 cobertura_interfaz.py              resumen y las 150 palabras sin forma más usadas
     python3 cobertura_interfaz.py -n 400       más palabras en la lista
     python3 cobertura_interfaz.py --tsv        escribe palabras_sin_forma.tsv (palabra, apariciones, programas)"""
-import collections, gettext, glob, pathlib, re, sys
+import collections, gettext, glob, os, pathlib, re, struct, sys
 aqui = pathlib.Path(__file__).resolve().parent
 DATOS = aqui.parents[1] / "02_Diccionario/datos"
 N = int(sys.argv[sys.argv.index("-n") + 1]) if "-n" in sys.argv else 150
@@ -21,6 +21,10 @@ N = int(sys.argv[sys.argv.index("-n") + 1]) if "-n" in sys.argv else 150
 FUNC = set("""a al ante bajo con contra de del desde durante en entre hacia hasta mediante para por según sin sobre tras el la los las un una unos unas lo
 y e o u ni que como cuando donde si no ni pero sino más menos muy ya aún este esta estos estas ese esa esos esas aquel mi tu su mis tus sus
 se me te nos le les es son ser fue está están hay del al ha han he sea sean puede pueden""".split())
+
+
+import unicodedata
+def sa(t): return "".join(c for c in unicodedata.normalize("NFD", t) if unicodedata.category(c) != "Mn").replace("ñ", "n") if False else "".join(c for c in unicodedata.normalize("NFD", t.replace("ñ", "\0")) if unicodedata.category(c) != "Mn").replace("\0", "ñ")
 
 
 def glosas(m):
@@ -35,15 +39,23 @@ def glosas(m):
 L = set()
 for f in ("lexico.tsv", "lexico_ciencias.tsv"):
     for l in (DATOS / f).read_text(encoding="utf8").splitlines()[1:]:
-        for g in glosas(l.split("\t")[3]): L.add(g); L.update(g.split())   # también cada palabra suelta de una glosa compuesta
+        for g in glosas(l.split("\t")[3]): g = sa(g); L.add(g); L.update(g.split())   # también cada palabra suelta de una glosa compuesta
 for l in (aqui.parent / "datos/ui_glosario.tsv").read_text(encoding="utf8").splitlines()[1:]:
     c = l.split("\t")
-    if len(c) > 1: L.add(c[1].lower())
+    if len(c) > 1: L.add(sa(c[1].lower()))
+
+
+# marcas y siglas: préstamos con forma fija por la regla del sonido (prestamos_tecnicos.tsv); cuentan como cubiertas
+PRES = set()
+if (DATOS / "prestamos_tecnicos.tsv").exists():
+    PRES = {l.split("\t")[1].lower() for l in (DATOS / "prestamos_tecnicos.tsv").read_text(encoding="utf8").splitlines()[1:]}
 
 
 def lemas(w):
     """Formas candidatas de una palabra española: ella misma y su probable forma de diccionario."""
-    c = [w]
+    c = [sa(w)]; w = c[0]
+    if len(w) > 4 and w[-1] in "ae": c += [w[:-1] + x for x in ("ar", "er", "ir")]      # imperativo / 3.ª persona: elige, activa
+    if len(w) > 5 and w.endswith(("an", "en")): c += [w[:-2] + x for x in ("ar", "er", "ir")]
     if w.endswith("ones"): c += [w[:-2], w[:-4] + "ón"]
     if w.endswith("ces"): c.append(w[:-3] + "z")
     if w.endswith("es"): c.append(w[:-2])
@@ -60,7 +72,23 @@ def lemas(w):
     return c
 
 
-def cubierta(w): return any(x in L for x in lemas(w))
+PAKS = ["/opt/google/chrome/locales/es.pak", "/opt/vivaldi/locales/es.pak", "/opt/yandex/browser/locales/es.pak", "/usr/share/code/locales/es.pak",
+        "/snap/signal-desktop/current/opt/Signal/locales/es.pak", "/snap/onlyoffice-desktopeditors/current/opt/onlyoffice/desktopeditors/locales/es.pak",
+        "/usr/lib/balena-etcher/locales/es.pak"] + glob.glob("/var/lib/flatpak/app/com.brave.Browser/x86_64/stable/*/files/brave/locales/es.pak")
+
+
+def textos_pak(ruta):
+    """Textos de un .pak de Chromium/Electron (formato v5): solo cadenas UTF-8 cortas de interfaz, sin marcas ni HTML."""
+    d = open(ruta, "rb").read()
+    if struct.unpack_from("<I", d, 0)[0] != 5: return
+    n = struct.unpack_from("<H", d, 8)[0]
+    ent = [struct.unpack_from("<HI", d, 12 + 6 * i) for i in range(n + 1)]
+    for i in range(n):
+        try: yield d[ent[i][1]:ent[i + 1][1]].decode("utf8")
+        except UnicodeDecodeError: pass
+
+
+def cubierta(w): return w in PRES or any(x in L for x in lemas(w))
 
 
 def main():
@@ -73,6 +101,14 @@ def main():
             if not (isinstance(k, str) and isinstance(v, str) and k and v): continue
             s = v.replace("&", "").replace("_", "").strip()
             if not (1 < len(s) <= 40) or "%" in s or "\n" in s: continue
+            for w in re.findall(r"[a-záéíóúüñ]{3,}", s.lower()):
+                if w not in FUNC: cnt[w] += 1; progs[w].add(p)
+    for p in PAKS:
+        if not os.path.exists(p): continue
+        dominios += 1
+        for v in textos_pak(p):
+            s = v.strip()
+            if not (1 < len(s) <= 40) or "$" in s or "<" in s or "{" in s or "\n" in s: continue
             for w in re.findall(r"[a-záéíóúüñ]{3,}", s.lower()):
                 if w not in FUNC: cnt[w] += 1; progs[w].add(p)
     total = sum(cnt.values()); ok = sum(n for w, n in cnt.items() if cubierta(w))

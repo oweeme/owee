@@ -661,7 +661,7 @@ sabe-lena	to laugh
 sabe-sone	to sing
 lena-duma	to play / game
 nume-reka	to ask for / request
-kera-nume	to search
+kera-nume	to search / search
 reka-pema	to answer / response
 pu-dure	to wait
 reka-tera	story / narration
@@ -743,7 +743,7 @@ maku-tabe	keyboard
 lu-meka	cloud computing
 meka-bosa	hardware failure
 pado-telo	to restart
-tame-telo	to update
+tame-telo	to update / update
 cho-be	bit
 du-banu	binary
 mado-foma	program / software
@@ -787,7 +787,7 @@ doke-kose	to encrypt
 doke-bure	to decrypt
 kare-no	error
 bomo-kera	to debug
-kare-mede	test
+kare-mede	test / check / verify
 meka-rena	artificial intelligence
 meka-tase	machine learning
 doke-fela	training data
@@ -1057,7 +1057,7 @@ reka-duma	verb
 reka-kema	noun
 reka-lafe	adjective
 reka-dore-foma	grammar
-telo-reka	translation
+telo-reka	translation / translate
 telo-reka-nara	translator
 soma-karo	meaning
 lena-dare	art
@@ -1090,14 +1090,14 @@ loke-tabe-kera	screenshot
 mado-foma-kume	app store
 gade-no	other / different
 lare-no	unknown / mystery
-bema-nuse	none
+bema-nuse	none / no
 pado-foma	default
 dese-seta	options / option
 doke-reka	comment
 kare-fese	success
 pa-lare	advanced
-pode-no	disabled / inactive
-pode-tare	enabled / active
+pode-no	disabled / inactive / deactivate / disable
+pode-tare	enabled / active / activate / enable
 lafe-reka	description
 duma-nado	path
 go-sena	title
@@ -1106,21 +1106,21 @@ sena-dore	font
 kore-doke	address
 foma-ko	normal
 duma-dare	move
-gore-telo	to grow / resize
+gore-telo	to grow / scale / resize
 te-dore	status
 rela-dare	connect
 nume-seta	preferences
 go-bado	priority
 delo-mado	filter
 sena-gore-po	icon
-meka-ko	automatic
+meka-ko	automatic / automatically
 delo-nuse	cut / trim / crop
 pado-kore	source
 gade-kare	authentication
 rela-nado	port
 pu-duma	continue / resume
 pode-beka	license
-beka-dare	print
+beka-dare	print / printing
 luma-duma	browse
 palo-doke	details
 dare-reka	command
@@ -1181,7 +1181,7 @@ pema-kema	gift
 kema-kopa	bag
 faro-po-dune	tiredness
 sule-moke	dream
-saku-kasu	danger
+saku-kasu	danger / dangerous
 sado-fadu-feke	vaccine
 faro-gura	rest
 go-gore	height
@@ -1223,7 +1223,7 @@ beka-tabe	paper
 suna-fadu	drinking water
 pore-nelo-gume	firewood
 gase-feke	brush
-doke-kopa-seta	folder
+doke-kopa-seta	folder / directory
 doke-kopa-foma	file system
 mado-tera	running process
 mado-raga	thread
@@ -1239,15 +1239,15 @@ mado-foma-kuma	software repository
 lu-doke-gura	to download
 lu-doke-pema	to upload
 dare-se-fadu	backup
-doke-rude	to restore / recover
+doke-rude	to restore / recover / recovery
 meka-gora-bade	administrator
 nado-pode	permission / allow
 nara-kade-gade	user account
 kade-tera	session
-dese-kera	to select / selection
+dese-kera	to select / selection / choose
 dare-se-fena	to paste
 dare-se-kopa	clipboard
-to-pema	to send a message
+to-pema	to send a message / sending
 de-gura	to receive a message
 reka-sena	message
 reka-paku	notification
@@ -1264,7 +1264,7 @@ dare-reka-kore	command console
 dare-reka-beka	script
 mado-kelo	loop
 kore-rela	link
-se-tera-dare	to synchronize
+se-tera-dare	to synchronize / synchronization
 foma-beka-dare	to code
 foma-beka-bure	open source
 telo-tera-mena	event log
@@ -1600,7 +1600,7 @@ suna-loka	hose
 nelo-suna	to irrigate
 bora-go	to get up
 sule-gune	to wake up
-gune-dare	to finish
+gune-dare	to finish / finish
 sabe-sura	breath
 faro-loka	wire
 pa-pa	very
@@ -1648,7 +1648,7 @@ lore-lu	to miss (someone)
 mena-kema	memory
 tame-doke	news
 gade-beka	signature
-pema-nara	sender
+pema-nara	sender / provider
 gura-nara	recipient
 rena-pase	opinion
 rena-se	agreement / to agree
@@ -1924,7 +1924,7 @@ bomo-feke	debugger
 cho-be-seta	byte
 mado-sena	operator
 bado-pema	assignment
-lafe-pa-dare	optimize
+lafe-pa-dare	optimize / improve
 moke-rela	dependency
 mado-dare-pode	executable
 fena-feke	installer
@@ -2001,3 +2001,26 @@ loka-fena	deploy
 se-tera-no	asynchronous
 kore-fese	scope
 sena-kore	reference
+rela-duma	navigate
+kefe-fena	pin
+duma-ko	follow
+remu-sone	multimedia
+kopa-kema	content
+gade-dare	customize
+gade-kose	incognito
+luma-kefe	tracking
+fadu-dare	protect
+nado-duma	access
+raga-dare	sort
+to-kore	destination
+duma-sena	arrow
+kola-raga	grid
+fadu-bure	unlock
+go-gu-telo	invert
+bure-kose	toggle
+bo-fena	include
+po-dare	reduce
+pa-dare	increase
+rela-kore	node
+remu-palo	frame
+bade-dare	manage
