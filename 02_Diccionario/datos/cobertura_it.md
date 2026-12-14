@@ -4,69 +4,69 @@ Generado por `02_Diccionario/datos/cobertura_it.py`. Lista de trabajo, no norma.
 
 | Área | Conceptos | Hay | Componible | Falta | Cobertura |
 |---|---|---|---|---|---|
-| Consola y comandos | 68 | 26 | 15 | 27 | 38 % |
+| Consola y comandos | 68 | 29 | 15 | 24 | 42 % |
 | Archivos y almacenamiento | 50 | 23 | 14 | 13 | 46 % |
-| Procesos y sistema | 67 | 34 | 14 | 19 | 50 % |
-| Usuarios y seguridad | 57 | 25 | 10 | 22 | 43 % |
+| Procesos y sistema | 67 | 34 | 18 | 15 | 50 % |
+| Usuarios y seguridad | 57 | 26 | 10 | 21 | 45 % |
 | Paquetes e instalación | 38 | 19 | 7 | 12 | 50 % |
 | Red e internet | 65 | 32 | 17 | 16 | 49 % |
 | Hardware y dispositivos | 68 | 28 | 8 | 32 | 41 % |
-| Interfaz de escritorio | 91 | 41 | 23 | 27 | 45 % |
-| Aplicaciones cotidianas | 56 | 19 | 5 | 32 | 33 % |
-| Edición y documentos | 66 | 27 | 7 | 32 | 40 % |
-| Programación | 102 | 44 | 13 | 45 | 43 % |
-| Bases de datos y datos | 48 | 11 | 15 | 22 | 22 % |
+| Interfaz de escritorio | 91 | 41 | 24 | 26 | 45 % |
+| Aplicaciones cotidianas | 56 | 20 | 5 | 31 | 35 % |
+| Edición y documentos | 66 | 32 | 8 | 26 | 48 % |
+| Programación | 102 | 44 | 15 | 43 | 43 % |
+| Bases de datos y datos | 48 | 14 | 17 | 17 | 29 % |
 | Web y nube | 44 | 9 | 11 | 24 | 20 % |
 | Multimedia | 41 | 17 | 11 | 13 | 41 % |
 | Inteligencia artificial y automatización | 24 | 8 | 4 | 12 | 33 % |
-| Móviles | 42 | 9 | 11 | 22 | 21 % |
+| Móviles | 42 | 9 | 14 | 19 | 21 % |
 | Servidores y administración | 39 | 7 | 14 | 18 | 17 % |
-| Mensajes y estados del sistema | 69 | 31 | 5 | 33 | 44 % |
-| **Total** | 1035 | 410 | 204 | 421 | **40 %** |
+| Mensajes y estados del sistema | 69 | 32 | 5 | 32 | 46 % |
+| **Total** | 1035 | 424 | 217 | 394 | **41 %** |
 
-Con las construcciones componibles resueltas se llegaría a 59 %. Meta: 80 % con palabra o construcción definida.
+Con las construcciones componibles resueltas se llegaría a 62 %. Meta: 80 % con palabra o construcción definida.
 
 **Siglas y nombres técnicos:** 56 (se resuelven con una regla de préstamo; ver `nombres_propios.tsv` y `adaptar_nombre.py`).
 
 ## Lo que falta, por área
 
-- **Consola y comandos:** listar, crear carpeta, filtrar, contar, comparar, enlace simbólico, propietario, directorio actual, ruta absoluta, ruta relativa, comodín, historial de comandos, entrada estándar, salida estándar, error estándar, intérprete de comandos, aviso de comandos, superusuario, editar, concatenar, cabecera, expresión regular, unir, dividir, tiempo de espera, ejecución en segundo plano, primer plano
+- **Consola y comandos:** listar, crear carpeta, filtrar, contar, comparar, enlace simbólico, directorio actual, ruta absoluta, ruta relativa, comodín, historial de comandos, entrada estándar, salida estándar, error estándar, intérprete de comandos, aviso de comandos, superusuario, editar, concatenar, expresión regular, unir, tiempo de espera, ejecución en segundo plano, primer plano
 - **Archivos y almacenamiento:** fecha de modificación, solo lectura, espacio usado, disco duro, memoria USB, disco externo, archivo dañado, archivo comprimido, permisos de archivo, abrir con, vaciar papelera, árbol de carpetas, carpeta compartida
-- **Procesos y sistema:** matar proceso, carga del sistema, uso de memoria, uso de procesador, arranque, gestor de arranque, modo seguro, modo de recuperación, volcado de memoria, tiempo de actividad, configuración regional, administrador de tareas, usuario actual, variables del sistema, recursos, sistema de inicio, reinicio forzado, arranque dual, arquitectura
-- **Usuarios y seguridad:** cifrado, clave pública, clave privada, firma digital, acceso denegado, doble factor, token, cuenta de invitado, crear usuario, olvidé mi contraseña, contraseña segura, reconocimiento facial, sesión iniciada, sesión caducada, acceso remoto, conexión segura, copia segura, borrado seguro, control parental, permisos de aplicación, ubicación, consentimiento
+- **Procesos y sistema:** matar proceso, carga del sistema, arranque, gestor de arranque, volcado de memoria, tiempo de actividad, configuración regional, administrador de tareas, usuario actual, variables del sistema, recursos, sistema de inicio, reinicio forzado, arranque dual, arquitectura
+- **Usuarios y seguridad:** cifrado, clave pública, clave privada, firma digital, acceso denegado, doble factor, token, cuenta de invitado, crear usuario, olvidé mi contraseña, contraseña segura, reconocimiento facial, sesión iniciada, sesión caducada, acceso remoto, conexión segura, copia segura, borrado seguro, control parental, permisos de aplicación, consentimiento
 - **Paquetes e instalación:** código fuente, gestor de paquetes, actualización automática, versión nueva, buscar actualizaciones, limpiar paquetes, fuente de software, instalación completa, instalación mínima, ejecutable portátil, paquete roto, conflicto de paquetes
 - **Red e internet:** dirección IP, desconexión, enrutador, velocidad de descarga, proxy, dirección web, servidor web, datos móviles, reconectar, red pública, red privada, red privada virtual, enviado, transferencia de archivos, descarga interrumpida, adaptador de red
 - **Hardware y dispositivos:** portátil, reloj inteligente, unidad de estado sólido, tarjeta gráfica, pantalla táctil, puerto USB, GPS, acelerómetro, lector de tarjetas, consola de juegos, dron, impresora 3D, televisor inteligente, altavoz inteligente, domótica, internet de las cosas, microcontrolador, firmware, cámara web, teclado numérico, puerto de carga, carga inalámbrica, pantalla externa, fuente de poder, sobrecalentamiento, regulador de voltaje, batería baja, dispositivo externo, chip, placa, pantalla de tinta, lector de huellas
-- **Interfaz de escritorio:** clic, cuadro de diálogo, lanzador, mayúsculas, escape, intro, retroceso, tabulador, modo oscuro, tipografía, multitarea, pantalla completa, selector, deslizador, menú contextual, barra de menús, área de trabajo, escritorio virtual, ventana flotante, ordenar ventanas, pantalla de inicio de sesión, salvapantallas, animaciones, barra espaciadora, combinación de teclas, menú de aplicaciones, buscar aplicaciones
-- **Aplicaciones cotidianas:** mensajes, cronómetro, temporizador, notas, procesador de textos, presentación, lector de PDF, galería, reproductor de música, reproductor de video, grabadora de voz, mapas, administrador de archivos, visor de imágenes, banca en línea, lista de tareas, agenda, recordatorio, zona horaria del reloj, libro electrónico, lector de noticias, podcast, carrito de compras, billetera digital, código QR, escaneo de documentos, firma electrónica, formulario, encuesta, aplicación de mensajería, fotos, álbum
-- **Edición y documentos:** párrafo, celda, gráfico, negrita, cursiva, subrayado, guardar como, vista previa, alinear, lista con viñetas, lista numerada, insertar, revisión ortográfica, plantilla, encabezado, sangría, interlineado, salto de página, fórmula, diapositiva, transición, orden alfabético, filtrar datos, gráfico de barras, gráfico circular, tabla dinámica, combinar celdas, guardado automático, historial de cambios, modo lectura, modo edición, solo lectura del documento
-- **Programación:** número entero, número decimal, compilador, error de sintaxis, error de ejecución, recursión, estructura de datos, pila, prueba unitaria, confirmar cambios, solicitud de cambios, integración continua, interfaz de programación, marco de trabajo, refactorizar, depuración, concurrencia, hexadecimal, codificación de caracteres, conflicto de fusión, punto de interrupción, traza de errores, registro de ejecución, cobertura de pruebas, valor por defecto, verdadero, nulo, expresión, bloque de código, copia profunda, hash, mapear, filtrar lista, leer archivo, escribir archivo, serializar, analizar texto, plantilla de código, generador, compilación, enlazar, versión mayor, versión menor, retrocompatible, error crítico
-- **Bases de datos y datos:** clave primaria, índice, relación, transacción, esquema, serialización, análisis de datos, agrupar, total, máximo, mínimo, unir tablas, insertar registro, respaldo, integridad, duplicado, dato, estadística, correlación, visualización, tablero, codificación
+- **Interfaz de escritorio:** clic, cuadro de diálogo, lanzador, mayúsculas, escape, intro, retroceso, tabulador, tipografía, multitarea, pantalla completa, selector, deslizador, menú contextual, barra de menús, área de trabajo, escritorio virtual, ventana flotante, ordenar ventanas, pantalla de inicio de sesión, salvapantallas, animaciones, barra espaciadora, combinación de teclas, menú de aplicaciones, buscar aplicaciones
+- **Aplicaciones cotidianas:** mensajes, cronómetro, temporizador, notas, procesador de textos, presentación, lector de PDF, galería, reproductor de música, reproductor de video, grabadora de voz, mapas, administrador de archivos, visor de imágenes, banca en línea, lista de tareas, agenda, recordatorio, zona horaria del reloj, libro electrónico, lector de noticias, podcast, carrito de compras, billetera digital, código QR, escaneo de documentos, firma electrónica, encuesta, aplicación de mensajería, fotos, álbum
+- **Edición y documentos:** párrafo, celda, negrita, cursiva, subrayado, guardar como, vista previa, lista con viñetas, lista numerada, revisión ortográfica, sangría, interlineado, salto de página, fórmula, diapositiva, transición, orden alfabético, filtrar datos, gráfico de barras, gráfico circular, tabla dinámica, combinar celdas, guardado automático, historial de cambios, modo edición, solo lectura del documento
+- **Programación:** número entero, número decimal, compilador, error de sintaxis, error de ejecución, recursión, estructura de datos, pila, prueba unitaria, confirmar cambios, solicitud de cambios, integración continua, interfaz de programación, marco de trabajo, refactorizar, depuración, concurrencia, hexadecimal, codificación de caracteres, conflicto de fusión, punto de interrupción, traza de errores, registro de ejecución, cobertura de pruebas, valor por defecto, verdadero, nulo, expresión, bloque de código, copia profunda, hash, mapear, filtrar lista, leer archivo, escribir archivo, serializar, generador, compilación, enlazar, versión mayor, versión menor, retrocompatible, error crítico
+- **Bases de datos y datos:** clave primaria, relación, transacción, serialización, total, máximo, mínimo, unir tablas, respaldo, integridad, duplicado, dato, estadística, correlación, visualización, tablero, codificación
 - **Web y nube:** alojamiento web, inicio de sesión, botón de enviar, aplicación web, comercio electrónico, cookies, phishing, blog, reseña, pestaña privada, descargas, enlace roto, página no encontrada, carga lenta, buscar en la web, resultados de búsqueda, abrir en nueva pestaña, página de inicio, mi cuenta, usuario registrado, invitado, avatar, seguidor, mensaje directo
 - **Multimedia:** adelantar, retroceder, transmisión en vivo, edición de video, álbum de fotos, ecualizador, micrófono silenciado, cámara frontal, cámara trasera, flash, zoom de cámara, toma, clip
 - **Inteligencia artificial y automatización:** síntesis de voz, traducción automática, automatización, bot, recomendación, robótica, sensor inteligente, macro, tarea automática, regla automática, activador, corrección automática
-- **Móviles:** aplicación móvil, permisos de la aplicación, modo avión, no molestar, tarjeta SIM, pantalla de inicio, pellizcar, brújula, carga rápida, actualización de aplicaciones, botón de inicio, botón de encendido, llamada perdida, llamada entrante, marcar, contacto favorito, pantalla siempre encendida, modo silencio, modo vibración, hotspot, roaming, cobertura
+- **Móviles:** aplicación móvil, permisos de la aplicación, no molestar, tarjeta SIM, pantalla de inicio, pellizcar, brújula, carga rápida, actualización de aplicaciones, botón de inicio, botón de encendido, llamada perdida, llamada entrante, marcar, contacto favorito, pantalla siempre encendida, hotspot, roaming, cobertura
 - **Servidores y administración:** balanceador de carga, registro de errores, restauración, orquestación, escalado, alta disponibilidad, redundancia, recuperación ante desastres, tiempo de inactividad, entorno de pruebas, proxy inverso, tarea periódica, reinicio del servicio, acceso remoto seguro, administrador de sistemas, copia programada, retención de copias, verificación de copias
-- **Mensajes y estados del sistema:** esperando, no disponible, inválido, no encontrado, permiso denegado, tiempo agotado, aplicar, reintentar, omitir, ¿está seguro?, se perderán los datos, requiere reiniciar, descargando, instalando, completado, pausado, cancelado, guardando, guardado, no se pudo guardar, no se pudo abrir, archivo no encontrado, el archivo ya existe, contraseña incorrecta, operación completada, operación fallida, inténtalo de nuevo, espera un momento, sin resultados, restablecer, general, acerca de, versión actual
+- **Mensajes y estados del sistema:** esperando, no disponible, inválido, no encontrado, permiso denegado, tiempo agotado, aplicar, reintentar, ¿está seguro?, se perderán los datos, requiere reiniciar, descargando, instalando, completado, pausado, cancelado, guardando, guardado, no se pudo guardar, no se pudo abrir, archivo no encontrado, el archivo ya existe, contraseña incorrecta, operación completada, operación fallida, inténtalo de nuevo, espera un momento, sin resultados, restablecer, general, acerca de, versión actual
 
 ## Componibles (hay que fijar el compuesto)
 
 - **Consola y comandos:** buscar texto = kera-nume + doke-beka; directorio personal = doke-kopa-seta + nara-pase; raíz del sistema = nelo-taro + sena-beka; variable de entorno = bara + gora; limpiar pantalla = gase-dare + loke-tabe; código de salida = foma-beka + doke-pema; ver contenido = luma-salo + kopa-kema; cola de archivo = bora-gune + doke-kopa; ancho de línea = kado-gore + loka; programar tarea = foma-beka-dare + daro-pu; repetir comando = kelo-fena + dare-reka; terminar proceso = gune-dare + fela-tase; sesión de terminal = kade-tera + duma-kuma; ventana de terminal = loke-kopa + duma-kuma; copiar y pegar en terminal = dare-se + dare-se-fena + duma-kuma
 - **Archivos y almacenamiento:** nombre de archivo = sena-nara + doke-kopa; archivo oculto = doke-kopa + luma-no; archivo temporal = doke-kopa + dure-po; archivo de texto = doke-kopa + doke-beka; archivo binario = doke-kopa + du-banu; archivo de configuración = doke-kopa + foma-fena; espacio libre = nuse-sena + tulupo; tarjeta de memoria = fedo-kema + mena; recuperar archivo = doke-rude + doke-kopa; ordenar por nombre = raga-dare + sena-nara; buscar archivo = kera-nume + doke-kopa; arrastrar archivo = delo-duma + doke-kopa; unidad de red = kedo + rela-doke; cuota de disco = fese-bema + mena-goda
-- **Procesos y sistema:** segundo plano = du-pose + kuma-sena; módulo del núcleo = mado-palo + meka-gora-doma; actualización del sistema = tame-telo + sena-beka; registro del sistema = telo-tera-mena + sena-beka; fallo del sistema = meka-bosa + sena-beka; reloj del sistema = tera-mede-meka + sena-beka; idioma del sistema = saro-reka + sena-beka; cuello de botella = tume-rela + shupu; imagen del sistema = remu + sena-beka; restaurar sistema = doke-rude + sena-beka; configuración de fábrica = foma-fena + dare-kema-kuma; limpieza del sistema = gase + sena-beka; información del sistema = doke + sena-beka; versión del núcleo = tera-dore + meka-gora-doma
+- **Procesos y sistema:** segundo plano = du-pose + kuma-sena; uso de memoria = kade + mena; uso de procesador = kade + lodu-beka; módulo del núcleo = mado-palo + meka-gora-doma; modo seguro = mode + fadu-fedo; modo de recuperación = mode + doke-rude; actualización del sistema = tame-telo + sena-beka; registro del sistema = telo-tera-mena + sena-beka; fallo del sistema = meka-bosa + sena-beka; reloj del sistema = tera-mede-meka + sena-beka; idioma del sistema = saro-reka + sena-beka; cuello de botella = tume-rela + shupu; imagen del sistema = remu + sena-beka; restaurar sistema = doke-rude + sena-beka; configuración de fábrica = foma-fena + dare-kema-kuma; limpieza del sistema = gase + sena-beka; información del sistema = doke + sena-beka; versión del núcleo = tera-dore + meka-gora-doma
 - **Usuarios y seguridad:** bloqueo de pantalla = fadu-kose + loke-tabe; cambiar contraseña = telo + sena-fadu; llave de seguridad = nado-feke + fadu; cifrar disco = doke-kose + mena-goda; origen desconocido = pado-kore + lare-no; actualización de seguridad = tame-telo + fadu; robo de datos = delo-bosa + doke; estafa en línea = kume-tare-no + loka; cámara y micrófono = datuma + sone-gura-meka; protección de datos = fadu-dare + doke
 - **Paquetes e instalación:** software libre = mado-foma + tulupo; versión anterior = tera-dore + pe; volver a la versión anterior = pe-duma + tera-dore + pe; descargar actualización = lu-doke-gura + tame-telo; reiniciar para actualizar = pado-telo + tame-telo; clave de licencia = kose-sena + pode-beka; acuerdo de licencia = rena-se + pode-beka
 - **Red e internet:** cable de red = kura-rela + rela-doke; puerta de enlace = kuma-nado + kore-rela; paquete de datos = kema-lobe + doke; ancho de banda = kado-gore + sone-naro; punto de acceso = gune-sena + nado; compartir conexión = saro-pema + rela; contraseña de red = sena-fadu + rela-doke; señal débil = sena-pema + faro-po; sin conexión = so + rela; olvidar red = mena-no + rela-doke; velocidad de conexión = sape + rela; prueba de velocidad = kare-mede + sape; nombre de red = sena-nara + rela-doke; dirección de correo = tora + reka-rela; compartir archivo = saro-pema + doke-kopa; tráfico de red = doke-duma + rela-doke; interfaz de red = nara-meka-rela + rela-doke
 - **Hardware y dispositivos:** núcleo del procesador = meka-gora-doma + lodu-beka; puerto de video = suna-meka-kuma + dulu; salida de audio = doke-pema + doke-sone; entrada de audio = doke-gura + doke-sone; tarjeta de sonido = fedo-kema + sone; nivel de batería = tase-pose + enu-kopa; dispositivo conectado = meka-reka + rela-mora; expulsar dispositivo = delo-ba + meka-reka
-- **Interfaz de escritorio:** campo de texto = taro-nelo-kore + doke-beka; barra de desplazamiento = palo-loka + loke-duma; bandeja del sistema = gura-kopa + sena-beka; centro de control = choma + tera-dore-mena; atajo de teclado = sape-nado + maku-tabe; lector de pantalla = lodu-nara + loke-tabe; tamaño de letra = gore + beka-palo; teclado en pantalla = maku-tabe + loke-tabe; barra de estado = palo-loka + te-dore; cambiar de ventana = telo + loke-kopa; icono de programa = sena-gore-po + mado-foma; papelera de reciclaje = dabo-kopa + kade-pu-kelo; pantalla de bloqueo = loke-tabe + fadu-kose; ahorro de energía = bado-fena + enu; color de acento = salo-lafe + sone-faro; sonido del sistema = sone + sena-beka; ratón lento = batupu + sape-po; velocidad del puntero = sape + pose-feke; contraste alto = balo + go-gore; tecla de función = maku-tada + funa; tecla de flecha = maku-tada + duma-sena; tecla de borrar = maku-tada + nuse-dare; copiar y pegar = dare-se + dare-se-fena
+- **Interfaz de escritorio:** campo de texto = taro-nelo-kore + doke-beka; barra de desplazamiento = palo-loka + loke-duma; bandeja del sistema = gura-kopa + sena-beka; centro de control = choma + tera-dore-mena; atajo de teclado = sape-nado + maku-tabe; modo oscuro = mode + salo-po; lector de pantalla = lodu-nara + loke-tabe; tamaño de letra = gore + beka-palo; teclado en pantalla = maku-tabe + loke-tabe; barra de estado = palo-loka + te-dore; cambiar de ventana = telo + loke-kopa; icono de programa = sena-gore-po + mado-foma; papelera de reciclaje = dabo-kopa + kade-pu-kelo; pantalla de bloqueo = loke-tabe + fadu-kose; ahorro de energía = bado-fena + enu; color de acento = salo-lafe + sone-faro; sonido del sistema = sone + sena-beka; ratón lento = batupu + sape-po; velocidad del puntero = sape + pose-feke; contraste alto = balo + go-gore; tecla de función = maku-tada + funa; tecla de flecha = maku-tada + duma-sena; tecla de borrar = maku-tada + nuse-dare; copiar y pegar = dare-se + dare-se-fena
 - **Aplicaciones cotidianas:** editor de texto = lodu-beka + doke-beka; tienda en línea = kume-kuma + loka; pago en línea = fedo + loka; llamada de voz = shuse + reka-sone-dore; buzón de voz = reka-sena-kopa + reka-sone-dore
-- **Edición y documentos:** seleccionar todo = dese-kera + kema-fese; tipo de letra = doke-dore + beka-palo; pie de página = kalu-gune + lodu-tabe; número de página = banu + lodu-tabe; ordenar datos = raga-dare + doke; versión del documento = tera-dore + beka-kema; compartir documento = saro-pema + beka-kema
-- **Programación:** base de código = poru-gura + foma-beka; fuga de memoria = kose-bosa + mena; versión de código = tera-dore + foma-beka; paso a paso = nado + nado; módulo de prueba = mado-palo + kare-mede; parámetro opcional = funa-doke + moke-no; diccionario de datos = reka-doke + doke; ordenar lista = raga-dare + doke-raga; buscar en lista = kera-nume + doke-raga; entrada y salida = doke-gura + doke-pema; paquete de código = kema-lobe + foma-beka; dependencia de código = moke-rela + foma-beka; parche de código = rude-mado + foma-beka
-- **Bases de datos y datos:** registro de datos = telo-tera-mena + doke; formato de archivo = dore-mode + doke-kopa; almacén de datos = kema-seta-kuma + doke; columna de datos = kola + doke; fila de datos = raga + doke; actualizar registro = tame-telo + telo-tera-mena; borrar registro = nuse-dare + telo-tera-mena; copia de la base de datos = dare-se-fadu + poru-gura + doke; valor vacío = bado + nuse; conjunto de datos = seta + doke; exportar datos = doke-duma-ba + doke; importar datos = doke-duma-bo + doke; limpiar datos = gase-dare + doke; formato de fecha = dore-mode + loda-sena; formato de número = dore-mode + banu
+- **Edición y documentos:** seleccionar todo = dese-kera + kema-fese; tipo de letra = doke-dore + beka-palo; pie de página = kalu-gune + lodu-tabe; número de página = banu + lodu-tabe; ordenar datos = raga-dare + doke; versión del documento = tera-dore + beka-kema; compartir documento = saro-pema + beka-kema; modo lectura = mode + lodu
+- **Programación:** base de código = poru-gura + foma-beka; fuga de memoria = kose-bosa + mena; versión de código = tera-dore + foma-beka; paso a paso = nado + nado; módulo de prueba = mado-palo + kare-mede; parámetro opcional = funa-doke + moke-no; diccionario de datos = reka-doke + doke; ordenar lista = raga-dare + doke-raga; buscar en lista = kera-nume + doke-raga; entrada y salida = doke-gura + doke-pema; analizar texto = palo-karo + doke-beka; plantilla de código = foma-dore + foma-beka; paquete de código = kema-lobe + foma-beka; dependencia de código = moke-rela + foma-beka; parche de código = rude-mado + foma-beka
+- **Bases de datos y datos:** registro de datos = telo-tera-mena + doke; formato de archivo = dore-mode + doke-kopa; análisis de datos = palo-karo + doke; almacén de datos = kema-seta-kuma + doke; columna de datos = kola + doke; fila de datos = raga + doke; insertar registro = bo-fena + telo-tera-mena; actualizar registro = tame-telo + telo-tera-mena; borrar registro = nuse-dare + telo-tera-mena; copia de la base de datos = dare-se-fadu + poru-gura + doke; valor vacío = bado + nuse; conjunto de datos = seta + doke; exportar datos = doke-duma-ba + doke; importar datos = doke-duma-bo + doke; limpiar datos = gase-dare + doke; formato de fecha = dore-mode + loda-sena; formato de número = dore-mode + banu
 - **Web y nube:** servicio en la nube = galo-mado + sura-suna; almacenamiento en la nube = mena-kopa + sura-suna; registro de usuario = telo-tera-mena + nara-kade; comentario en línea = doke-reka + loka; historial de navegación = kade-mena + rela-duma; extensión del navegador = kopa-dore + gora-rela-duma; error del servidor = kare-no + meka-pema; compartir enlace = saro-pema + kore-rela; copiar enlace = dare-se + kore-rela; actualizar página = tame-telo + lodu-tabe; cerrar sesión en línea = kose + kade-tera + loka
 - **Multimedia:** formato de imagen = dore-mode + remu; formato de audio = dore-mode + doke-sone; brillo de imagen = salo-gore + remu; lista de reproducción = doke-raga + suma-dare; volumen alto = bola + go-gore; velocidad de reproducción = sape + suma-dare; siguiente pista = pu-nado + sone-sora; pista anterior = sone-sora + pe; pantalla de video = loke-tabe + dulu; calidad de imagen = lafe + remu; compresión de video = doke-gore-po + dulu
 - **Inteligencia artificial y automatización:** reconocimiento de voz = lare-gade + reka-sone-dore; visión por computadora = luma-salo + meka-mado; reconocimiento de texto = lare-gade + doke-beka; flujo de trabajo = suna-duma + daro
-- **Móviles:** ahorro de batería = bado-fena + enu-kopa; mensaje de texto = reka-sena + doke-beka; rotación de pantalla = loda + loke-tabe; copia en la nube = dare-se-fadu + sura-suna; botón de volumen = lorudu + bola; teclado del teléfono = maku-tabe + pegu; número de teléfono = banu + pegu; bloquear número = fadu-kose + banu; sin señal = so + sena-pema; mensaje multimedia = reka-sena + remu-sone; buzón de entrada = reka-sena-kopa + doke-gura
+- **Móviles:** modo avión = mode + sura-meka; ahorro de batería = bado-fena + enu-kopa; mensaje de texto = reka-sena + doke-beka; rotación de pantalla = loda + loke-tabe; copia en la nube = dare-se-fadu + sura-suna; botón de volumen = lorudu + bola; teclado del teléfono = maku-tabe + pegu; número de teléfono = banu + pegu; bloquear número = fadu-kose + banu; modo silencio = mode + sone-nuse; modo vibración = mode + kelo-duma; sin señal = so + sena-pema; mensaje multimedia = reka-sena + remu-sone; buzón de entrada = reka-sena-kopa + doke-gura
 - **Servidores y administración:** imagen de contenedor = remu + kopa; entorno de producción = gora + dare-bema; certificado de seguridad = lare-sena + fadu; centro de datos = choma + doke; máquina física = meka + lare-fasa; configuración del servidor = foma-fena + meka-pema; estado del servicio = te-dore + galo-mado; arrancar servicio = meka-pado + galo-mado; detener servicio = dure-gune + galo-mado; habilitar servicio = pode-tare + galo-mado; deshabilitar servicio = pode-no + galo-mado; registro del servicio = telo-tera-mena + galo-mado; llave de acceso = nado-feke + nado; usuario del servicio = nara-kade + galo-mado
 - **Mensajes y estados del sistema:** sin espacio = so + nuse-sena; actualización disponible = tame-telo + nado-tare; nombre no válido = sena-nara + kare-mora; más información = pa + doke; ver detalles = luma-salo + palo-doke
 
@@ -89,7 +89,7 @@ Con las construcciones componibles resueltas se llegaría a 59 %. Meta: 80 % con
 | comprimir | hay | doke-gore-po |
 | descomprimir | hay | doke-gore-pa |
 | enlace simbólico | falta |  |
-| propietario | falta |  |
+| propietario | hay | pase-nara |
 | ejecutar | hay | mado-dare |
 | directorio actual | falta |  |
 | directorio personal | componible | doke-kopa-seta + nara-pase |
@@ -123,14 +123,14 @@ Con las construcciones componibles resueltas se llegaría a 59 %. Meta: 80 % con
 | ver contenido | componible | luma-salo + kopa-kema |
 | editar | falta |  |
 | concatenar | falta |  |
-| cabecera | falta |  |
+| cabecera | hay | tume-beka |
 | cola de archivo | componible | bora-gune + doke-kopa |
 | ancho de línea | componible | kado-gore + loka |
 | expresión regular | falta |  |
 | sustituir | hay | kume-dare |
 | extraer | hay | delo-ba |
 | unir | falta |  |
-| dividir | falta |  |
+| dividir | hay | palo-dare |
 | programar tarea | componible | foma-beka-dare + daro-pu |
 | repetir comando | componible | kelo-fena + dare-reka |
 | tiempo de espera | falta |  |
@@ -215,8 +215,8 @@ Con las construcciones componibles resueltas se llegaría a 59 %. Meta: 80 % con
 | intercambio | hay | kume |
 | procesador | hay | lodu-beka, mado-kore |
 | carga del sistema | falta |  |
-| uso de memoria | falta |  |
-| uso de procesador | falta |  |
+| uso de memoria | componible | kade + mena |
+| uso de procesador | componible | kade + lodu-beka |
 | arranque | falta |  |
 | gestor de arranque | falta |  |
 | núcleo | hay | meka-gora-doma |
@@ -228,8 +228,8 @@ Con las construcciones componibles resueltas se llegaría a 59 %. Meta: 80 % con
 | reiniciar | hay | pado-telo |
 | suspender | hay | meka-sule |
 | hibernar | hay | sule-pa |
-| modo seguro | falta |  |
-| modo de recuperación | falta |  |
+| modo seguro | componible | mode + fadu-fedo |
+| modo de recuperación | componible | mode + doke-rude |
 | actualización del sistema | componible | tame-telo + sena-beka |
 | versión | hay | tera-dore |
 | parche | hay | rude-mado |
@@ -328,7 +328,7 @@ Con las construcciones componibles resueltas se llegaría a 59 %. Meta: 80 % con
 | control parental | falta |  |
 | permisos de aplicación | falta |  |
 | cámara y micrófono | componible | datuma + sone-gura-meka |
-| ubicación | falta |  |
+| ubicación | hay | kore |
 | protección de datos | componible | fadu-dare + doke |
 | consentimiento | falta |  |
 
@@ -567,7 +567,7 @@ Con las construcciones componibles resueltas se llegaría a 59 %. Meta: 80 % con
 | brillo | hay | salo-gore |
 | volumen | hay | bola, sone-gore |
 | silenciar | hay | sone-nuse |
-| modo oscuro | falta |  |
+| modo oscuro | componible | mode + salo-po |
 | accesibilidad | hay | nado-lafe |
 | lector de pantalla | componible | lodu-nara + loke-tabe |
 | tamaño de letra | componible | gore + beka-palo |
@@ -667,7 +667,7 @@ Con las construcciones componibles resueltas se llegaría a 59 %. Meta: 80 % con
 | código QR | falta |  |
 | escaneo de documentos | falta |  |
 | firma electrónica | falta |  |
-| formulario | falta |  |
+| formulario | hay | doke-gura-tabe |
 | encuesta | falta |  |
 | aplicación de mensajería | falta |  |
 | llamada de voz | componible | shuse + reka-sone-dore |
@@ -686,7 +686,7 @@ Con las construcciones componibles resueltas se llegaría a 59 %. Meta: 80 % con
 | fila | hay | raga |
 | celda | falta |  |
 | tabla | hay | delo-nuse-tabe, raga-kola |
-| gráfico | falta |  |
+| gráfico | hay | banu-remu |
 | formato | hay | dore-mode |
 | negrita | falta |  |
 | cursiva | falta |  |
@@ -710,16 +710,16 @@ Con las construcciones componibles resueltas se llegaría a 59 %. Meta: 80 % con
 | margen | hay | fese-sapa |
 | tipo de letra | componible | doke-dore + beka-palo |
 | color | hay | salo-lafe |
-| alinear | falta |  |
+| alinear | hay | se-pose |
 | lista con viñetas | falta |  |
 | lista numerada | falta |  |
 | imagen | hay | remu, salo-sena |
-| insertar | falta |  |
+| insertar | hay | bo-fena |
 | revisión ortográfica | falta |  |
 | comentario | hay | doke-reka |
-| plantilla | falta |  |
+| plantilla | hay | foma-dore |
 | documento | hay | beka-kema |
-| encabezado | falta |  |
+| encabezado | hay | tume-beka |
 | pie de página | componible | kalu-gune + lodu-tabe |
 | número de página | componible | banu + lodu-tabe |
 | sangría | falta |  |
@@ -742,7 +742,7 @@ Con las construcciones componibles resueltas se llegaría a 59 %. Meta: 80 % con
 | historial de cambios | falta |  |
 | versión del documento | componible | tera-dore + beka-kema |
 | compartir documento | componible | saro-pema + beka-kema |
-| modo lectura | falta |  |
+| modo lectura | componible | mode + lodu |
 | modo edición | falta |  |
 | solo lectura del documento | falta |  |
 
@@ -838,8 +838,8 @@ Con las construcciones componibles resueltas se llegaría a 59 %. Meta: 80 % con
 | leer archivo | falta |  |
 | escribir archivo | falta |  |
 | serializar | falta |  |
-| analizar texto | falta |  |
-| plantilla de código | falta |  |
+| analizar texto | componible | palo-karo + doke-beka |
+| plantilla de código | componible | foma-dore + foma-beka |
 | generador | falta |  |
 | compilación | falta |  |
 | enlazar | falta |  |
@@ -862,18 +862,18 @@ Con las construcciones componibles resueltas se llegaría a 59 %. Meta: 80 % con
 | campo | hay | taro-nelo-kore |
 | clave primaria | falta |  |
 | consulta | hay | ka-doke |
-| índice | falta |  |
+| índice | hay | sena-raga |
 | relación | falta |  |
 | transacción | falta |  |
-| esquema | falta |  |
+| esquema | hay | dore-remu |
 | formato de archivo | componible | dore-mode + doke-kopa |
 | serialización | falta |  |
 | compresión | hay | doke-gore-po |
-| análisis de datos | falta |  |
+| análisis de datos | componible | palo-karo + doke |
 | almacén de datos | componible | kema-seta-kuma + doke |
 | caché | hay | mena-sape |
 | filtro | hay | delo-mado |
-| agrupar | falta |  |
+| agrupar | hay | seta-dare |
 | total | falta |  |
 | promedio | hay | baga |
 | máximo | falta |  |
@@ -882,7 +882,7 @@ Con las construcciones componibles resueltas se llegaría a 59 %. Meta: 80 % con
 | columna de datos | componible | kola + doke |
 | fila de datos | componible | raga + doke |
 | unir tablas | falta |  |
-| insertar registro | falta |  |
+| insertar registro | componible | bo-fena + telo-tera-mena |
 | actualizar registro | componible | tame-telo + telo-tera-mena |
 | borrar registro | componible | nuse-dare + telo-tera-mena |
 | copia de la base de datos | componible | dare-se-fadu + poru-gura + doke |
@@ -1036,7 +1036,7 @@ Con las construcciones componibles resueltas se llegaría a 59 %. Meta: 80 % con
 |---|---|---|
 | aplicación móvil | falta |  |
 | permisos de la aplicación | falta |  |
-| modo avión | falta |  |
+| modo avión | componible | mode + sura-meka |
 | no molestar | falta |  |
 | ahorro de batería | componible | bado-fena + enu-kopa |
 | tarjeta SIM | falta |  |
@@ -1068,8 +1068,8 @@ Con las construcciones componibles resueltas se llegaría a 59 %. Meta: 80 % con
 | contacto favorito | falta |  |
 | bloquear número | componible | fadu-kose + banu |
 | pantalla siempre encendida | falta |  |
-| modo silencio | falta |  |
-| modo vibración | falta |  |
+| modo silencio | componible | mode + sone-nuse |
+| modo vibración | componible | mode + kelo-duma |
 | hotspot | falta |  |
 | roaming | falta |  |
 | cobertura | falta |  |
@@ -1126,7 +1126,7 @@ Con las construcciones componibles resueltas se llegaría a 59 %. Meta: 80 % con
 | Concepto | Estado | Owee |
 |---|---|---|
 | éxito | hay | kare-fese |
-| fallo | hay | meka-bosa |
+| fallo | hay | meka-bosa, kare-no |
 | cargando | hay | gura-dure |
 | esperando | falta |  |
 | listo | hay | te-pode |
@@ -1150,7 +1150,7 @@ Con las construcciones componibles resueltas se llegaría a 59 %. Meta: 80 % con
 | aceptar | hay | dese-gura |
 | aplicar | falta |  |
 | reintentar | falta |  |
-| omitir | falta |  |
+| omitir | hay | paku-no |
 | continuar | hay | pu-duma |
 | atrás | hay | pe-duma |
 | siguiente | hay | pu-nado |

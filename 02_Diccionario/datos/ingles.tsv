@@ -328,7 +328,7 @@ fuko	potato
 mugo	corn
 kumedo	social network
 fobo	fable
-reshu	summary
+reshu	summary / summarize
 nolu	onion
 shuko	carrot
 lepu	spinach
@@ -772,7 +772,7 @@ nelo-doke	data tree
 rela-seta	graph
 doke-gura	data input
 doke-pema	data output
-nuse-dare	to delete / delete
+nuse-dare	to delete / delete / removal
 dare-se	to copy / duplicate
 tera-dore	version
 tera-dore-mena	version control
@@ -785,7 +785,7 @@ reka-rela	email / mail
 sena-fadu	password
 doke-kose	to encrypt
 doke-bure	to decrypt
-kare-no	error
+kare-no	error / failure / fail
 bomo-kera	to debug
 kare-mede	test / check / verify
 meka-rena	artificial intelligence
@@ -794,7 +794,7 @@ doke-fela	training data
 foma-fena	settings / configure
 meka-gune	to shut down
 meka-sule	to suspend
-saku-reka	warning
+saku-reka	warning / notice
 seta-nado	menu
 loke-kopa	window
 tada-sena	button
@@ -802,7 +802,7 @@ dabo-kopa	trash
 meka-tabe	desktop
 enu-kopa	battery
 sone-gore	sound volume
-salo-gore	brightness
+salo-gore	brightness / luminosity
 rela-sura	wireless network
 meka-beka	printer
 pe-telo	to undo
@@ -1093,7 +1093,7 @@ lare-no	unknown / mystery
 bema-nuse	none / no
 pado-foma	default
 dese-seta	options / option
-doke-reka	comment
+doke-reka	comment / annotation
 kare-fese	success
 pa-lare	advanced
 pode-no	disabled / inactive / deactivate / disable
@@ -1118,7 +1118,7 @@ delo-nuse	cut / trim / crop
 pado-kore	source
 gade-kare	authentication
 rela-nado	port
-pu-duma	continue / resume
+pu-duma	continue / resume / advance
 pode-beka	license
 beka-dare	print / printing
 luma-duma	browse
@@ -1129,7 +1129,7 @@ loda-sena	date
 gu-tabe	background
 lafe-seta	attributes / properties
 sena-kema	label
-luma-pode	visible
+luma-pode	visible / visibility
 meka-pado	turn on / boot
 dure-gune	stop / interrupt
 gore-pa-dare	maximize
@@ -1164,7 +1164,7 @@ sado-dare	heal
 naro-meka	bus
 kalu-meka	bicycle
 delo-duma	drag
-delo-gune	drop
+delo-gune	drop / discard
 tada-kade	press
 loke-duma	scroll
 doke-duma-bo	import
@@ -1233,7 +1233,7 @@ mena-goda	disk
 mena-ba	external storage
 meka-gora-doma	kernel
 rela-le	local network
-mado-foma-fena	to install
+mado-foma-fena	to install / installation
 mado-foma-nuse	to uninstall
 mado-foma-kuma	software repository
 lu-doke-gura	to download
@@ -1622,7 +1622,7 @@ tare-rena	to believe
 mena-no	to forget
 pode-dare	to try
 gune-kera	to achieve
-luma-kera	to find
+luma-kera	to find / detect / detection
 pase-no	to lose
 delo-to	to take
 delo-de	to bring
@@ -1841,7 +1841,7 @@ dure-po	temporary
 saro-pase	public
 maku-dare	manual
 galo-mado	service
-mado-palo	module
+mado-palo	module / component
 sena-pema	signal
 fese-loka	border
 fese-sapa	margin
@@ -1882,7 +1882,7 @@ nado-gune	unmount
 dore-fena	format (a disk)
 doke-gade	metadata
 tera-gogu	snapshot
-fese-bema	quota
+fese-bema	quota / threshold
 funa-doke	parameter / argument
 tora-fena	redirect
 sena-gade	alias
@@ -1955,7 +1955,7 @@ meka-galo	virtual assistant
 lare-gade	recognition
 lare-pu	prediction
 fena-seta	classify / classification
-reka-galo	suggestion
+reka-galo	suggestion / advice
 maku-reka	gesture
 tada-duma	swipe
 kelo-duma	vibration
@@ -1967,7 +1967,7 @@ mede-doke	metric
 ka-doke	query
 fese-sena	separator
 kare-dare	adjust
-paku-no	ignore
+paku-no	ignore / skip
 suma-kema	living being
 suma-no	dead
 salo-lobe	shadow
@@ -1993,7 +1993,7 @@ gura-dure	loading
 kose-bosa	leak
 gade-tare-no	impersonation
 kume-tare-no	scam
-kare-lodu	audit
+kare-lodu	audit / review
 rela-pode	compatibility
 gule-kade-no	obsolete
 kema-rela	merge
@@ -2014,13 +2014,40 @@ nado-duma	access
 raga-dare	sort
 to-kore	destination
 duma-sena	arrow
-kola-raga	grid
+kola-raga	grid / tile
 fadu-bure	unlock
 go-gu-telo	invert
 bure-kose	toggle
-bo-fena	include
+bo-fena	include / insert
 po-dare	reduce
-pa-dare	increase
+pa-dare	increase / expand
 rela-kore	node
 remu-palo	frame
-bade-dare	manage
+bade-dare	manage / management
+naro-foma	organization
+dore-remu	diagram
+banu-remu	chart
+sena-raga	index
+doke-gura-tabe	form
+remu-dare	draw
+se-pose	align
+dase-tera	interval
+faro-dare	force
+sena-bure	decode
+pa-palo	additional
+pado-mode	default
+dare-mode	behavior
+foma-dore	template
+go-kore	upper
+gu-kore	lower
+pe-tame	recent
+sone-dabo	noise
+paku-bosa	blur
+remu-tabe	canvas
+salo-nado	transparent
+tume-beka	header
+palo-karo	analyze
+seta-dare	group
+palo-dare	divide
+remu-delo	capture
+kuna-suna-po	drizzle

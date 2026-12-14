@@ -20,7 +20,9 @@ N = int(sys.argv[sys.argv.index("-n") + 1]) if "-n" in sys.argv else 150
 # palabras gramaticales: en Owee las cubren operadores y partículas, no raíces de contenido
 FUNC = set("""a al ante bajo con contra de del desde durante en entre hacia hasta mediante para por según sin sobre tras el la los las un una unos unas lo
 y e o u ni que como cuando donde si no ni pero sino más menos muy ya aún este esta estos estas ese esa esos esas aquel mi tu su mis tus sus
-se me te nos le les es son ser fue está están hay del al ha han he sea sean puede pueden""".split())
+se me te nos le les es son ser fue está están hay del al ha han he sea sean puede pueden
+tiene tienes tienen has haces haz debe deben pudo puedes quieres quiere iban cada cualquier varios demasiado solo sólo uno cinco otro otra otros primer tercer
+this your with page application try connect apps passwords you the and for from""".split())   # auxiliares, cuantificadores, números y textos en inglés sin traducir
 
 
 import unicodedata
@@ -88,7 +90,7 @@ def textos_pak(ruta):
         except UnicodeDecodeError: pass
 
 
-def cubierta(w): return w in PRES or any(x in L for x in lemas(w))
+def cubierta(w): return w in PRES or w.rstrip("s") in PRES or any(x in L for x in lemas(w))
 
 
 def main():

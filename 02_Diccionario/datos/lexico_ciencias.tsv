@@ -95,7 +95,7 @@ fuko	fu-ko	raíz técnica	papa	APROBADA	Alimentos	Alimentos (lote 6)
 mugo	mu-go	raíz técnica	maíz	APROBADA	Alimentos	Alimentos (lote 6)	
 kumedo	ku-me-do	raíz técnica	red social (raíz nueva: kume + do)	APROBADA	Informática y redes	Ampliación diaria (lote 15)	
 fobo	fo-bo	raíz técnica	fábula (relato con moraleja)	APROBADA	Términos del sitio	Términos del sitio y la literatura (lote 18)	
-reshu	re-shu	raíz técnica	resumen (texto corto de un texto)	APROBADA	Términos del sitio	Términos del sitio y la literatura (lote 18)	
+reshu	re-shu	raíz técnica	resumen / resumir (texto corto de un texto)	APROBADA	Términos del sitio	Términos del sitio y la literatura (lote 18)	
 nolu	no-lu	raíz técnica	cebolla	APROBADA	Verduras	Raíces propias para alimentos y animales (lote 19)	
 shuko	shu-ko	raíz técnica	zanahoria	APROBADA	Verduras	Raíces propias para alimentos y animales (lote 19)	
 lepu	le-pu	raíz técnica	espinaca	APROBADA	Verduras	Raíces propias para alimentos y animales (lote 19)	
@@ -539,7 +539,7 @@ nelo-doke	nelo-doke	construcción	árbol de datos (planta de datos)	APROBADA	Dat
 rela-seta	rela-seta	construcción	grafo (conjunto de conexiones)	APROBADA	Datos	Informática	
 doke-gura	doke-gura	construcción	entrada de datos (datos que entran)	APROBADA	Datos	Informática	
 doke-pema	doke-pema	construcción	salida de datos (datos que salen)	APROBADA	Datos	Informática	
-nuse-dare	nuse-dare	construcción	borrar / eliminar (hacer vacío)	APROBADA	Datos	Informática	
+nuse-dare	nuse-dare	construcción	borrar / eliminar / eliminación (hacer vacío)	APROBADA	Datos	Informática	
 dare-se	dare-se	construcción	copiar / duplicar (hacer igual)	APROBADA	Datos	Informática	
 tera-dore	tera-dore	construcción	versión (forma en el tiempo)	APROBADA	Datos	Informática	
 tera-dore-mena	tera-dore-mena	construcción	control de versiones (memoria de versiones)	APROBADA	Datos	Informática	
@@ -552,7 +552,7 @@ reka-rela	reka-rela	construcción	correo electrónico / correo (mensaje por cone
 sena-fadu	sena-fadu	construcción	contraseña (signo de seguridad)	APROBADA	Seguridad	Informática	
 doke-kose	doke-kose	construcción	cifrar (datos cerrados)	APROBADA	Seguridad	Informática	
 doke-bure	doke-bure	construcción	descifrar (datos abiertos)	APROBADA	Seguridad	Informática	
-kare-no	kare-no	construcción	error (no corrección)	APROBADA	Calidad y depuración	Informática	
+kare-no	kare-no	construcción	error / fallo / fallar (no corrección)	APROBADA	Calidad y depuración	Informática	
 bomo-kera	bomo-kera	construcción	depurar (obtener el bug)	APROBADA	Calidad y depuración	Informática	
 kare-mede	kare-mede	construcción	prueba / test / comprobar / verificar (medir la corrección)	APROBADA	Calidad y depuración	Informática	
 meka-rena	meka-rena	construcción	inteligencia artificial (máquina que piensa)	APROBADA	Inteligencia artificial	Informática	
@@ -561,7 +561,7 @@ doke-fela	doke-fela	construcción	datos de entrenamiento (datos que enseñan)	AP
 foma-fena	foma-fena	construcción	configuración / configurar (poner reglas)	APROBADA	Menús y sistema	Interfaz	
 meka-gune	meka-gune	construcción	apagar (fin de la máquina)	APROBADA	Menús y sistema	Interfaz	
 meka-sule	meka-sule	construcción	suspender (la máquina duerme)	APROBADA	Menús y sistema	Interfaz	
-saku-reka	saku-reka	construcción	advertencia (mensaje de alerta)	APROBADA	Menús y sistema	Interfaz	
+saku-reka	saku-reka	construcción	advertencia / aviso (mensaje de alerta)	APROBADA	Menús y sistema	Interfaz	
 seta-nado	seta-nado	construcción	menú (conjunto de accesos)	APROBADA	Elementos	Interfaz	
 loke-kopa	loke-kopa	construcción	ventana de programa (contenedor para el ojo)	APROBADA	Elementos	Interfaz	
 tada-sena	tada-sena	construcción	botón (signo de contacto)	APROBADA	Elementos	Interfaz	
@@ -569,7 +569,7 @@ dabo-kopa	dabo-kopa	construcción	papelera (contenedor de suciedad)	APROBADA	Ele
 meka-tabe	meka-tabe	construcción	escritorio (superficie de la máquina)	APROBADA	Elementos	Interfaz	
 enu-kopa	enu-kopa	construcción	batería (contenedor de energía)	APROBADA	Equipo	Interfaz	
 sone-gore	sone-gore	construcción	volumen de sonido (tamaño del sonido)	APROBADA	Equipo	Interfaz	
-salo-gore	salo-gore	construcción	brillo (tamaño de la luz)	APROBADA	Equipo	Interfaz	
+salo-gore	salo-gore	construcción	brillo / luminosidad (tamaño de la luz)	APROBADA	Equipo	Interfaz	
 rela-sura	rela-sura	construcción	red inalámbrica (conexión del aire)	APROBADA	Equipo	Interfaz	
 meka-beka	meka-beka	construcción	impresora (máquina de escritura)	APROBADA	Equipo	Interfaz	
 pe-telo	pe-telo	construcción	deshacer (cambio al pasado)	APROBADA	Acciones	Interfaz	
@@ -860,7 +860,7 @@ lare-no	lare-no	construcción	desconocido / misterio (no saber)	APROBADA	Interfa
 bema-nuse	bema-nuse	construcción	ninguno / ningún (cantidad vacía)	APROBADA	Interfaz	Interfaz 3 (lote 5)	
 pado-foma	pado-foma	construcción	predeterminado (regla inicial)	APROBADA	Interfaz	Interfaz 3 (lote 5)	
 dese-seta	dese-seta	construcción	opciones / opción (conjunto de decisiones)	APROBADA	Interfaz	Interfaz 3 (lote 5)	
-doke-reka	doke-reka	construcción	comentario (información comunicada)	APROBADA	Interfaz	Interfaz 3 (lote 5)	
+doke-reka	doke-reka	construcción	comentario / anotación (información comunicada)	APROBADA	Interfaz	Interfaz 3 (lote 5)	
 kare-fese	kare-fese	construcción	éxito (corrección completa)	APROBADA	Interfaz	Interfaz 3 (lote 5)	
 pa-lare	pa-lare	construcción	avanzado (más saber)	APROBADA	Interfaz	Interfaz 3 (lote 5)	
 pode-no	pode-no	construcción	desactivado / inactivo / desactivar / deshabilitar (sin posibilidad)	APROBADA	Interfaz	Interfaz 3 (lote 5)	
@@ -885,7 +885,7 @@ delo-nuse	delo-nuse	construcción	cortar / recortar (tomar y dejar vacío)	APROB
 pado-kore	pado-kore	construcción	origen (lugar de comienzo)	APROBADA	Interfaz	Interfaz 3 (lote 5)	
 gade-kare	gade-kare	construcción	autenticación (identidad correcta)	APROBADA	Interfaz	Interfaz 3 (lote 5)	
 rela-nado	rela-nado	construcción	puerto de red (acceso de la red)	APROBADA	Interfaz	Interfaz 3 (lote 5)	
-pu-duma	pu-duma	construcción	continuar / reanudar (hacer duración)	APROBADA	Interfaz	Interfaz 3 (lote 5)	
+pu-duma	pu-duma	construcción	continuar / reanudar / avanzar (hacer duración)	APROBADA	Interfaz	Interfaz 3 (lote 5)	
 pode-beka	pode-beka	construcción	licencia (permiso escrito)	APROBADA	Interfaz	Interfaz 3 (lote 5)	
 beka-dare	beka-dare	construcción	imprimir / impresión (hacer escritura)	APROBADA	Interfaz	Interfaz 3 (lote 5)	
 luma-duma	luma-duma	construcción	examinar (moverse mirando)	APROBADA	Interfaz	Interfaz 3 (lote 5)	
@@ -896,7 +896,7 @@ loda-sena	loda-sena	construcción	fecha (signo del día)	APROBADA	Interfaz	Inter
 gu-tabe	gu-tabe	construcción	fondo (superficie de abajo)	APROBADA	Interfaz	Interfaz 3 (lote 5)	
 lafe-seta	lafe-seta	construcción	atributos / propiedades (conjunto de cualidades)	APROBADA	Interfaz	Interfaz 3 (lote 5)	
 sena-kema	sena-kema	construcción	etiqueta (signo del objeto)	APROBADA	Interfaz	Interfaz 3 (lote 5)	
-luma-pode	luma-pode	construcción	visible (se puede percibir)	APROBADA	Interfaz	Interfaz 3 (lote 5)	
+luma-pode	luma-pode	construcción	visible / visibilidad (se puede percibir)	APROBADA	Interfaz	Interfaz 3 (lote 5)	
 meka-pado	meka-pado	construcción	encender / arrancar (comienzo de la máquina)	APROBADA	Interfaz	Interfaz 3 (lote 5)	
 dure-gune	dure-gune	construcción	detener / interrumpir (fin de la duración)	APROBADA	Interfaz	Interfaz 3 (lote 5)	
 gore-pa-dare	gore-pa-dare	construcción	maximizar (hacer grande)	APROBADA	Interfaz	Interfaz 3 (lote 5)	
@@ -931,11 +931,11 @@ sado-dare	sado-dare	construcción	sanar (hacer salud)	APROBADA	Vida diaria 2	Vid
 naro-meka	naro-meka	construcción	autobús (máquina de la comunidad)	APROBADA	Vida diaria 2	Vida diaria 2 (lote 7)	
 kalu-meka	kalu-meka	construcción	bicicleta (máquina de pierna)	APROBADA	Vida diaria 2	Vida diaria 2 (lote 7)	
 delo-duma	delo-duma	construcción	arrastrar (tomar y mover)	APROBADA	Vida diaria 2	Vida diaria 2 (lote 7)	
-delo-gune	delo-gune	construcción	soltar (fin de tomar)	APROBADA	Vida diaria 2	Vida diaria 2 (lote 7)	
+delo-gune	delo-gune	construcción	soltar / descartar (fin de tomar)	APROBADA	Vida diaria 2	Vida diaria 2 (lote 7)	
 tada-kade	tada-kade	construcción	pulsar (hacer contacto)	APROBADA	Vida diaria 2	Vida diaria 2 (lote 7)	
 loke-duma	loke-duma	construcción	desplazar / desplazamiento (mover la vista)	APROBADA	Vida diaria 2	Vida diaria 2 (lote 7)	
-doke-duma-bo	doke-duma-bo	construcción	importar (datos que entran)	APROBADA	Vida diaria 2	Vida diaria 2 (lote 7)	
-doke-duma-ba	doke-duma-ba	construcción	exportar (datos que salen)	APROBADA	Vida diaria 2	Vida diaria 2 (lote 7)	
+doke-duma-bo	doke-duma-bo	construcción	importar / importación (datos que entran)	APROBADA	Vida diaria 2	Vida diaria 2 (lote 7)	
+doke-duma-ba	doke-duma-ba	construcción	exportar / exportación (datos que salen)	APROBADA	Vida diaria 2	Vida diaria 2 (lote 7)	
 tare-dare	tare-dare	construcción	confirmar (hacer verdad)	APROBADA	Vida diaria 2	Vida diaria 2 (lote 7)	
 saro-pema	saro-pema	construcción	compartir (dar a la comunidad)	APROBADA	Vida diaria 2	Vida diaria 2 (lote 7)	
 rela-bosa	rela-bosa	construcción	desconectar (romper la unión)	APROBADA	Vida diaria 2	Vida diaria 2 (lote 7)	
@@ -980,7 +980,7 @@ nado-kose-feke	nado-kose-feke	construcción	cerradura (herramienta de cerrar el 
 kuma-gu-kore	kuma-gu-kore	construcción	sótano (lugar bajo la casa)	APROBADA	Casa y hogar	Hogar y casa (lote 9)	
 kuma-go-kore	kuma-go-kore	construcción	azotea (lugar alto de la casa)	APROBADA	Casa y hogar	Hogar y casa (lote 9)	
 kuma-fedo-kelo	kuma-fedo-kelo	construcción	alquiler (pago periódico de la casa)	APROBADA	Casa y hogar	Hogar y casa (lote 9)	
-pase-nara	pase-nara	construcción	dueño (persona de posesión)	APROBADA	Casa y hogar	Hogar y casa (lote 9)	
+pase-nara	pase-nara	construcción	dueño / propietario (persona de posesión)	APROBADA	Casa y hogar	Hogar y casa (lote 9)	
 kuma-telo	kuma-telo	construcción	mudarse (cambio de casa)	APROBADA	Casa y hogar	Hogar y casa (lote 9)	
 gase-dare	gase-dare	construcción	limpiar (hacer limpieza)	APROBADA	Casa y hogar	Hogar y casa (lote 9)	
 dabo-delo	dabo-delo	construcción	barrer (tomar la suciedad)	APROBADA	Casa y hogar	Hogar y casa (lote 9)	
@@ -1000,7 +1000,7 @@ mena-goda	mena-goda	construcción	disco (memoria sólida)	APROBADA	Sistema opera
 mena-ba	mena-ba	construcción	memoria externa (memoria exterior)	APROBADA	Sistema operativo y programas	Informática y sistema (lote 10)	
 meka-gora-doma	meka-gora-doma	construcción	núcleo del sistema (centro del sistema operativo)	APROBADA	Sistema operativo y programas	Informática y sistema (lote 10)	
 rela-le	rela-le	construcción	red local (unión cercana)	APROBADA	Sistema operativo y programas	Informática y sistema (lote 10)	
-mado-foma-fena	mado-foma-fena	construcción	instalar (poner programa)	APROBADA	Sistema operativo y programas	Informática y sistema (lote 10)	
+mado-foma-fena	mado-foma-fena	construcción	instalar / instalación (poner programa)	APROBADA	Sistema operativo y programas	Informática y sistema (lote 10)	
 mado-foma-nuse	mado-foma-nuse	construcción	desinstalar (programa vacío)	APROBADA	Sistema operativo y programas	Informática y sistema (lote 10)	
 mado-foma-kuma	mado-foma-kuma	construcción	repositorio de programas (casa de programas)	APROBADA	Sistema operativo y programas	Informática y sistema (lote 10)	
 lu-doke-gura	lu-doke-gura	construcción	descargar (recibir datos de lejos)	APROBADA	Sistema operativo y programas	Informática y sistema (lote 10)	
@@ -1389,7 +1389,7 @@ tare-rena	tare-rena	construcción	creer (pensar que es verdad)	APROBADA	Verbos c
 mena-no	mena-no	construcción	olvidar (sin memoria)	APROBADA	Verbos comunes	Conversación, oficios y relatos (lote 21)	
 pode-dare	pode-dare	construcción	intentar (hacer lo posible)	APROBADA	Verbos comunes	Conversación, oficios y relatos (lote 21)	
 gune-kera	gune-kera	construcción	lograr (obtener el fin)	APROBADA	Verbos comunes	Conversación, oficios y relatos (lote 21)	
-luma-kera	luma-kera	construcción	encontrar (obtener con la vista)	APROBADA	Verbos comunes	Conversación, oficios y relatos (lote 21)	
+luma-kera	luma-kera	construcción	encontrar / detectar / detección (obtener con la vista)	APROBADA	Verbos comunes	Conversación, oficios y relatos (lote 21)	
 pase-no	pase-no	construcción	perder (dejar de tener)	APROBADA	Verbos comunes	Conversación, oficios y relatos (lote 21)	
 delo-to	delo-to	construcción	llevar (tomar hacia)	APROBADA	Verbos comunes	Conversación, oficios y relatos (lote 21)	
 delo-de	delo-de	construcción	traer (tomar desde)	APROBADA	Verbos comunes	Conversación, oficios y relatos (lote 21)	
@@ -1413,7 +1413,7 @@ lore-pa	lore-pa	construcción	amor (afecto grande)	APROBADA	Cartas y comunicaci�
 lore-nara	lore-nara	construcción	querido/a (persona querida)	APROBADA	Cartas y comunicación	Conversación, oficios y relatos (lote 21)	
 lore-lu	lore-lu	construcción	extrañar (afecto lejano)	APROBADA	Cartas y comunicación	Conversación, oficios y relatos (lote 21)	
 mena-kema	mena-kema	construcción	recuerdo (objeto de la memoria)	APROBADA	Cartas y comunicación	Conversación, oficios y relatos (lote 21)	
-tame-doke	tame-doke	construcción	noticia (información nueva)	APROBADA	Cartas y comunicación	Conversación, oficios y relatos (lote 21)	
+tame-doke	tame-doke	construcción	noticia / novedades (información nueva)	APROBADA	Cartas y comunicación	Conversación, oficios y relatos (lote 21)	
 gade-beka	gade-beka	construcción	firma (escritura de identidad)	APROBADA	Cartas y comunicación	Conversación, oficios y relatos (lote 21)	
 pema-nara	pema-nara	construcción	remitente / proveedor (persona que da o envía)	APROBADA	Cartas y comunicación	Conversación, oficios y relatos (lote 21)	
 gura-nara	gura-nara	construcción	destinatario (persona que recibe)	APROBADA	Cartas y comunicación	Conversación, oficios y relatos (lote 21)	
@@ -1608,7 +1608,7 @@ dure-po	dure-po	construcción	temporal (de poca duración)	VERIFICADA	Estados	In
 saro-pase	saro-pase	construcción	público (de la comunidad)	VERIFICADA	Estados	Informática y sistema (lote 24)	
 maku-dare	maku-dare	construcción	manual (hecho a mano)	VERIFICADA	Estados	Informática y sistema (lote 24)	
 galo-mado	galo-mado	construcción	servicio (proceso que ayuda)	VERIFICADA	Procesos	Informática y sistema (lote 24)	
-mado-palo	mado-palo	construcción	módulo (parte del programa)	VERIFICADA	Programación	Informática y sistema (lote 24)	
+mado-palo	mado-palo	construcción	módulo / componente (parte del programa)	VERIFICADA	Programación	Informática y sistema (lote 24)	
 sena-pema	sena-pema	construcción	señal (signo que se envía)	VERIFICADA	Procesos	Informática y sistema (lote 24)	
 fese-loka	fese-loka	construcción	borde (línea del límite)	VERIFICADA	Diseño	Informática y sistema (lote 24)	
 fese-sapa	fese-sapa	construcción	margen (espacio del límite)	VERIFICADA	Diseño	Informática y sistema (lote 24)	
@@ -1649,7 +1649,7 @@ nado-gune	nado-gune	construcción	desmontar (fin del acceso)	VERIFICADA	Archivos
 dore-fena	dore-fena	construcción	formatear (poner forma)	VERIFICADA	Archivos	Informática y sistema (lote 24)	
 doke-gade	doke-gade	construcción	metadatos (datos de la identidad)	VERIFICADA	Archivos	Informática y sistema (lote 24)	
 tera-gogu	tera-gogu	construcción	instantánea (fotografía del tiempo)	VERIFICADA	Archivos	Informática y sistema (lote 24)	
-fese-bema	fese-bema	construcción	cuota (límite de cantidad)	VERIFICADA	Archivos	Informática y sistema (lote 24)	
+fese-bema	fese-bema	construcción	cuota / umbral (límite de cantidad)	VERIFICADA	Archivos	Informática y sistema (lote 24)	
 funa-doke	funa-doke	construcción	parámetro / argumento (datos de la función)	VERIFICADA	Consola	Informática y sistema (lote 24)	
 tora-fena	tora-fena	construcción	redirigir (poner dirección)	VERIFICADA	Consola	Informática y sistema (lote 24)	
 sena-gade	sena-gade	construcción	alias (signo de identidad)	VERIFICADA	Consola	Informática y sistema (lote 24)	
@@ -1715,14 +1715,14 @@ tora-duma	tora-duma	construcción	tendencia (dirección del movimiento)	VERIFICA
 mado-tabe	mado-tabe	construcción	plataforma (superficie de programa)	VERIFICADA	Web	Informática y sistema (lote 24)	
 dune-sena	dune-sena	construcción	emoji (signo del sentir)	VERIFICADA	Multimedia	Informática y sistema (lote 24)	
 sone-sora	sone-sora	construcción	pista de audio (secuencia de sonido)	VERIFICADA	Multimedia	Informática y sistema (lote 24)	
-paku-fena	paku-fena	construcción	enfocar (poner atención)	VERIFICADA	Multimedia	Informática y sistema (lote 24)	
+paku-fena	paku-fena	construcción	enfocar / enfoque (poner atención)	VERIFICADA	Multimedia	Informática y sistema (lote 24)	
 reka-lodu	reka-lodu	construcción	subtítulos (lectura de lo dicho)	VERIFICADA	Multimedia	Informática y sistema (lote 24)	
 dore-lare	dore-lare	construcción	modelo (forma del saber)	VERIFICADA	IA	Informática y sistema (lote 24)	
 meka-galo	meka-galo	construcción	asistente virtual (máquina que ayuda)	VERIFICADA	IA	Informática y sistema (lote 24)	
 lare-gade	lare-gade	construcción	reconocimiento (conocer la identidad)	VERIFICADA	IA	Informática y sistema (lote 24)	
 lare-pu	lare-pu	construcción	predicción (saber del futuro)	VERIFICADA	IA	Informática y sistema (lote 24)	
 fena-seta	fena-seta	construcción	clasificar / clasificación (poner en conjuntos)	VERIFICADA	IA	Informática y sistema (lote 24)	
-reka-galo	reka-galo	construcción	sugerencia (comunicación de ayuda)	VERIFICADA	IA	Informática y sistema (lote 24)	
+reka-galo	reka-galo	construcción	sugerencia / consejo (comunicación de ayuda)	VERIFICADA	IA	Informática y sistema (lote 24)	
 maku-reka	maku-reka	construcción	gesto (comunicación de mano)	VERIFICADA	Móviles	Informática y sistema (lote 24)	
 tada-duma	tada-duma	construcción	deslizar (contacto en movimiento)	VERIFICADA	Móviles	Informática y sistema (lote 24)	
 kelo-duma	kelo-duma	construcción	vibración / vibrar (ciclo de movimiento)	VERIFICADA	Móviles	Informática y sistema (lote 24)	
@@ -1734,7 +1734,7 @@ mede-doke	mede-doke	construcción	métrica (datos medidos)	VERIFICADA	Administra
 ka-doke	ka-doke	construcción	consulta (pregunta de datos)	VERIFICADA	Datos	Informática y sistema (lote 24)	
 fese-sena	fese-sena	construcción	separador (signo del límite)	VERIFICADA	Datos	Informática y sistema (lote 24)	
 kare-dare	kare-dare	construcción	ajustar / ajuste (hacer correcto)	VERIFICADA	Interfaz	Informática y sistema (lote 24)	
-paku-no	paku-no	construcción	ignorar (sin atención)	VERIFICADA	Interfaz	Informática y sistema (lote 24)	
+paku-no	paku-no	construcción	ignorar / omitir (sin atención)	VERIFICADA	Interfaz	Informática y sistema (lote 24)	
 suma-kema	suma-kema	construcción	ser vivo (objeto de vida)	VERIFICADA	Vida	Lote 25 narrativa	
 suma-no	suma-no	construcción	muerto / inerte (sin vida)	VERIFICADA	Vida	Lote 25 narrativa	
 salo-lobe	salo-lobe	construcción	sombra (cubierta de la luz)	VERIFICADA	Naturaleza	Lote 25 narrativa	
@@ -1760,7 +1760,7 @@ gura-dure	gura-dure	construcción	cargando / en curso (recibiendo en el tiempo)	
 kose-bosa	kose-bosa	construcción	fuga / filtración (cierre roto)	VERIFICADA	Seguridad	Lote 26 programación, seguridad y mensajes	
 gade-tare-no	gade-tare-no	construcción	suplantación (identidad no verdadera)	VERIFICADA	Seguridad	Lote 26 programación, seguridad y mensajes	
 kume-tare-no	kume-tare-no	construcción	estafa (intercambio no verdadero)	VERIFICADA	Seguridad	Lote 26 programación, seguridad y mensajes	
-kare-lodu	kare-lodu	construcción	auditoría / revisar (lectura de la corrección)	VERIFICADA	Seguridad	Lote 26 programación, seguridad y mensajes	
+kare-lodu	kare-lodu	construcción	auditoría / revisar / revisión (lectura de la corrección)	VERIFICADA	Seguridad	Lote 26 programación, seguridad y mensajes	
 rela-pode	rela-pode	construcción	compatibilidad (posibilidad de unión)	VERIFICADA	Programación	Lote 26 programación, seguridad y mensajes	
 gule-kade-no	gule-kade-no	construcción	obsoleto (viejo sin uso)	VERIFICADA	Programación	Lote 26 programación, seguridad y mensajes	
 kema-rela	kema-rela	construcción	fusión / fusionar (unir objetos)	VERIFICADA	Programación	Lote 26 programación, seguridad y mensajes	
@@ -1781,13 +1781,40 @@ nado-duma	nado-duma	construcción	acceder (moverse al acceso)	VERIFICADA	Interfa
 raga-dare	raga-dare	construcción	ordenar (hacer fila)	VERIFICADA	Interfaz	Lote 27 navegadores y apps del equipo	
 to-kore	to-kore	construcción	destino (lugar hacia)	VERIFICADA	Interfaz	Lote 27 navegadores y apps del equipo	
 duma-sena	duma-sena	construcción	flecha (signo de movimiento)	VERIFICADA	Interfaz	Lote 27 navegadores y apps del equipo	
-kola-raga	kola-raga	construcción	rejilla / cuadrícula (columnas y filas)	VERIFICADA	Interfaz	Lote 27 navegadores y apps del equipo	
+kola-raga	kola-raga	construcción	rejilla / cuadrícula / mosaico (columnas y filas)	VERIFICADA	Interfaz	Lote 27 navegadores y apps del equipo	
 fadu-bure	fadu-bure	construcción	desbloquear (abrir la seguridad)	VERIFICADA	Seguridad	Lote 27 navegadores y apps del equipo	
 go-gu-telo	go-gu-telo	construcción	invertir (cambiar arriba y abajo)	VERIFICADA	Interfaz	Lote 27 navegadores y apps del equipo	
 bure-kose	bure-kose	construcción	conmutar / alternar (abrir y cerrar)	VERIFICADA	Interfaz	Lote 27 navegadores y apps del equipo	
-bo-fena	bo-fena	construcción	incluir (poner dentro)	VERIFICADA	Interfaz	Lote 27 navegadores y apps del equipo	
+bo-fena	bo-fena	construcción	incluir / insertar (poner dentro)	VERIFICADA	Interfaz	Lote 27 navegadores y apps del equipo	
 po-dare	po-dare	construcción	reducir (hacer menos)	VERIFICADA	Interfaz	Lote 27 navegadores y apps del equipo	
-pa-dare	pa-dare	construcción	aumentar / ampliar (hacer más)	VERIFICADA	Interfaz	Lote 27 navegadores y apps del equipo	
+pa-dare	pa-dare	construcción	aumentar / ampliar / expandir (hacer más)	VERIFICADA	Interfaz	Lote 27 navegadores y apps del equipo	
 rela-kore	rela-kore	construcción	nodo (lugar de la unión)	VERIFICADA	Datos	Lote 27 navegadores y apps del equipo	
 remu-palo	remu-palo	construcción	fotograma (parte de la imagen)	VERIFICADA	Multimedia	Lote 27 navegadores y apps del equipo	
-bade-dare	bade-dare	construcción	gestionar / administrar (hacer con autoridad)	VERIFICADA	Interfaz	Lote 27 navegadores y apps del equipo	
+bade-dare	bade-dare	construcción	gestionar / administrar / gestión (hacer con autoridad)	VERIFICADA	Interfaz	Lote 27 navegadores y apps del equipo	
+naro-foma	naro-foma	construcción	organización (grupo con reglas)	VERIFICADA	Interfaz	Lote 28 edición, formularios y ajustes	
+dore-remu	dore-remu	construcción	esquema / diagrama (forma en imagen)	VERIFICADA	Interfaz	Lote 28 edición, formularios y ajustes	
+banu-remu	banu-remu	construcción	gráfico (números en imagen)	VERIFICADA	Datos	Lote 28 edición, formularios y ajustes	
+sena-raga	sena-raga	construcción	índice (signos en fila)	VERIFICADA	Documentos	Lote 28 edición, formularios y ajustes	
+doke-gura-tabe	doke-gura-tabe	construcción	formulario (superficie de entrada de datos)	VERIFICADA	Interfaz	Lote 28 edición, formularios y ajustes	
+remu-dare	remu-dare	construcción	dibujar (hacer imagen)	VERIFICADA	Multimedia	Lote 28 edición, formularios y ajustes	
+se-pose	se-pose	construcción	alinear (igual posición)	VERIFICADA	Interfaz	Lote 28 edición, formularios y ajustes	
+dase-tera	dase-tera	construcción	intervalo (distancia de tiempo)	VERIFICADA	Interfaz	Lote 28 edición, formularios y ajustes	
+faro-dare	faro-dare	construcción	forzar (hacer con fuerza)	VERIFICADA	Interfaz	Lote 28 edición, formularios y ajustes	
+sena-bure	sena-bure	construcción	decodificar (abrir los signos)	VERIFICADA	Programación	Lote 28 edición, formularios y ajustes	
+pa-palo	pa-palo	construcción	adicional / extra (más parte)	VERIFICADA	Interfaz	Lote 28 edición, formularios y ajustes	
+pado-mode	pado-mode	construcción	por defecto (manera inicial)	VERIFICADA	Interfaz	Lote 28 edición, formularios y ajustes	
+dare-mode	dare-mode	construcción	comportamiento (manera de hacer)	VERIFICADA	Interfaz	Lote 28 edición, formularios y ajustes	
+foma-dore	foma-dore	construcción	plantilla (regla de la forma)	VERIFICADA	Documentos	Lote 28 edición, formularios y ajustes	
+go-kore	go-kore	construcción	superior (lugar arriba)	VERIFICADA	Interfaz	Lote 28 edición, formularios y ajustes	
+gu-kore	gu-kore	construcción	inferior (lugar abajo)	VERIFICADA	Interfaz	Lote 28 edición, formularios y ajustes	
+pe-tame	pe-tame	construcción	reciente (nuevo en el pasado)	VERIFICADA	Interfaz	Lote 28 edición, formularios y ajustes	
+sone-dabo	sone-dabo	construcción	ruido (sonido sucio)	VERIFICADA	Multimedia	Lote 28 edición, formularios y ajustes	
+paku-bosa	paku-bosa	construcción	desenfoque (atención rota)	VERIFICADA	Multimedia	Lote 28 edición, formularios y ajustes	
+remu-tabe	remu-tabe	construcción	lienzo (superficie de la imagen)	VERIFICADA	Multimedia	Lote 28 edición, formularios y ajustes	
+salo-nado	salo-nado	construcción	transparente (acceso de la luz)	VERIFICADA	Multimedia	Lote 28 edición, formularios y ajustes	
+tume-beka	tume-beka	construcción	encabezado / cabecera (cabeza de escritura)	VERIFICADA	Documentos	Lote 28 edición, formularios y ajustes	
+palo-karo	palo-karo	construcción	analizar / análisis (entender por partes)	VERIFICADA	Datos	Lote 28 edición, formularios y ajustes	
+seta-dare	seta-dare	construcción	agrupar (hacer conjunto)	VERIFICADA	Interfaz	Lote 28 edición, formularios y ajustes	
+palo-dare	palo-dare	construcción	dividir (hacer partes)	VERIFICADA	Interfaz	Lote 28 edición, formularios y ajustes	
+remu-delo	remu-delo	construcción	capturar / captura (tomar imagen)	VERIFICADA	Multimedia	Lote 28 edición, formularios y ajustes	
+kuna-suna-po	kuna-suna-po	construcción	llovizna (menos lluvia)	VERIFICADA	Clima	Lote 28 edición, formularios y ajustes	

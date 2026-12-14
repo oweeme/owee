@@ -1,0 +1,29 @@
+owee	espanol	ingles	contexto	seccion
+# Lote 28 (propuesta): palabras frecuentes de edición de imagen, formularios, ajustes y documentos. Solo compuestos de raíces existentes.
+naro-foma	organización (grupo con reglas)	organization	Interfaz	Interfaz
+dore-remu	esquema / diagrama (forma en imagen)	diagram	Interfaz	Interfaz
+banu-remu	gráfico (números en imagen)	chart	Interfaz	Datos
+sena-raga	índice (signos en fila)	index	Interfaz	Documentos
+doke-gura-tabe	formulario (superficie de entrada de datos)	form	Interfaz	Interfaz
+remu-dare	dibujar (hacer imagen)	draw	Interfaz	Multimedia
+se-pose	alinear (igual posición)	align	Interfaz	Interfaz
+dase-tera	intervalo (distancia de tiempo)	interval	Interfaz	Interfaz
+faro-dare	forzar (hacer con fuerza)	force	Interfaz	Interfaz
+sena-bure	decodificar (abrir los signos)	decode	Interfaz	Programación
+pa-palo	adicional / extra (más parte)	additional	Interfaz	Interfaz
+pado-mode	por defecto (manera inicial)	default	Interfaz	Interfaz
+dare-mode	comportamiento (manera de hacer)	behavior	Interfaz	Interfaz
+foma-dore	plantilla (regla de la forma)	template	Interfaz	Documentos
+go-kore	superior (lugar arriba)	upper	Interfaz	Interfaz
+gu-kore	inferior (lugar abajo)	lower	Interfaz	Interfaz
+pe-tame	reciente (nuevo en el pasado)	recent	Interfaz	Interfaz
+sone-dabo	ruido (sonido sucio)	noise	Interfaz	Multimedia
+paku-bosa	desenfoque (atención rota)	blur	Interfaz	Multimedia
+remu-tabe	lienzo (superficie de la imagen)	canvas	Interfaz	Multimedia
+salo-nado	transparente (acceso de la luz)	transparent	Interfaz	Multimedia
+tume-beka	encabezado / cabecera (cabeza de escritura)	header	Interfaz	Documentos
+palo-karo	analizar / análisis (entender por partes)	analyze	Interfaz	Datos
+seta-dare	agrupar (hacer conjunto)	group	Interfaz	Interfaz
+palo-dare	dividir (hacer partes)	divide	Interfaz	Interfaz
+remu-delo	capturar / captura (tomar imagen)	capture	Interfaz	Multimedia
+kuna-suna-po	llovizna (menos lluvia)	drizzle	Naturaleza	Clima
