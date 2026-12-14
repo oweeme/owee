@@ -30,7 +30,7 @@ rane	ra-ne	pronombre	ellos / ellas	ESTABLE	Gramática y operadores
 nara	na-ra	sustantivo conceptual	persona / individuo	ESTABLE	Conceptos fundamentales
 suma	su-ma	sustantivo conceptual	vida	ESTABLE	Conceptos fundamentales
 gora	go-ra	sustantivo conceptual	mundo / entorno	ESTABLE	Conceptos fundamentales
-kore	ko-re	sustantivo conceptual	lugar	ESTABLE	Conceptos fundamentales
+kore	ko-re	sustantivo conceptual	lugar / ubicación	ESTABLE	Conceptos fundamentales
 duma	du-ma	concepto	movimiento	ESTABLE	Conceptos fundamentales
 dare	da-re	acción	hacer / producir	ESTABLE	Conceptos fundamentales
 rela	re-la	concepto	unión / conexión	ESTABLE	Conceptos fundamentales
@@ -83,14 +83,14 @@ saku	sa-ku	emoción	alerta / miedo	ESTABLE	Mente y emociones
 malo	ma-lo	emoción	calma	ESTABLE	Mente y emociones
 fada	fa-da	emoción	enojo	ESTABLE	Mente y emociones
 lore	lo-re	emoción / relación	afecto	ESTABLE	Mente y emociones
-kade	ka-de	acción	usar	ESTABLE	Acciones y cambio
+kade	ka-de	acción	usar / uso / utilizar	ESTABLE	Acciones y cambio
 pema	pe-ma	acción	dar	ESTABLE	Acciones y cambio
 gura	gu-ra	acción	recibir	ESTABLE	Acciones y cambio
-telo	te-lo	acción	cambiar	ESTABLE	Acciones y cambio
+telo	te-lo	acción	cambiar / modificar / convertir	ESTABLE	Acciones y cambio
 bure	bu-re	acción	abrir	ESTABLE	Acciones y cambio
 kose	ko-se	acción	cerrar	ESTABLE	Acciones y cambio
 delo	de-lo	acción	tomar	ESTABLE	Acciones y cambio
-fena	fe-na	acción	poner	ESTABLE	Acciones y cambio
+fena	fe-na	acción	poner / establecer	ESTABLE	Acciones y cambio
 kera	ke-ra	acción	obtener	ESTABLE	Acciones y cambio
 bosa	bo-sa	concepto / acción	rotura / romper	ESTABLE	Acciones y cambio
 rude	ru-de	concepto / acción	reparación / reparar	ESTABLE	Acciones y cambio
@@ -155,12 +155,12 @@ mase	ma-se	concepto	recurso	ESTABLE	Trabajo, comercio y valor
 fedo	fe-do	concepto / acción	pago / pagar	ESTABLE	Trabajo, comercio y valor
 pose	po-se	concepto	posición / postura	ESTABLE	Estado físico y medición
 tada	ta-da	concepto	contacto	ESTABLE	Estado físico y medición
-kefe	ke-fe	acción / concepto	sostener / soporte	ESTABLE	Estado físico y medición
+kefe	ke-fe	acción / concepto	sostener / soporte / mantener	ESTABLE	Estado físico y medición
 mede	me-de	acción	medir	ESTABLE	Estado físico y medición
 dase	da-se	concepto	distancia	ESTABLE	Estado físico y medición
 balo	ba-lo	conector	contraste / pero	ESTABLE	Lógica ampliada
 kasu	ka-su	concepto	causa / razón	ESTABLE	Lógica ampliada
-mode	mo-de	concepto	manera / método	ESTABLE	Lógica ampliada
+mode	mo-de	concepto	manera / método / modo	ESTABLE	Lógica ampliada
 pase	pa-se	concepto	posesión / pertenencia	ESTABLE	Lógica ampliada
 bema-pa	bema-pa	derivado (bema + pa)	más cantidad	ESTABLE	Derivaciones y formas compuestas
 bema-po	bema-po	derivado (bema + po)	menos cantidad	ESTABLE	Derivaciones y formas compuestas

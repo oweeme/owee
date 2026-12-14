@@ -29,7 +29,7 @@ RAICES = [
  ("gama","masa",FIS,"Dinámica"),("fasa","fuerza física",FIS,"Dinámica"),("shaku","inercia",FIS,"Dinámica"),("mota","momento lineal",FIS,"Dinámica"),
  ("dafu","trabajo físico",FIS,"Dinámica"),("enu","energía",FIS,"Dinámica"),("panu","potencia física",FIS,"Dinámica"),
  ("gadu","gravedad",FIS,"Gravedad y rotación"),("kapa","campo físico",FIS,"Gravedad y rotación"),("sata","fricción",FIS,"Gravedad y rotación"),
- ("lema","elasticidad",FIS,"Gravedad y rotación"),("loda","rotación",FIS,"Gravedad y rotación"),("choma","centro / región central",FIS,"Gravedad y rotación"),
+ ("lema","elasticidad",FIS,"Gravedad y rotación"),("loda","rotación / rotar",FIS,"Gravedad y rotación"),("choma","centro / región central",FIS,"Gravedad y rotación"),
  ("dena","densidad",FIS,"Fluidos"),("pesa","presión",FIS,"Fluidos"),("fuda","fluido",FIS,"Fluidos"),("nosa","viscosidad",FIS,"Fluidos"),
  ("shome","calor (transferencia térmica)",FIS,"Termodinámica"),("tupa","entropía",FIS,"Termodinámica"),
  ("goda","estado sólido",FIS,"Estados de la materia"),("luda","estado líquido",FIS,"Estados de la materia"),("boga","estado gaseoso",FIS,"Estados de la materia"),("pura","plasma",FIS,"Estados de la materia"),

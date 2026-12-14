@@ -18,7 +18,7 @@ OUT = Path(os.environ.get("OWEE_OUT") or Path(__file__).resolve().parent / "docs
 # Modo publico (OWEE_PUBLICO=1 o --publico): sin la seccion "Proyecto" (registro maestro, estado, auditoria, plan, integracion, revision):
 # es material de trabajo interno. El sitio publico solo muestra aprender, leer, ciencias y descargas.
 PUBLICO = os.environ.get("OWEE_PUBLICO") == "1" or "--publico" in sys.argv
-INTERNAS = ("idioma.html", "estado.html", "revision.html", "auditoria.html", "plan.html", "integracion.html")
+INTERNAS = ("idioma.html", "estado.html", "revision.html", "revision-palabras.html", "auditoria.html", "plan.html", "integracion.html")
 GM = ROOT / "04_Fuentes/actual_3.3_fuente_y_glifos/Owee_Glyph_Master_3.3"
 LIT = sorted((ROOT / "03_Material_Ensenanza/Literatura_Poesia").glob("Owee_Literatura_y_Poesia_*.md"))[-1]
 REG = ROOT / "00_Registro_Maestro/Owee_Registro_Maestro_Completo.md"
@@ -372,7 +372,7 @@ NAV = [("index.html", "Inicio", "pado"),
        ("Leer", [("literatura.html", "Literatura y canciones", "lodu-lena")], "lodu"),
        ("Ciencias", [("matematicas.html", "Matemáticas", "lare-banu"), ("fisica.html", "Física", "lare-fasa"), ("quimica.html", "Química", "lare-gume-rela"), ("astronomia.html", "Astronomía y astrología", "lare-sade-mune"),
                      ("informatica.html", "Informática", "lare-meka")], "lare"),
-       ("Proyecto", [("idioma.html", "Registro Maestro", "bade-doke"), ("estado.html", "Estado y pendientes", "te-dore re moke"), ("revision.html", "Revisión semántica", "kare soma-karo"), ("auditoria.html", "Auditoría inicial", "kare pado"), ("plan.html", "Plan de ampliación", "foma pa"),
+       ("Proyecto", [("idioma.html", "Registro Maestro", "bade-doke"), ("estado.html", "Estado y pendientes", "te-dore re moke"), ("revision.html", "Revisión semántica", "kare soma-karo"), ("revision-palabras.html", "Revisar palabras nuevas", "kare-lodu"), ("auditoria.html", "Auditoría inicial", "kare pado"), ("plan.html", "Plan de ampliación", "foma pa"),
                      ("integracion.html", "Integración (oweelinux, web)", "rela: meka-gora re gora-rela"), ("descargas.html", "Descargas", "gura")], "dare")]
 
 if PUBLICO:
@@ -945,6 +945,65 @@ def build_revision():
     h, toc, _ = md((ROOT / "02_Diccionario/datos/revision_semantica.md").read_text(encoding="utf8"), convert=True)
     page("revision.html", "Revisión semántica de términos", f'<article>{h}</article>', "revision.html")
 
+
+def build_revpalabras():
+    """Página de revisión del autor: palabras VERIFICADAS con botones aprobar / cambiar / rechazar (necesita servidor_local.py para guardar)."""
+    en = {l.split("\t")[0]: l.split("\t")[1] for l in (ROOT / "02_Diccionario/datos/ingles.tsv").read_text(encoding="utf8").splitlines()[1:]}
+    import csv as _csv
+    filas = []
+    for r in _csv.reader((ROOT / "02_Diccionario/datos/lexico_ciencias.tsv").open(encoding="utf8"), delimiter="\t"):
+        if len(r) > 7 and r[4] == "VERIFICADA":
+            filas.append(dict(f=r[0], g=r[3], en=en.get(r[0], ""), s=r[5], l=r[7]))
+    datos = json.dumps(filas, ensure_ascii=False).replace("</", "<\\/")
+    body = """<h1>Revisar palabras nuevas</h1>
+<p>Palabras <strong>verificadas</strong> (pasan el analizador: fonología, partes existentes, sin choques) que esperan tu decisión. <strong>Aprobar</strong> las vuelve parte del idioma; <strong>Cambiar</strong> te deja ajustar el significado (o la forma, si ninguna otra palabra la usa); <strong>Rechazar</strong> la quita. Las palabras ya aprobadas y las raíces estables <em>no se pueden tocar desde aquí</em>. Tus decisiones se guardan en <code>decisiones_autor.tsv</code> y se aplican con «Aplicar decisiones».</p>
+<div id="aviso" class="poema" style="display:none"></div>
+<div class="controls"><input id="q" type="search" placeholder="Buscar forma o significado" aria-label="Buscar" style="padding:8px 12px;border:1px solid var(--rule);border-radius:10px;background:var(--surface);color:var(--ink);font:inherit">
+<select id="fl" aria-label="Lote" style="padding:8px;border:1px solid var(--rule);border-radius:10px;background:var(--surface);color:var(--ink);font:inherit"></select>
+<select id="fe" aria-label="Estado" style="padding:8px;border:1px solid var(--rule);border-radius:10px;background:var(--surface);color:var(--ink);font:inherit"><option value="">Todas</option><option value="pend">Sin decidir</option><option value="aprobar">Por aprobar</option><option value="cambiar">Por cambiar</option><option value="rechazar">Por rechazar</option></select>
+<button class="btn" id="todo">Aprobar todas las visibles sin decidir</button><button class="btn" id="aplicar">Aplicar decisiones</button><span id="cuenta"></span></div>
+<div id="lista"></div>
+<style>.rv{border:1px solid var(--rule);border-radius:12px;background:var(--surface);padding:12px 14px;margin:10px 0;display:grid;grid-template-columns:minmax(150px,220px) 1fr auto;gap:10px 16px;align-items:center}
+.rv .f{font-weight:700;font-size:1.15rem}.rv small{color:var(--ink2)}.rv .acc{display:flex;gap:6px;flex-wrap:wrap}.rv .acc button{font:inherit;padding:6px 10px;border-radius:8px;border:1px solid var(--rule);background:var(--surface);color:var(--ink);cursor:pointer}
+.rv .acc button[aria-pressed=true]{outline:2px solid currentColor;font-weight:700}.rv.aprobar{border-color:#2f8f5b}.rv.rechazar{border-color:#b04a3a;opacity:.7}.rv.cambiar{border-color:#b08a2f}
+.rv .ed{grid-column:1/-1;display:none;gap:8px;flex-wrap:wrap}.rv .ed input{padding:6px 10px;border:1px solid var(--rule);border-radius:8px;background:var(--bg,var(--surface));color:var(--ink);font:inherit}
+@media(max-width:700px){.rv{grid-template-columns:1fr}}</style>
+<script>(function(){
+var D=__DATOS__,dec={},srv=false,H={'Content-Type':'application/json','X-Owee':'1'};
+var lista=document.getElementById('lista'),q=document.getElementById('q'),fl=document.getElementById('fl'),fe=document.getElementById('fe'),aviso=document.getElementById('aviso');
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+var lotes=Array.from(new Set(D.map(function(x){return x.l}))).sort();fl.innerHTML='<option value="">Todos los lotes</option>'+lotes.map(function(l){return '<option>'+esc(l)+'</option>'}).join('');
+var A=window.OWEE_AUDIO||{};
+function guardar(f,accion,extra){var b=Object.assign({forma:f,accion:accion},extra||{});
+ if(accion==='deshacer')delete dec[f];else dec[f]=b;
+ localStorage.setItem('owee_dec',JSON.stringify(dec));
+ if(srv)fetch('/api/decision',{method:'POST',headers:H,body:JSON.stringify(b)}).then(function(r){return r.json()}).then(function(j){if(j.error)alert(j.error)}).catch(function(){});pinta()}
+function pinta(){var t=q.value.toLowerCase(),h='',n=0,c={};
+ D.forEach(function(x){var d=dec[x.f],st=d?d.accion:'pend';c[st]=(c[st]||0)+1;
+  if(t&&(x.f+' '+x.g+' '+x.en).toLowerCase().indexOf(t)<0)return;if(fl.value&&x.l!==fl.value)return;if(fe.value&&fe.value!==st)return;n++;
+  var a=A[x.f]||x.f+'.ogg';
+  h+='<div class="rv '+(d?d.accion:'')+'" data-f="'+x.f+'"><div><span class="f">'+x.f+'</span> <button class="btn pl" title="Escuchar" data-a="'+esc(a)+'">&#9654;</button><br><small>'+esc(x.s)+' · '+esc(x.l)+'</small></div>'
+  +'<div>'+esc(d&&d.glosa?d.glosa:x.g)+(d&&d.glosa?' <small>(antes: '+esc(x.g)+')</small>':'')+'<br><small>EN: '+esc(x.en)+(d&&d.nueva?' · nueva forma: <strong>'+esc(d.nueva)+'</strong>':'')+(d&&d.nota?' · '+esc(d.nota):'')+'</small></div>'
+  +'<div class="acc"><button data-k="aprobar" aria-pressed="'+(st==='aprobar')+'">&#10003; Aprobar</button><button data-k="cambiar" aria-pressed="'+(st==='cambiar')+'">&#9998; Cambiar</button><button data-k="rechazar" aria-pressed="'+(st==='rechazar')+'">&#10007; Rechazar</button>'+(d?'<button data-k="deshacer">&#8630;</button>':'')+'</div>'
+  +'<div class="ed" id="ed_'+x.f+'"><input placeholder="Nueva forma (opcional)" value="'+esc(d&&d.nueva||'')+'" size="16" class="inf"><input placeholder="Nuevo significado (opcional)" value="'+esc(d&&d.glosa||x.g)+'" size="40" class="ing"><input placeholder="Nota" value="'+esc(d&&d.nota||'')+'" size="20" class="inn"><button class="btn gu">Guardar cambio</button></div></div>'});
+ lista.innerHTML=h||'<p>No hay palabras con ese filtro.</p>';
+ document.getElementById('cuenta').textContent=' '+n+' visibles · '+(c.aprobar||0)+' por aprobar · '+(c.cambiar||0)+' por cambiar · '+(c.rechazar||0)+' por rechazar · '+(c.pend||0)+' sin decidir'}
+lista.addEventListener('click',function(e){var b=e.target,r=b.closest('.rv');if(!r)return;var f=r.dataset.f;
+ if(b.classList.contains('pl')){try{new Audio('audio/'+b.dataset.a).play()}catch(x){}return}
+ if(b.dataset.k==='cambiar'){var ed=r.querySelector('.ed');ed.style.display=ed.style.display==='flex'?'none':'flex';return}
+ if(b.dataset.k)guardar(f,b.dataset.k);
+ if(b.classList.contains('gu'))guardar(f,'cambiar',{nueva:r.querySelector('.inf').value.trim(),glosa:r.querySelector('.ing').value.trim(),nota:r.querySelector('.inn').value.trim()})});
+[q,fl,fe].forEach(function(c){c.addEventListener('input',pinta)});
+document.getElementById('todo').onclick=function(){var f=D.filter(function(x){return !dec[x.f]&&(!fl.value||x.l===fl.value)&&(!q.value||(x.f+' '+x.g).toLowerCase().indexOf(q.value.toLowerCase())>=0)});
+ if(f.length&&confirm('¿Aprobar '+f.length+' palabras?'))f.forEach(function(x){guardar(x.f,'aprobar')})};
+document.getElementById('aplicar').onclick=function(){if(!srv){alert('Abre esta página con servidor_local.py para poder aplicar.');return}
+ if(!confirm('Aplicar tus decisiones al léxico y regenerar el sitio?'))return;aviso.style.display='block';aviso.textContent='Aplicando…';
+ fetch('/api/aplicar',{method:'POST',headers:H,body:'{}'}).then(function(r){return r.json()}).then(function(j){aviso.innerHTML='<pre style="white-space:pre-wrap">'+esc(j.salida||j.error)+'</pre><p>Recarga la página para ver el estado nuevo. Si cambiaste una forma o aprobaste palabras nuevas, avísame para regenerar el audio.</p>'})};
+fetch('/api/decisiones').then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(l){srv=true;l.forEach(function(d){dec[d.forma]=d});pinta()})
+ .catch(function(){try{dec=JSON.parse(localStorage.getItem('owee_dec')||'{}')}catch(e){}aviso.style.display='block';aviso.innerHTML='<strong>Sin servidor:</strong> tus decisiones se guardan solo en este navegador. Para guardarlas en el proyecto abre el sitio con <code>python3 07_Sitio_Web/servidor_local.py</code>.';pinta()});
+})();</script>""".replace("__DATOS__", datos)
+    page("revision-palabras.html", "Revisar palabras nuevas", body, "revision-palabras.html", extra_js='<script src="assets/audio.js"></script>')
+
 def build_traductor():
     cl = {e["w"]: e["cls"] for e in ALL}
     en = {l.split("\t")[0]: l.split("\t")[1] for l in (ROOT / "02_Diccionario/datos/ingles.tsv").read_text(encoding="utf8").splitlines()[1:]}
@@ -1355,7 +1414,7 @@ def main():
     npdf = build_descargas()
     build_index(dict(n=len(LEX), sci=len(SCI), poems=len(poems), pdfs=npdf))
     build_escritura(); build_dic(use); build_ciencias(); build_documentos(); build_traductor(); build_calculadora(); build_teclado(); build_nombres(); build_crear(); build_certificados()
-    if not PUBLICO: build_idioma(); build_estado(); build_plan(); build_integracion(); build_revision()
+    if not PUBLICO: build_idioma(); build_estado(); build_plan(); build_integracion(); build_revision(); build_revpalabras()
     build_lit(lit_html, lit_toc); build_lit(lit_html, lit_toc, imprimir=True)
     aud = ROOT / "03_Material_Ensenanza/Pronunciacion/audio"
     idx = {}
