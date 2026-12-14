@@ -1,0 +1,20 @@
+owee	espanol	ingles	contexto	seccion
+# Lote 26 (propuesta): programación, seguridad, redes y mensajes del sistema. Solo compuestos de raíces existentes.
+dese-gura	aceptar (recibir la decisión)	accept	Interfaz	Mensajes
+dese-no	cancelar (decisión negada)	cancel	Interfaz	Mensajes
+te-pode	listo (posibilidad ahora)	ready	Interfaz	Mensajes
+kare-mora	válido (la corrección existe)	valid	Interfaz	Mensajes
+pu-nado	siguiente (paso posterior)	next	Interfaz	Mensajes
+pe-nado	atrás (paso anterior)	back	Interfaz	Mensajes
+gura-dure	cargando / en curso (recibiendo en el tiempo)	loading	Interfaz	Mensajes
+kose-bosa	fuga / filtración (cierre roto)	leak	Seguridad	Seguridad
+gade-tare-no	suplantación (identidad no verdadera)	impersonation	Seguridad	Seguridad
+kume-tare-no	estafa (intercambio no verdadero)	scam	Seguridad	Seguridad
+kare-lodu	auditoría / revisar (lectura de la corrección)	audit	Seguridad	Seguridad
+rela-pode	compatibilidad (posibilidad de unión)	compatibility	Programación	Programación
+gule-kade-no	obsoleto (viejo sin uso)	obsolete	Programación	Programación
+kema-rela	fusión / fusionar (unir objetos)	merge	Programación	Programación
+loka-fena	despliegue / desplegar (poner en línea)	deploy	Programación	Programación
+se-tera-no	asíncrono (sin igual tiempo)	asynchronous	Programación	Programación
+kore-fese	ámbito / alcance (límite del lugar)	scope	Programación	Programación
+sena-kore	referencia (signo de lugar)	reference	Programación	Programación

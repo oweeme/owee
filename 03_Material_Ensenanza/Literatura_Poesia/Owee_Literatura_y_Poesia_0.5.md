@@ -1009,3 +1009,37 @@ gune no
 **Estructura:** es un **poema-ciclo** (§3): abre y cierra con los mismos tres versos, porque no hay principio. El único `pe` (pasado) aparece cuando entra la persona que pregunta (§9.5): lo anterior es atemporal. Las respuestas del mundo son el silencio de la montaña y el movimiento del río; la persona vieja no enseña una regla sino una imagen (el agua baja, el valle se llena). El final no concluye: `dare-no` («dejar ser») es la única acción de la persona.
 
 **Vocabulario nuevo (lote 25):** `sura-kelo` respirar, `ruma-delo` cazar, `saku-duma` huir, `suma-pado` nacer, `suma-gune` morir (glosas ampliadas), `dare-no` dejar ser, `moke-lafe` conveniencia. Pendiente de decisión (como siempre): la puntuación propia y la posición de `ka`.
+
+### 12.2 Naku re mune — *El niño y la luna* (cuento)
+
+**Idea:** segundo relato del universo, ahora con personajes, diálogo y una promesa. Lo que se desea tomar no se toma: se recibe. Sirve también como prueba de vocabulario para ver qué falta en un cuento corriente.
+
+```owee
+naku pe suna bo mune luma
+naku mune delo nume
+naku suna bo duma
+mune bosa
+suna bo mune-palo mora
+
+naku doma-bosa
+ruma-suna reka
+«naku, tu mune delo no pode
+mune tu loke bo mora
+mune suna bo mora
+mune kuna bo mora»
+
+naku kuna luma
+naku kuma to duma
+naku suna kefe-lore pelo-reka
+«me suna kefe-lore»
+
+naku sule
+mune kuma bo salo pema
+
+salo delo no
+salo gura
+```
+
+*un niño vio la luna en el agua / el niño deseó tomar la luna / el niño se movió en el agua / la luna se rompió / en el agua hubo partes de luna // el niño, tristeza / el pez habló: «niño, tú no puedes tomar la luna / la luna está en tus ojos / la luna está en el agua / la luna está en el cielo» // el niño miró el cielo / el niño fue a casa / el niño prometió cuidar el agua: «yo cuido el agua» // el niño durmió / la luna dio luz en la casa // la luz no se toma / la luz se recibe.*
+
+**Vocabulario que usa:** `pelo-reka` (prometer), `kefe-lore` (cuidar), `suna-duma`, `mune-palo` (pedazo de luna). Lo que se echó de menos al escribirlo: «reflejo», «ola», «orilla», «asomarse» y una forma clara para el subjuntivo del deseo (aquí `nume` + verbo).

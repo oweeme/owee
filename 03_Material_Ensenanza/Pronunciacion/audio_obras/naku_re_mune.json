@@ -1,0 +1,102 @@
+{
+ "titulo": "12.2 Naku re mune — *El niño y la luna* (cuento)",
+ "voz": "es_MX-claude-high",
+ "duracion": 37.4,
+ "versos": [
+  {
+   "verso": "naku pe suna bo mune luma",
+   "inicio": 0.0,
+   "fin": 1.85
+  },
+  {
+   "verso": "naku mune delo nume",
+   "inicio": 2.3,
+   "fin": 3.79
+  },
+  {
+   "verso": "naku suna bo duma",
+   "inicio": 4.24,
+   "fin": 5.6
+  },
+  {
+   "verso": "mune bosa",
+   "inicio": 6.05,
+   "fin": 6.85
+  },
+  {
+   "verso": "suna bo mune-palo mora",
+   "inicio": 7.3,
+   "fin": 8.9
+  },
+  {
+   "verso": "naku doma-bosa",
+   "inicio": 9.9,
+   "fin": 10.98
+  },
+  {
+   "verso": "ruma-suna reka",
+   "inicio": 11.43,
+   "fin": 12.51
+  },
+  {
+   "verso": "«naku, tu mune delo no pode",
+   "inicio": 12.96,
+   "fin": 15.05
+  },
+  {
+   "verso": "mune tu loke bo mora",
+   "inicio": 15.5,
+   "fin": 17.0
+  },
+  {
+   "verso": "mune suna bo mora",
+   "inicio": 17.45,
+   "fin": 18.77
+  },
+  {
+   "verso": "mune kuna bo mora»",
+   "inicio": 19.22,
+   "fin": 20.56
+  },
+  {
+   "verso": "naku kuna luma",
+   "inicio": 21.56,
+   "fin": 22.68
+  },
+  {
+   "verso": "naku kuma to duma",
+   "inicio": 23.13,
+   "fin": 24.65
+  },
+  {
+   "verso": "naku suna kefe-lore pelo-reka",
+   "inicio": 25.1,
+   "fin": 27.08
+  },
+  {
+   "verso": "«me suna kefe-lore»",
+   "inicio": 27.53,
+   "fin": 28.91
+  },
+  {
+   "verso": "naku sule",
+   "inicio": 29.91,
+   "fin": 30.76
+  },
+  {
+   "verso": "mune kuma bo salo pema",
+   "inicio": 31.21,
+   "fin": 32.93
+  },
+  {
+   "verso": "salo delo no",
+   "inicio": 33.93,
+   "fin": 34.84
+  },
+  {
+   "verso": "salo gura",
+   "inicio": 35.29,
+   "fin": 36.12
+  }
+ ]
+}

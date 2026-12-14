@@ -1340,6 +1340,17 @@ def main():
     shutil.copy2(ROOT / "06_Logo/owee-logo-128.png", OUT / "assets" / "owee-logo.png")
     shutil.copy2(ROOT / "06_Logo/owee-logo-512.png", OUT / "assets" / "owee-logo-512.png")
     lit_html, lit_toc, poems = md(LIT.read_text(encoding="utf8"))
+    # relatos y poemas narrados (voz verificada): reproductor bajo el titulo de cada obra
+    narr = ROOT / "03_Material_Ensenanza/Pronunciacion/audio_obras"
+    if narr.exists():
+        (OUT / "audio_obras").mkdir(exist_ok=True)
+        for jf in sorted(narr.glob("*.json")):
+            num = re.match(r"\s*(\d+(?:\.\d+)*)", json.loads(jf.read_text(encoding="utf8")).get("titulo", ""))
+            for e in ("ogg", "m4a"):
+                if jf.with_suffix("." + e).exists(): shutil.copy2(jf.with_suffix("." + e), OUT / "audio_obras" / (jf.stem + "." + e))
+            if num:
+                pid = num.group(1).replace(".", "-")
+                lit_html = re.sub(rf'(<h3 id="{pid}-[^"]*">.*?</h3>)', lambda m: m.group(1) + f'<p class="narracion"><audio controls preload="none"><source src="audio_obras/{jf.stem}.ogg" type="audio/ogg"><source src="audio_obras/{jf.stem}.m4a" type="audio/mp4"></audio> <small>Narración con voz femenina neutra (síntesis; revisión humana pendiente).</small></p>', lit_html, count=1, flags=re.S)
     use = usage_index(poems)
     npdf = build_descargas()
     build_index(dict(n=len(LEX), sci=len(SCI), poems=len(poems), pdfs=npdf))

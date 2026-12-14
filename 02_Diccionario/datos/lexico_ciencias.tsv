@@ -1702,7 +1702,7 @@ sora-reka	sora-reka	construcción	transmitir / transmisión (comunicación en mo
 gura-kopa	gura-kopa	construcción	bandeja de entrada (contenedor de lo recibido)	VERIFICADA	Correo	Informática y sistema (lote 24)	
 pema-kopa	pema-kopa	construcción	bandeja de salida (contenedor de lo enviado)	VERIFICADA	Correo	Informática y sistema (lote 24)	
 reka-dabo	reka-dabo	construcción	correo no deseado (comunicación sucia)	VERIFICADA	Correo	Informática y sistema (lote 24)	
-doke-duma	doke-duma	construcción	transferencia de datos (movimiento de datos)	VERIFICADA	Red	Informática y sistema (lote 24)	
+doke-duma	doke-duma	construcción	transferencia / tráfico de datos (movimiento de datos)	VERIFICADA	Red	Informática y sistema (lote 24)	
 doma-tabe	doma-tabe	construcción	placa base (superficie del centro)	VERIFICADA	Hardware	Informática y sistema (lote 24)	
 salo-gura-meka	salo-gura-meka	construcción	escáner (máquina que recibe luz)	VERIFICADA	Hardware	Informática y sistema (lote 24)	
 salo-pema-meka	salo-pema-meka	construcción	proyector (máquina que da luz)	VERIFICADA	Hardware	Informática y sistema (lote 24)	
@@ -1750,3 +1750,21 @@ pa-po-se	pa-po-se	construcción	equilibrio (más y menos iguales)	VERIFICADA	Fil
 lare-malo	lare-malo	construcción	sabiduría (saber en calma)	VERIFICADA	Filosofía	Lote 25 narrativa	
 dare-no	dare-no	construcción	dejar ser / no actuar (no hacer)	VERIFICADA	Filosofía	Lote 25 narrativa	
 moke-lafe	moke-lafe	construcción	conveniencia (valor según la necesidad)	VERIFICADA	Filosofía	Lote 25 narrativa	
+dese-gura	dese-gura	construcción	aceptar (recibir la decisión)	VERIFICADA	Mensajes	Lote 26 programación, seguridad y mensajes	
+dese-no	dese-no	construcción	cancelar (decisión negada)	VERIFICADA	Mensajes	Lote 26 programación, seguridad y mensajes	
+te-pode	te-pode	construcción	listo (posibilidad ahora)	VERIFICADA	Mensajes	Lote 26 programación, seguridad y mensajes	
+kare-mora	kare-mora	construcción	válido (la corrección existe)	VERIFICADA	Mensajes	Lote 26 programación, seguridad y mensajes	
+pu-nado	pu-nado	construcción	siguiente (paso posterior)	VERIFICADA	Mensajes	Lote 26 programación, seguridad y mensajes	
+pe-duma	pe-duma	construcción	atrás / volver (moverse al pasado)	VERIFICADA	Mensajes	Lote 26 programación, seguridad y mensajes	
+gura-dure	gura-dure	construcción	cargando / en curso (recibiendo en el tiempo)	VERIFICADA	Mensajes	Lote 26 programación, seguridad y mensajes	
+kose-bosa	kose-bosa	construcción	fuga / filtración (cierre roto)	VERIFICADA	Seguridad	Lote 26 programación, seguridad y mensajes	
+gade-tare-no	gade-tare-no	construcción	suplantación (identidad no verdadera)	VERIFICADA	Seguridad	Lote 26 programación, seguridad y mensajes	
+kume-tare-no	kume-tare-no	construcción	estafa (intercambio no verdadero)	VERIFICADA	Seguridad	Lote 26 programación, seguridad y mensajes	
+kare-lodu	kare-lodu	construcción	auditoría / revisar (lectura de la corrección)	VERIFICADA	Seguridad	Lote 26 programación, seguridad y mensajes	
+rela-pode	rela-pode	construcción	compatibilidad (posibilidad de unión)	VERIFICADA	Programación	Lote 26 programación, seguridad y mensajes	
+gule-kade-no	gule-kade-no	construcción	obsoleto (viejo sin uso)	VERIFICADA	Programación	Lote 26 programación, seguridad y mensajes	
+kema-rela	kema-rela	construcción	fusión / fusionar (unir objetos)	VERIFICADA	Programación	Lote 26 programación, seguridad y mensajes	
+loka-fena	loka-fena	construcción	despliegue / desplegar (poner en línea)	VERIFICADA	Programación	Lote 26 programación, seguridad y mensajes	
+se-tera-no	se-tera-no	construcción	asíncrono (sin igual tiempo)	VERIFICADA	Programación	Lote 26 programación, seguridad y mensajes	
+kore-fese	kore-fese	construcción	ámbito / alcance (límite del lugar)	VERIFICADA	Programación	Lote 26 programación, seguridad y mensajes	
+sena-kore	sena-kore	construcción	referencia (signo de lugar)	VERIFICADA	Programación	Lote 26 programación, seguridad y mensajes	

@@ -1775,3 +1775,10 @@ El sitio tiene ahora **228 textos en Owee** (`07_Sitio_Web/ui_owee*.tsv`, valida
 
 - **Lote 25:** 15 compuestos de narrativa y filosofía sin raíces nuevas (`suma-kema` ser vivo, `suma-no`, `salo-lobe` sombra, `sura-kelo` respirar, `saku-duma` huir, `duma-kera` perseguir, `ruma-delo` cazar, `luma-pado` descubrir, `pelo-reka` prometer, `kefe-lore` cuidar, `dure-fese` eterno, `pa-po-se` equilibrio, `lare-malo` sabiduría, `dare-no` dejar ser, `moke-lafe` conveniencia) y glosas ampliadas `suma-pado` nacer, `suma-gune` morir. Propuesta en `propuestas_it_lote25.tsv`; 0 errores del analizador. Quedan VERIFICADAS hasta que el autor las apruebe.
 - **Relato 12.1 «Suma tera-fese — La vida, siempre»** (Literatura y Poesía §12): relato de creación sin creación; la vida estuvo siempre, no hay bien ni mal y cada ser hace lo que le conviene. Narración en audio en `03_Material_Ensenanza/Pronunciacion/audio_obras/`.
+
+## §113 — Lote 26, cuento 12.2 y reproductor de relatos (2026-12-14)
+
+- **Lote 26 (18 compuestos, 0 raíces nuevas):** mensajes del sistema (`dese-gura` aceptar, `dese-no` cancelar, `te-pode` listo, `kare-mora` válido, `pu-nado` siguiente, `pe-duma` atrás, `gura-dure` cargando), seguridad (`kose-bosa` fuga, `gade-tare-no` suplantación, `kume-tare-no` estafa, `kare-lodu` auditoría) y programación (`rela-pode` compatibilidad, `gule-kade-no` obsoleto, `kema-rela` fusión, `loka-fena` despliegue, `se-tera-no` asíncrono, `kore-fese` ámbito, `sena-kore` referencia); `doke-duma` amplía su glosa a «transferencia / tráfico de datos». El analizador descartó 4 propuestas que ya existían (compilar, depurar, refactorizar, rechazar).
+- **Relato 12.2 «Naku re mune»** (el niño y la luna) con diálogo y promesa; narrado en `audio_obras/`.
+- **Sitio:** las obras narradas de `audio_obras/` llevan reproductor bajo su título en Literatura.
+- **Cobertura:** informática 39 % de los conceptos; palabras reales de interfaz 57,6 %. Hallazgo: añadir átomos sueltos sube poco (≈0,5 puntos por lote); el 80 % exige atacar las ≈900 palabras más frecuentes (modo, activar, ubicación, directorio…) y fijar la regla de préstamo para siglas y nombres.

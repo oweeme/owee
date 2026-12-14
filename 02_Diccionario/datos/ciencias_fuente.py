@@ -1587,7 +1587,7 @@ COMPUESTOS += [
  ("gura-kopa","bandeja de entrada (contenedor de lo recibido)",L_IT,"Correo"),
  ("pema-kopa","bandeja de salida (contenedor de lo enviado)",L_IT,"Correo"),
  ("reka-dabo","correo no deseado (comunicación sucia)",L_IT,"Correo"),
- ("doke-duma","transferencia de datos (movimiento de datos)",L_IT,"Red"),
+ ("doke-duma","transferencia / tráfico de datos (movimiento de datos)",L_IT,"Red"),
  ("doma-tabe","placa base (superficie del centro)",L_IT,"Hardware"),
  ("salo-gura-meka","escáner (máquina que recibe luz)",L_IT,"Hardware"),
  ("salo-pema-meka","proyector (máquina que da luz)",L_IT,"Hardware"),
@@ -1640,4 +1640,27 @@ COMPUESTOS += [
  ("lare-malo","sabiduría (saber en calma)",L_IT,"Filosofía"),
  ("dare-no","dejar ser / no actuar (no hacer)",L_IT,"Filosofía"),
  ("moke-lafe","conveniencia (valor según la necesidad)",L_IT,"Filosofía"),
+]
+
+# Lote 26 programación, seguridad y mensajes: generado con analizar_it.py desde propuestas (contexto = dominio en que se usa). Compuestos de 2-3 elementos con raíces existentes.
+L_IT = "Lote 26 programación, seguridad y mensajes"
+COMPUESTOS += [
+ ("dese-gura","aceptar (recibir la decisión)",L_IT,"Mensajes"),
+ ("dese-no","cancelar (decisión negada)",L_IT,"Mensajes"),
+ ("te-pode","listo (posibilidad ahora)",L_IT,"Mensajes"),
+ ("kare-mora","válido (la corrección existe)",L_IT,"Mensajes"),
+ ("pu-nado","siguiente (paso posterior)",L_IT,"Mensajes"),
+ ("pe-duma","atrás / volver (moverse al pasado)",L_IT,"Mensajes"),
+ ("gura-dure","cargando / en curso (recibiendo en el tiempo)",L_IT,"Mensajes"),
+ ("kose-bosa","fuga / filtración (cierre roto)",L_IT,"Seguridad"),
+ ("gade-tare-no","suplantación (identidad no verdadera)",L_IT,"Seguridad"),
+ ("kume-tare-no","estafa (intercambio no verdadero)",L_IT,"Seguridad"),
+ ("kare-lodu","auditoría / revisar (lectura de la corrección)",L_IT,"Seguridad"),
+ ("rela-pode","compatibilidad (posibilidad de unión)",L_IT,"Programación"),
+ ("gule-kade-no","obsoleto (viejo sin uso)",L_IT,"Programación"),
+ ("kema-rela","fusión / fusionar (unir objetos)",L_IT,"Programación"),
+ ("loka-fena","despliegue / desplegar (poner en línea)",L_IT,"Programación"),
+ ("se-tera-no","asíncrono (sin igual tiempo)",L_IT,"Programación"),
+ ("kore-fese","ámbito / alcance (límite del lugar)",L_IT,"Programación"),
+ ("sena-kore","referencia (signo de lugar)",L_IT,"Programación"),
 ]
