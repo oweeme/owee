@@ -1513,3 +1513,205 @@ lore gura
 6. **El regreso.** El dios del aire hace viento; de noche, la luna da luz. Kefe-nara llega, el perro lo reconoce, Mela-kefe lo abraza, y él da y recibe todo. Un pájaro lo vigila desde el árbol; no sabe que es un guardián. Cierra: el cariño no se toma, se recibe.
 
 **Nota de diseño:** respeta el mundo: los dioses solo advierten y hacen ruido, no tocan ni castigan; los daños salen de lo que hacen las personas.
+
+### 12.9 Faro-naku re Lare-naku — *Los dos hijos del viejo dios* (cántico)
+
+**Idea:** a la manera de las historias de Odín, Thor y Loki, pero con la mirada de Owee. Un dios viejo cría a dos niños que no son hermanos de sangre: uno fuerte, otro agudo. El dios no puede tocarlos (un dios no toca a las personas); solo los cuida de lejos, con señales y con lo que hace de la tierra. Nadie es malo: el agudo bromea, el fuerte rompe, y el río se llena. Al final la vida, que no es buena ni mala (`suma dema`, `suma salo`), los separa, y cada uno sigue su camino. Es un cántico: cada estrofa repite el estribillo `sare no, sare` («no son hermanos, son hermanos»).
+
+```owee
+fonu-kema gule pe suna-duma bo mora
+fonu-kema naku du luma
+be suna-duma bo mora
+be taro-go bo mora
+naku du mela no
+sare no, sare
+
+fonu-kema naku du delo no
+fonu-kema naku du kefe-lore
+fonu-kema nelo-fame dare
+fonu-kema sone-dabo
+naku du pume
+sare no, sare
+
+Faro-naku faro-pa
+Faro-naku taro-go delo
+Lare-naku lare-pa
+Lare-naku sabe-lena
+Lare-naku tare-no reka
+Faro-naku reka
+«tu sare»
+Lare-naku reka
+«sare, suma-suna no»
+sare no, sare
+
+Lare-naku suna-duma to tare-no reka
+suna-duma pa
+saro bo suna mude
+
+Faro-naku suna-duma kose
+Faro-naku maku bosa
+Faro-naku faro-po
+Lare-naku doma-bosa
+Faro-naku reka
+«tu tare-no»
+Lare-naku reka
+«tu faro no lare»
+sare no, sare
+
+fonu-kema duma-ba
+fonu-kema delo no
+fonu-kema sena-pema
+«suma dema
+suma salo
+suma mora»
+
+Faro-naku taro-go to duma
+Lare-naku suna-duma to duma
+tulupo
+
+fonu-kema suna-duma bo mora
+fonu-kema faro-po
+noke lena
+naku du lu mora
+naku du lore gura
+sare no, sare
+```
+
+*un dios viejo estaba en el río / el dios vio a dos niños / uno estaba en el río / uno estaba en la montaña / los dos niños no tenían familia / no son hermanos, son hermanos // el dios no tocó a los niños / el dios cuidó a los niños / el dios hizo pan / el dios hizo ruido / los dos niños comieron / no son hermanos, son hermanos // Faro-naku, fuerte / Faro-naku levantaba la montaña / Lare-naku, agudo / Lare-naku reía / Lare-naku decía cosas falsas / Faro-naku dijo: «eres mi hermano» / Lare-naku dijo: «hermano, no de sangre» / no son hermanos, son hermanos // Lare-naku dijo una broma al río / el río creció / la comunidad se llenó de agua / Faro-naku cerró el río / Faro-naku se rompió las manos / Faro-naku, sin fuerza / Lare-naku, tristeza / Faro-naku dijo: «tú mientes» / Lare-naku dijo: «tú eres fuerte pero no sabes» / no son hermanos, son hermanos // el dios salió / el dios no tocó a nadie / el dios envió una señal: «vivir es difícil / vivir es luz / la vida existe» // Faro-naku fue a la montaña / Lare-naku fue al río / libres // el dios, en el río / el dios, sin fuerza / olor agradable / los dos niños, lejos / los dos niños dieron afecto y lo recibieron / no son hermanos, son hermanos.*
+
+**Estructura:** cuatro movimientos (la crianza, los dos niños, el río, la partida) unidos por el estribillo. El único `pe` va en el primer verso. El dios cumple las reglas de §6: no toca, no castiga, crea una forma (`nelo-fame`), hace ruido y envía una señal; al final se debilita y se alimenta del olor. La «desgracia de vivir» no se dice como queja: se dice como mitad de la vida (`dema` y `salo`).
+
+### 12.10 Mapegu re taro-go — *El mono y la montaña* (cántico)
+
+**Idea:** a la manera del Rey Mono. Un mono nace de la piedra, aprende a transformarse y quiere ser dios. Come el fruto de la vida (`gesho`), reta al cielo y los dioses, que no pueden tocarlo, se debilitan al perseguirlo. El dios viejo no lo castiga: lo deja donde ya estaba, bajo la montaña, es decir, encerrado en la realidad (§6). Cinco ciclos de silencio después pasa un viajero, agradece a la montaña y deja incienso; el mono sale, acompaña al viajero en su camino y aprende la humildad. Al final no es dios ni rey: se queda en el bosque y muere como mono. Lo que haya después, nadie lo sabe.
+
+```owee
+taro bo mapegu pe mora
+taro-go bo mapegu pe suma-pado
+mapegu faro-pa
+mapegu tume lare
+mapegu fela-nara luma
+fela-nara reka
+«telo-dore lare»
+mapegu telo-dore tase
+mapegu pa-fese kuna duma
+tulupo
+
+mapegu fonu-kema nume
+mapegu gesho pume
+gesho suma pema
+mapegu pu-gune no
+
+fonu-kema gule reka
+«mapegu, suma bo mora
+fonu-kema suma gura
+fonu-kema lafe-pa no»
+mapegu reka
+«me fonu-kema»
+
+mapegu kuna to duma
+fonu-kema mapegu delo no
+fonu-kema faro-po
+fonu-kema faro-po
+fonu-kema faro-po
+mapegu kuna bo duma
+mapegu mune delo nume
+
+fonu-kema gule reka no
+fonu-kema gule taro-go dare
+taro-go mapegu bo mora
+mapegu sone-nuse
+mapegu dure
+mapegu dure
+mapegu dure
+
+pubu-nara taro-go bo duma
+pubu-nara reka
+«gura-lena, taro-go»
+pubu-nara noke-pore pore dare
+taro-go sone-nuse
+mapegu loke bure
+taro-go bure
+
+mapegu pubu-nara luma
+«tu fela-nara ka»
+pubu-nara reka
+«me tase»
+mapegu pubu-nara bo duma
+mapegu pubu-nara kefe-lore
+mapegu po-gade-dune tase
+
+mapegu nelo-saro bo mora
+mapegu sule
+mapegu suma-gune
+nelo-fame suma-pado
+nelo-saro suma gura
+suma mora
+```
+
+*en la piedra hubo un mono / en la montaña nació un mono / el mono, fuerte / el mono, de cabeza aguda / el mono vio a un maestro / el maestro dijo: «sabe transformar» / el mono aprendió a transformarse / el mono voló más que el cielo / libre // el mono quiso ser dios / el mono comió gesho / gesho da vida / el mono no tuvo fin // el dios viejo dijo: «mono, la vida existe / los dioses reciben vida / el dios no es mejor» / el mono dijo: «yo soy dios» // el mono fue al cielo / el dios no tocó al mono / el dios, sin fuerza / sin fuerza / sin fuerza / el mono, en el cielo / el mono quiso tomar la luna // el dios viejo no habló / el dios viejo hizo la montaña / en la montaña estaba el mono / el mono, silencio / el mono duró / duró / duró // un viajero iba a la montaña / el viajero dijo: «gracias, montaña» / el viajero hizo fuego con incienso / la montaña, silencio / el mono abrió los ojos / la montaña se abrió // el mono vio al viajero: «¿eres maestro?» / el viajero dijo: «yo aprendo» / el mono fue con el viajero / el mono cuidó al viajero / el mono aprendió humildad // el mono estaba en el bosque / el mono durmió / el mono murió / la planta nació / el bosque recibió vida / la vida existe.*
+
+**Estructura:** seis movimientos como el ciclo de una vida: nacer, querer ser dios, reto, encierro, liberación sin tocar, vuelta. El único `pe` va en el primer verso. La prisión no es castigo: es la forma que el dios viejo puede hacer (crea la montaña). La liberación llega por el agradecimiento y la ofrenda, no por una fuerza. `po-gade-dune tase` (aprendió humildad) es el único «milagro»; el final repite el cierre de 12.1.
+
+### 12.11 Sura-sone re Duma-sena — *La flauta y la flecha* (cántico)
+
+**Idea:** a la manera de la historia de Krishna y el campo de batalla. Un pastor que toca la flauta es llamado «un dios» por las personas (`kuna-nara`) por cómo da calma, pero no es un dios. Un arquero, en el campo donde dos grupos de una misma familia van a pelear, deja su arco. El pastor no le manda ni le promete: le enseña a actuar sin desear el fruto. Es la misma enseñanza del agua del 12.5, dicha como cántico: haz lo que te toca, no te aferres a lo que sale.
+
+```owee
+Sura-sone chuku bo duma
+Sura-sone sura-sone tada
+sone lena
+ruma lena-dune
+nara lena-dune
+nara Sura-sone kuna-nara reka
+Sura-sone sabe-lena
+«me kuna-nara no»
+
+naro du pe mela mora
+naro du faro-tada nume
+kore bure mora
+Duma-sena geru bo mora
+Duma-sena duma-sena delo
+Duma-sena luma
+«naro du me mela»
+Duma-sena duma-sena kose
+Duma-sena doma-bosa
+
+Sura-sone Duma-sena luma
+Sura-sone reka no
+Sura-sone sura-sone tada
+sone malo
+Sura-sone reka
+«pelo, daro
+nelo-fame nume no
+nelo-fame kera no
+kera nume no»
+
+Duma-sena reka
+«me daro
+me nelo-fame nume no
+me tume po»
+Sura-sone reka
+«suna duma
+suna gu duma
+suna pe-duma no
+suna daro
+suna nume no»
+
+Duma-sena duma-sena delo
+Duma-sena pelo gura
+faro-tada pu-gune
+Duma-sena lare no
+Duma-sena doma-bosa no
+
+Sura-sone suna-duma to duma
+Sura-sone chuku to duma
+Sura-sone sura-sone tada
+sone malo
+nara Sura-sone luma-no
+suma mora
+```
+
+*el pastor iba con las vacas / el pastor tocó la flauta / el sonido, agradable / el animal, feliz / la gente, feliz / la gente llamó «dios» al pastor / el pastor rió: «yo no soy dios» // dos grupos de una misma familia iban a pelear / los dos querían batalla / el campo estaba abierto / el arquero estaba en su carro / el arquero tomó su flecha / el arquero miró: «los dos son mi familia» / el arquero dejó su flecha / el arquero, tristeza // el pastor miró al arquero / el pastor no habló / el pastor tocó la flauta / el sonido, calma / el pastor dijo: «tu deber: actúa / no desees el fruto / no tomes el fruto / no busques tomar» // el arquero dijo: «yo actúo / yo no deseo el fruto / yo, en calma interior» / el pastor dijo: «el agua se mueve / el agua baja / el agua no vuelve atrás / el agua actúa / el agua no desea» // el arquero tomó la flecha / el arquero recibió su deber / la batalla terminó / el arquero no sabía / el arquero, sin tristeza // el pastor fue al río / el pastor fue con las vacas / el pastor tocó la flauta / el sonido, calma / las personas no vieron al pastor / la vida existe.*
+
+**Estructura:** tres tiempos: el pastor y la flauta (la calma), el campo y la duda (el arco abajo), y la enseñanza (sin palabras primero, con la flauta; después con el agua). El único `pe` va en el verso del campo, cuando entra el hecho. El pastor es un humano al que el pueblo llama «dios» por su talento: `kuna-nara` ahora se usa para eso (Mundo 0.1 §6), no para un dios de verdad. Termina como el 12.1: la vida existe, y quien enseñó no queda como figura.

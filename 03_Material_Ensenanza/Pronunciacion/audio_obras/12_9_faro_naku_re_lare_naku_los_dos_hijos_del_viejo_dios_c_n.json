@@ -1,0 +1,252 @@
+{
+ "titulo": "12.9 Faro-naku re Lare-naku — *Los dos hijos del viejo dios* (cántico)",
+ "voz": "es_MX-claude-high",
+ "duracion": 98.9,
+ "versos": [
+  {
+   "verso": "fonu-kema gule pe suna-duma bo mora",
+   "inicio": 0.0,
+   "fin": 2.92
+  },
+  {
+   "verso": "fonu-kema naku du luma",
+   "inicio": 3.37,
+   "fin": 5.07
+  },
+  {
+   "verso": "be suna-duma bo mora",
+   "inicio": 5.52,
+   "fin": 7.1
+  },
+  {
+   "verso": "be taro-go bo mora",
+   "inicio": 7.55,
+   "fin": 8.92
+  },
+  {
+   "verso": "naku du mela no",
+   "inicio": 9.37,
+   "fin": 10.62
+  },
+  {
+   "verso": "sare no, sare",
+   "inicio": 11.07,
+   "fin": 12.61
+  },
+  {
+   "verso": "fonu-kema naku du delo no",
+   "inicio": 13.61,
+   "fin": 15.51
+  },
+  {
+   "verso": "fonu-kema naku du kefe-lore",
+   "inicio": 15.96,
+   "fin": 17.96
+  },
+  {
+   "verso": "fonu-kema nelo-fame dare",
+   "inicio": 18.41,
+   "fin": 20.36
+  },
+  {
+   "verso": "fonu-kema sone-dabo",
+   "inicio": 20.81,
+   "fin": 22.27
+  },
+  {
+   "verso": "naku du pume",
+   "inicio": 22.72,
+   "fin": 23.81
+  },
+  {
+   "verso": "sare no, sare",
+   "inicio": 24.26,
+   "fin": 25.8
+  },
+  {
+   "verso": "Faro-naku faro-pa",
+   "inicio": 26.8,
+   "fin": 28.12
+  },
+  {
+   "verso": "Faro-naku taro-go delo",
+   "inicio": 28.57,
+   "fin": 30.36
+  },
+  {
+   "verso": "Lare-naku lare-pa",
+   "inicio": 30.81,
+   "fin": 32.2
+  },
+  {
+   "verso": "Lare-naku sabe-lena",
+   "inicio": 32.65,
+   "fin": 34.16
+  },
+  {
+   "verso": "Lare-naku tare-no reka",
+   "inicio": 34.61,
+   "fin": 36.37
+  },
+  {
+   "verso": "Faro-naku reka",
+   "inicio": 36.82,
+   "fin": 38.01
+  },
+  {
+   "verso": "«tu sare»",
+   "inicio": 38.46,
+   "fin": 39.23
+  },
+  {
+   "verso": "Lare-naku reka",
+   "inicio": 39.68,
+   "fin": 40.91
+  },
+  {
+   "verso": "«sare, suma-suna no»",
+   "inicio": 41.36,
+   "fin": 43.24
+  },
+  {
+   "verso": "sare no, sare",
+   "inicio": 43.69,
+   "fin": 45.23
+  },
+  {
+   "verso": "Lare-naku suna-duma to tare-no reka",
+   "inicio": 46.23,
+   "fin": 48.91
+  },
+  {
+   "verso": "suna-duma pa",
+   "inicio": 49.36,
+   "fin": 50.41
+  },
+  {
+   "verso": "saro bo suna mude",
+   "inicio": 50.86,
+   "fin": 52.36
+  },
+  {
+   "verso": "Faro-naku suna-duma kose",
+   "inicio": 53.36,
+   "fin": 55.31
+  },
+  {
+   "verso": "Faro-naku maku bosa",
+   "inicio": 55.76,
+   "fin": 57.35
+  },
+  {
+   "verso": "Faro-naku faro-po",
+   "inicio": 57.8,
+   "fin": 59.09
+  },
+  {
+   "verso": "Lare-naku doma-bosa",
+   "inicio": 59.54,
+   "fin": 61.03
+  },
+  {
+   "verso": "Faro-naku reka",
+   "inicio": 61.48,
+   "fin": 62.67
+  },
+  {
+   "verso": "«tu tare-no»",
+   "inicio": 63.12,
+   "fin": 63.83
+  },
+  {
+   "verso": "Lare-naku reka",
+   "inicio": 64.28,
+   "fin": 65.52
+  },
+  {
+   "verso": "«tu faro no lare»",
+   "inicio": 65.97,
+   "fin": 67.16
+  },
+  {
+   "verso": "sare no, sare",
+   "inicio": 67.61,
+   "fin": 69.15
+  },
+  {
+   "verso": "fonu-kema duma-ba",
+   "inicio": 70.15,
+   "fin": 71.49
+  },
+  {
+   "verso": "fonu-kema delo no",
+   "inicio": 71.94,
+   "fin": 73.2
+  },
+  {
+   "verso": "fonu-kema sena-pema",
+   "inicio": 73.65,
+   "fin": 75.12
+  },
+  {
+   "verso": "«suma dema",
+   "inicio": 75.57,
+   "fin": 76.39
+  },
+  {
+   "verso": "suma salo",
+   "inicio": 76.84,
+   "fin": 77.74
+  },
+  {
+   "verso": "suma mora»",
+   "inicio": 78.19,
+   "fin": 79.04
+  },
+  {
+   "verso": "Faro-naku taro-go to duma",
+   "inicio": 80.04,
+   "fin": 81.94
+  },
+  {
+   "verso": "Lare-naku suna-duma to duma",
+   "inicio": 82.39,
+   "fin": 84.5
+  },
+  {
+   "verso": "tulupo",
+   "inicio": 84.95,
+   "fin": 85.67
+  },
+  {
+   "verso": "fonu-kema suna-duma bo mora",
+   "inicio": 86.67,
+   "fin": 88.71
+  },
+  {
+   "verso": "fonu-kema faro-po",
+   "inicio": 89.16,
+   "fin": 90.69
+  },
+  {
+   "verso": "noke lena",
+   "inicio": 91.14,
+   "fin": 92.0
+  },
+  {
+   "verso": "naku du lu mora",
+   "inicio": 92.45,
+   "fin": 93.76
+  },
+  {
+   "verso": "naku du lore gura",
+   "inicio": 94.21,
+   "fin": 95.6
+  },
+  {
+   "verso": "sare no, sare",
+   "inicio": 96.05,
+   "fin": 97.59
+  }
+ ]
+}

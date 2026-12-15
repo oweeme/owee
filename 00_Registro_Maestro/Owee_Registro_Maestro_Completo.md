@@ -1912,3 +1912,7 @@ Por indicación del autor, las deidades dejan de llevar `nara` (persona): pore-f
 ## §137. Epopeya 12.8 «Pubu-fonu Kefe-nara» (pública), 2026-12-15
 
 Epopeya de viaje y regreso en seis cantos, mezclando a los dioses del mundo de Owee. Por decisión del autor es **pública** y se lee en el sitio en glifos y en romano (sin audio). Solo usa nombres de persona hechos en Owee; la tabla que los relaciona con nombres reales sigue en el archivo local `Nombres_Owee_privado.md` (git-ignorado). Se quitó la línea de `.gitignore` de la versión privada. Idea del autor para después: un CLI que solo muestre y lea en glifos, e integrarlo en oweelinux.
+
+## §138. Tres cánticos 12.9–12.11 con arpa, 2026-12-15
+
+Tres textos nuevos de estilo épico-poético con la filosofía de Owee: 12.9 «Faro-naku re Lare-naku» (dos hijos no de sangre de un dios viejo que no puede tocarlos; cada uno sigue su camino; «la desgracia de vivir» como mitad de la vida), 12.10 «Mapegu re taro-go» (un mono que quiere ser dios, encerrado bajo la montaña y liberado por el agradecimiento, no por la fuerza), 12.11 «Sura-sone re Duma-sena» (el pastor de la flauta al que se llama «dios»; actuar sin desear el fruto). Solo vocabulario existente. Audio: narración (velocidad 1,12) con arpa ambiental sintetizada (Karplus-Strong, escala pentatónica) mezclada por `Pronunciacion/herramientas/arpa_ambiente.py` (numpy + ffmpeg, sin dependencias nuevas). Frases marcadas para oído humano: 22/44, 44/51 y 17/43.

@@ -1,0 +1,242 @@
+{
+ "titulo": "12.11 Sura-sone re Duma-sena — *La flauta y la flecha* (cántico)",
+ "voz": "es_MX-claude-high",
+ "duracion": 89.5,
+ "versos": [
+  {
+   "verso": "Sura-sone chuku bo duma",
+   "inicio": 0.0,
+   "fin": 1.68
+  },
+  {
+   "verso": "Sura-sone sura-sone tada",
+   "inicio": 2.13,
+   "fin": 3.81
+  },
+  {
+   "verso": "sone lena",
+   "inicio": 4.26,
+   "fin": 5.11
+  },
+  {
+   "verso": "ruma lena-dune",
+   "inicio": 5.56,
+   "fin": 6.68
+  },
+  {
+   "verso": "nara lena-dune",
+   "inicio": 7.13,
+   "fin": 8.39
+  },
+  {
+   "verso": "nara Sura-sone kuna-nara reka",
+   "inicio": 8.84,
+   "fin": 11.25
+  },
+  {
+   "verso": "Sura-sone sabe-lena",
+   "inicio": 11.7,
+   "fin": 13.32
+  },
+  {
+   "verso": "«me kuna-nara no»",
+   "inicio": 13.77,
+   "fin": 15.12
+  },
+  {
+   "verso": "naro du pe mela mora",
+   "inicio": 16.12,
+   "fin": 17.81
+  },
+  {
+   "verso": "naro du faro-tada nume",
+   "inicio": 18.26,
+   "fin": 19.93
+  },
+  {
+   "verso": "kore bure mora",
+   "inicio": 20.38,
+   "fin": 21.6
+  },
+  {
+   "verso": "Duma-sena geru bo mora",
+   "inicio": 22.05,
+   "fin": 23.82
+  },
+  {
+   "verso": "Duma-sena duma-sena delo",
+   "inicio": 24.27,
+   "fin": 26.07
+  },
+  {
+   "verso": "Duma-sena luma",
+   "inicio": 26.52,
+   "fin": 27.75
+  },
+  {
+   "verso": "«naro du me mela»",
+   "inicio": 28.2,
+   "fin": 29.46
+  },
+  {
+   "verso": "Duma-sena duma-sena kose",
+   "inicio": 29.91,
+   "fin": 31.81
+  },
+  {
+   "verso": "Duma-sena doma-bosa",
+   "inicio": 32.26,
+   "fin": 33.72
+  },
+  {
+   "verso": "Sura-sone Duma-sena luma",
+   "inicio": 34.72,
+   "fin": 36.46
+  },
+  {
+   "verso": "Sura-sone reka no",
+   "inicio": 36.91,
+   "fin": 38.2
+  },
+  {
+   "verso": "Sura-sone sura-sone tada",
+   "inicio": 38.65,
+   "fin": 40.33
+  },
+  {
+   "verso": "sone malo",
+   "inicio": 40.78,
+   "fin": 41.64
+  },
+  {
+   "verso": "Sura-sone reka",
+   "inicio": 42.09,
+   "fin": 43.29
+  },
+  {
+   "verso": "«pelo, daro",
+   "inicio": 43.74,
+   "fin": 45.08
+  },
+  {
+   "verso": "nelo-fame nume no",
+   "inicio": 45.53,
+   "fin": 46.82
+  },
+  {
+   "verso": "nelo-fame kera no",
+   "inicio": 47.27,
+   "fin": 48.69
+  },
+  {
+   "verso": "kera nume no»",
+   "inicio": 49.14,
+   "fin": 50.12
+  },
+  {
+   "verso": "Duma-sena reka",
+   "inicio": 51.12,
+   "fin": 52.28
+  },
+  {
+   "verso": "«me daro",
+   "inicio": 52.73,
+   "fin": 53.45
+  },
+  {
+   "verso": "me nelo-fame nume no",
+   "inicio": 53.9,
+   "fin": 55.52
+  },
+  {
+   "verso": "me tume po»",
+   "inicio": 55.97,
+   "fin": 56.96
+  },
+  {
+   "verso": "Sura-sone reka",
+   "inicio": 57.41,
+   "fin": 58.61
+  },
+  {
+   "verso": "«suna duma",
+   "inicio": 59.06,
+   "fin": 59.82
+  },
+  {
+   "verso": "suna gu duma",
+   "inicio": 60.27,
+   "fin": 61.47
+  },
+  {
+   "verso": "suna pe-duma no",
+   "inicio": 61.92,
+   "fin": 63.11
+  },
+  {
+   "verso": "suna daro",
+   "inicio": 63.56,
+   "fin": 64.44
+  },
+  {
+   "verso": "suna nume no»",
+   "inicio": 64.89,
+   "fin": 65.94
+  },
+  {
+   "verso": "Duma-sena duma-sena delo",
+   "inicio": 66.94,
+   "fin": 68.74
+  },
+  {
+   "verso": "Duma-sena pelo gura",
+   "inicio": 69.19,
+   "fin": 70.72
+  },
+  {
+   "verso": "faro-tada pu-gune",
+   "inicio": 71.17,
+   "fin": 72.51
+  },
+  {
+   "verso": "Duma-sena lare no",
+   "inicio": 72.96,
+   "fin": 74.26
+  },
+  {
+   "verso": "Duma-sena doma-bosa no",
+   "inicio": 74.71,
+   "fin": 76.3
+  },
+  {
+   "verso": "Sura-sone suna-duma to duma",
+   "inicio": 77.3,
+   "fin": 79.24
+  },
+  {
+   "verso": "Sura-sone chuku to duma",
+   "inicio": 79.69,
+   "fin": 81.37
+  },
+  {
+   "verso": "Sura-sone sura-sone tada",
+   "inicio": 81.82,
+   "fin": 83.51
+  },
+  {
+   "verso": "sone malo",
+   "inicio": 83.96,
+   "fin": 84.81
+  },
+  {
+   "verso": "nara Sura-sone luma-no",
+   "inicio": 85.26,
+   "fin": 86.94
+  },
+  {
+   "verso": "suma mora",
+   "inicio": 87.39,
+   "fin": 88.24
+  }
+ ]
+}

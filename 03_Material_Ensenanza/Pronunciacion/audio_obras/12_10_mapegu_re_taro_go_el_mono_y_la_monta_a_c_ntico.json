@@ -1,0 +1,277 @@
+{
+ "titulo": "12.10 Mapegu re taro-go — *El mono y la montaña* (cántico)",
+ "voz": "es_MX-claude-high",
+ "duracion": 112.1,
+ "versos": [
+  {
+   "verso": "taro bo mapegu pe mora",
+   "inicio": 0.0,
+   "fin": 2.07
+  },
+  {
+   "verso": "taro-go bo mapegu pe suma-pado",
+   "inicio": 2.52,
+   "fin": 4.91
+  },
+  {
+   "verso": "mapegu faro-pa",
+   "inicio": 5.36,
+   "fin": 6.65
+  },
+  {
+   "verso": "mapegu tume lare",
+   "inicio": 7.1,
+   "fin": 8.54
+  },
+  {
+   "verso": "mapegu fela-nara luma",
+   "inicio": 8.99,
+   "fin": 10.68
+  },
+  {
+   "verso": "fela-nara reka",
+   "inicio": 11.13,
+   "fin": 12.31
+  },
+  {
+   "verso": "«telo-dore lare»",
+   "inicio": 12.76,
+   "fin": 13.8
+  },
+  {
+   "verso": "mapegu telo-dore tase",
+   "inicio": 14.25,
+   "fin": 15.97
+  },
+  {
+   "verso": "mapegu pa-fese kuna duma",
+   "inicio": 16.42,
+   "fin": 18.63
+  },
+  {
+   "verso": "tulupo",
+   "inicio": 19.08,
+   "fin": 19.74
+  },
+  {
+   "verso": "mapegu fonu-kema nume",
+   "inicio": 20.74,
+   "fin": 22.75
+  },
+  {
+   "verso": "mapegu gesho pume",
+   "inicio": 23.2,
+   "fin": 24.73
+  },
+  {
+   "verso": "gesho suma pema",
+   "inicio": 25.18,
+   "fin": 26.44
+  },
+  {
+   "verso": "mapegu pu-gune no",
+   "inicio": 26.89,
+   "fin": 28.4
+  },
+  {
+   "verso": "fonu-kema gule reka",
+   "inicio": 29.4,
+   "fin": 30.96
+  },
+  {
+   "verso": "«mapegu, suma bo mora",
+   "inicio": 31.41,
+   "fin": 33.53
+  },
+  {
+   "verso": "fonu-kema suma gura",
+   "inicio": 33.98,
+   "fin": 35.59
+  },
+  {
+   "verso": "fonu-kema lafe-pa no»",
+   "inicio": 36.04,
+   "fin": 37.77
+  },
+  {
+   "verso": "mapegu reka",
+   "inicio": 38.22,
+   "fin": 39.38
+  },
+  {
+   "verso": "«me fonu-kema»",
+   "inicio": 39.83,
+   "fin": 40.84
+  },
+  {
+   "verso": "mapegu kuna to duma",
+   "inicio": 41.84,
+   "fin": 43.72
+  },
+  {
+   "verso": "fonu-kema mapegu delo no",
+   "inicio": 44.17,
+   "fin": 46.21
+  },
+  {
+   "verso": "fonu-kema faro-po",
+   "inicio": 46.66,
+   "fin": 48.11
+  },
+  {
+   "verso": "fonu-kema faro-po",
+   "inicio": 48.56,
+   "fin": 50.0
+  },
+  {
+   "verso": "fonu-kema faro-po",
+   "inicio": 50.45,
+   "fin": 51.9
+  },
+  {
+   "verso": "mapegu kuna bo duma",
+   "inicio": 52.35,
+   "fin": 54.02
+  },
+  {
+   "verso": "mapegu mune delo nume",
+   "inicio": 54.47,
+   "fin": 56.2
+  },
+  {
+   "verso": "fonu-kema gule reka no",
+   "inicio": 57.2,
+   "fin": 58.94
+  },
+  {
+   "verso": "fonu-kema gule taro-go dare",
+   "inicio": 59.39,
+   "fin": 61.44
+  },
+  {
+   "verso": "taro-go mapegu bo mora",
+   "inicio": 61.89,
+   "fin": 63.8
+  },
+  {
+   "verso": "mapegu sone-nuse",
+   "inicio": 64.25,
+   "fin": 65.71
+  },
+  {
+   "verso": "mapegu dure",
+   "inicio": 66.16,
+   "fin": 67.2
+  },
+  {
+   "verso": "mapegu dure",
+   "inicio": 67.65,
+   "fin": 68.68
+  },
+  {
+   "verso": "mapegu dure",
+   "inicio": 69.13,
+   "fin": 70.17
+  },
+  {
+   "verso": "pubu-nara taro-go bo duma",
+   "inicio": 71.17,
+   "fin": 73.04
+  },
+  {
+   "verso": "pubu-nara reka",
+   "inicio": 73.49,
+   "fin": 74.69
+  },
+  {
+   "verso": "«gura-lena, taro-go»",
+   "inicio": 75.14,
+   "fin": 76.87
+  },
+  {
+   "verso": "pubu-nara noke-pore pore dare",
+   "inicio": 77.32,
+   "fin": 79.6
+  },
+  {
+   "verso": "taro-go sone-nuse",
+   "inicio": 80.05,
+   "fin": 81.5
+  },
+  {
+   "verso": "mapegu loke bure",
+   "inicio": 81.95,
+   "fin": 83.36
+  },
+  {
+   "verso": "taro-go bure",
+   "inicio": 83.81,
+   "fin": 84.86
+  },
+  {
+   "verso": "mapegu pubu-nara luma",
+   "inicio": 85.86,
+   "fin": 87.48
+  },
+  {
+   "verso": "«tu fela-nara ka»",
+   "inicio": 87.93,
+   "fin": 89.25
+  },
+  {
+   "verso": "pubu-nara reka",
+   "inicio": 89.7,
+   "fin": 90.91
+  },
+  {
+   "verso": "«me tase»",
+   "inicio": 91.36,
+   "fin": 92.16
+  },
+  {
+   "verso": "mapegu pubu-nara bo duma",
+   "inicio": 92.61,
+   "fin": 94.75
+  },
+  {
+   "verso": "mapegu pubu-nara kefe-lore",
+   "inicio": 95.2,
+   "fin": 97.09
+  },
+  {
+   "verso": "mapegu po-gade-dune tase",
+   "inicio": 97.54,
+   "fin": 99.29
+  },
+  {
+   "verso": "mapegu nelo-saro bo mora",
+   "inicio": 100.29,
+   "fin": 102.2
+  },
+  {
+   "verso": "mapegu sule",
+   "inicio": 102.65,
+   "fin": 103.72
+  },
+  {
+   "verso": "mapegu suma-gune",
+   "inicio": 104.17,
+   "fin": 105.58
+  },
+  {
+   "verso": "nelo-fame suma-pado",
+   "inicio": 106.03,
+   "fin": 107.51
+  },
+  {
+   "verso": "nelo-saro suma gura",
+   "inicio": 107.96,
+   "fin": 109.53
+  },
+  {
+   "verso": "suma mora",
+   "inicio": 109.98,
+   "fin": 110.83
+  }
+ ]
+}
