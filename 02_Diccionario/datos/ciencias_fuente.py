@@ -6,7 +6,7 @@ FIS = "Física"
 RAICES = [
  # --- Matematicas: algebra
  ("banu","número",MAT,"Álgebra"),("kedo","unidad",MAT,"Álgebra"),("bara","variable",MAT,"Álgebra"),("kenu","constante",MAT,"Álgebra"),
- ("reda","resultado",MAT,"Álgebra"),("telu","potencia (exponente)",MAT,"Álgebra"),("raku","raíz matemática",MAT,"Álgebra"),("seka","ecuación",MAT,"Álgebra"),
+ ("reda","resultado",MAT,"Álgebra"),("telu","potencia (exponente)",MAT,"Álgebra"),("raku","raíz matemática",MAT,"Álgebra"),("seka","ecuación / fórmula",MAT,"Álgebra"),
  ("rebo","expresión matemática",MAT,"Álgebra"),("teda","término matemático",MAT,"Álgebra"),("kofa","coeficiente / factor",MAT,"Álgebra"),("daku","incógnita",MAT,"Álgebra"),
  ("funa","función",MAT,"Álgebra"),("duno","dominio",MAT,"Álgebra"),("remu","rango / imagen",MAT,"Álgebra"),("loge","logaritmo",MAT,"Álgebra"),("seta","conjunto / colección (en matemáticas: conjunto)",MAT,"Álgebra"),
  # geometria
@@ -125,7 +125,7 @@ COMPUESTOS += [
  ("mado-foma","programa / software (reglas de cálculo)",INF,PR),("mode-mado","algoritmo (método de cálculo)",INF,PR),("foma-beka","código (regla escrita)",INF,PR),
  ("foma-reka","lenguaje de programación (comunicación de reglas)",INF,PR),("mado-nara","programador / desarrollador (persona del cálculo)",INF,PR),("nara-kade","usuario (persona que usa)",INF,PR),
  ("kema-dore","clase (forma de objeto)",INF,PR),("funa-kema","método de objeto (función de objeto)",INF,PR),("doke-dore","tipo de dato (forma de datos)",INF,PR),
- ("mado-seta","biblioteca de código (conjunto de código)",INF,PR),("mado-dare","ejecutar (hacer el cálculo)",INF,PR),("beka-telo","compilar (cambiar la escritura)",INF,PR),
+ ("mado-seta","biblioteca de código (conjunto de código)",INF,PR),("mado-dare","ejecutar (hacer el cálculo)",INF,PR),("beka-telo","compilar / compilador (cambiar la escritura)",INF,PR),
  ("ke-no","si no (else)",INF,PR),("tare-no","falso / mentira (no verdad)",INF,PR),("telo-tera","evento (cambio en el tiempo)",INF,PR),("sape-mado","rendimiento (velocidad de cálculo)",INF,PR),
  # datos
  ("doke-kopa","archivo (contenedor de datos)",INF,DA),("doke-mena","base de datos (memoria de datos)",INF,DA),("mena-fena","guardar (poner en la memoria)",INF,DA),
@@ -596,7 +596,7 @@ COMPUESTOS += [
  ("enu-fena","cargar la batería (poner energía)",L10,"Sistema operativo y programas"),
  ("nara-seta","contactos (conjunto de personas)",L10,"Sistema operativo y programas"),
  ("luma-meka","sensor (máquina de percepción)",L10,"Sistema operativo y programas"),
- ("meka-daro","robot (máquina de trabajo)",L10,"Sistema operativo y programas"),
+ ("meka-daro","robot / robótica (máquina de trabajo)",L10,"Sistema operativo y programas"),
 ]
 
 L11 = "Comprar y vender (lote 11)"
@@ -1007,7 +1007,7 @@ RAICES += [
  ("kafosa","carta",L20,"Correo"),
  ("nudamo","boda",L20,"Vida social"),
  ("defupe","abrazo / abrazar",L20,"Vida social"),
- ("pedobo","invitación / invitar",L20,"Vida social"),
+ ("pedobo","invitación / invitar / invitado",L20,"Vida social"),
  ("butapu","tableta",L20,"Tecnología"),
  ("ropofe","auriculares",L20,"Tecnología"),
  ("fekepe","pato",L20,"Animales de casa"),
@@ -1645,12 +1645,12 @@ COMPUESTOS += [
 # Lote 26 programación, seguridad y mensajes: generado con analizar_it.py desde propuestas (contexto = dominio en que se usa). Compuestos de 2-3 elementos con raíces existentes.
 L_IT = "Lote 26 programación, seguridad y mensajes"
 COMPUESTOS += [
- ("dese-gura","aceptar / admitir (recibir la decisión)",L_IT,"Mensajes"),
+ ("dese-gura","aceptar / admitir / consentir / consentimiento (recibir la decisión)",L_IT,"Mensajes"),
  ("dese-no","cancelar (decisión negada)",L_IT,"Mensajes"),
  ("te-pode","listo (posibilidad ahora)",L_IT,"Mensajes"),
  ("kare-mora","válido (la corrección existe)",L_IT,"Mensajes"),
- ("pu-nado","siguiente (paso posterior)",L_IT,"Mensajes"),
- ("pe-duma","atrás / volver (moverse al pasado)",L_IT,"Mensajes"),
+ ("pu-nado","siguiente / adelantar (paso posterior)",L_IT,"Mensajes"),
+ ("pe-duma","atrás / volver / retroceder (moverse al pasado)",L_IT,"Mensajes"),
  ("gura-dure","cargando / en curso (recibiendo en el tiempo)",L_IT,"Mensajes"),
  ("kose-bosa","fuga / filtración (cierre roto)",L_IT,"Seguridad"),
  ("gade-tare-no","suplantación / phishing (identidad no verdadera)",L_IT,"Seguridad"),
@@ -1788,7 +1788,7 @@ COMPUESTOS += [
  ("gade-kema","entidad",L_IT,"Interfaz"),
  ("mena-kera","recordar",L_IT,"Interfaz"),
  ("gu-dase","profundidad",L_IT,"Interfaz"),
- ("soma-pema","recomendar / sugerir",L_IT,"Interfaz"),
+ ("soma-pema","recomendar / sugerir / recomendación",L_IT,"Interfaz"),
  ("bo-kefe","contener / contiene",L_IT,"Interfaz"),
  ("paku-dare","resaltar / destacar",L_IT,"Interfaz"),
  ("pade-gura","heredar / heredado",L_IT,"Interfaz"),
@@ -1866,4 +1866,18 @@ COMPUESTOS += [
  ("kume-kopa","carrito de compras",L_IT,"Aplicaciones"),
  ("dese-reka","encuesta",L_IT,"Aplicaciones"),
  ("nofo-kema","juguete",L_IT,"Aplicaciones"),
+]
+
+# L_IT: generado con analizar_it.py desde propuestas (contexto = dominio en que se usa). Compuestos de 2-3 elementos con raíces existentes.
+L_IT = "L_IT"
+COMPUESTOS += [
+ ("foma-sena","sintaxis",L_IT,"Programación"),
+ ("dare-pado-feke","generador",L_IT,"Programación"),
+ ("mata-palo","celda",L_IT,"Edición"),
+ ("faro-dore","negrita",L_IT,"Edición"),
+ ("tora-dore","cursiva / inclinado",L_IT,"Edición"),
+ ("gu-loka","subrayado / subrayar",L_IT,"Edición"),
+ ("reka-fese-seta","parrafo",L_IT,"Edición"),
+ ("tora-meka","enrutador",L_IT,"Red"),
+ ("tare-no-dore","virtual",L_IT,"Red"),
 ]

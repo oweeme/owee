@@ -1842,3 +1842,8 @@ El sitio tiene ahora **228 textos en Owee** (`07_Sitio_Web/ui_owee*.tsv`, valida
 - Aprobado por el autor: `rela` también «relación» y `nado-kose` también «denegar / denegado».
 - 7 compuestos (pantalla táctil, sobrecalentamiento, temporizador, recordatorio, carrito de compras, encuesta, juguete) y glosas ampliadas (puerto USB→puerto de red, huella, agenda).
 - Cobertura de interfaz real: **80,0 %** de las apariciones (objetivo alcanzado). Conceptos de informática: 44 % (451 hay, 241 componibles, 343 faltan).
+
+## 123. Lote 36: programación, edición, red
+
+- Aprobadas las 19 palabras del lote 35 (APROBADA: 1785).
+- 9 compuestos (sintaxis, generador, celda, negrita, cursiva, subrayado, párrafo, enrutador, virtual) y glosas ampliadas (invitado, consentimiento, fórmula, retroceder, adelantar, robótica, recomendación, compilador).

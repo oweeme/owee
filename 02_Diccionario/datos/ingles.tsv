@@ -239,7 +239,7 @@ kenu	constant
 reda	result
 telu	power
 raku	root
-seka	equation
+seka	equation / formula
 rebo	mathematical expression
 teda	term
 kofa	coefficient / factor
@@ -409,7 +409,7 @@ larope	train
 kafosa	letter (mail)
 nudamo	wedding
 defupe	hug / to hug
-pedobo	invitation / to invite
+pedobo	invitation / to invite / guest
 butapu	tablet
 ropofe	headphones
 fekepe	duck
@@ -757,7 +757,7 @@ funa-kema	object method
 doke-dore	data type
 mado-seta	code library
 mado-dare	to run
-beka-telo	to compile
+beka-telo	to compile / compiler
 ke-no	else
 tare-no	false / lie
 telo-tera	event
@@ -1274,7 +1274,7 @@ enu-pema-feke	charger
 enu-fena	to charge the battery
 nara-seta	contacts
 luma-meka	sensor
-meka-daro	robot
+meka-daro	robot / robotics
 fedo-gura	to charge
 fedo-telo	money back
 bado-goda	coin
@@ -1983,12 +1983,12 @@ pa-po-se	balance
 lare-malo	wisdom
 dare-no	let be
 moke-lafe	what suits
-dese-gura	accept / admit
+dese-gura	accept / admit / consent
 dese-no	cancel
 te-pode	ready
 kare-mora	valid
-pu-nado	next
-pe-duma	back / return
+pu-nado	next / fast-forward
+pe-duma	back / return / rewind
 gura-dure	loading
 kose-bosa	leak
 gade-tare-no	impersonation / phishing
@@ -2101,7 +2101,7 @@ go-telo	raise
 gade-kema	entity
 mena-kera	remember
 gu-dase	depth
-soma-pema	recommend
+soma-pema	recommend / recommendation
 bo-kefe	contain
 paku-dare	highlight
 pade-gura	inherit
@@ -2159,3 +2159,12 @@ mena-reka	reminder
 kume-kopa	cart
 dese-reka	survey
 nofo-kema	toy
+foma-sena	syntax
+dare-pado-feke	generator
+mata-palo	cell
+faro-dore	bold
+tora-dore	italic
+gu-loka	underline
+reka-fese-seta	paragraph
+tora-meka	router
+tare-no-dore	virtual

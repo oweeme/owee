@@ -6,7 +6,7 @@ kenu	ke-nu	raíz técnica	constante	AUDITADO 2.0	Álgebra	Matemáticas
 reda	re-da	raíz técnica	resultado	AUDITADO 2.0	Álgebra	Matemáticas	
 telu	te-lu	raíz técnica	potencia (exponente)	AUDITADO 2.0	Álgebra	Matemáticas	
 raku	ra-ku	raíz técnica	raíz matemática	AUDITADO 2.0	Álgebra	Matemáticas	
-seka	se-ka	raíz técnica	ecuación	AUDITADO 2.0	Álgebra	Matemáticas	
+seka	se-ka	raíz técnica	ecuación / fórmula	AUDITADO 2.0	Álgebra	Matemáticas	
 rebo	re-bo	raíz técnica	expresión matemática	AUDITADO 2.0	Álgebra	Matemáticas	
 teda	te-da	raíz técnica	término matemático	AUDITADO 2.0	Álgebra	Matemáticas	
 kofa	ko-fa	raíz técnica	coeficiente / factor	AUDITADO 2.0	Álgebra	Matemáticas	
@@ -176,7 +176,7 @@ larope	la-ro-pe	raíz técnica	tren	APROBADA	Viajes	Palabras prácticas de cada 
 kafosa	ka-fo-sa	raíz técnica	carta	APROBADA	Correo	Palabras prácticas de cada día (lote 20)	
 nudamo	nu-da-mo	raíz técnica	boda	APROBADA	Vida social	Palabras prácticas de cada día (lote 20)	
 defupe	de-fu-pe	raíz técnica	abrazo / abrazar	APROBADA	Vida social	Palabras prácticas de cada día (lote 20)	
-pedobo	pe-do-bo	raíz técnica	invitación / invitar	APROBADA	Vida social	Palabras prácticas de cada día (lote 20)	
+pedobo	pe-do-bo	raíz técnica	invitación / invitar / invitado	APROBADA	Vida social	Palabras prácticas de cada día (lote 20)	
 butapu	bu-ta-pu	raíz técnica	tableta	APROBADA	Tecnología	Palabras prácticas de cada día (lote 20)	
 ropofe	ro-po-fe	raíz técnica	auriculares	APROBADA	Tecnología	Palabras prácticas de cada día (lote 20)	
 fekepe	fe-ke-pe	raíz técnica	pato	APROBADA	Animales de casa	Palabras prácticas de cada día (lote 20)	
@@ -524,7 +524,7 @@ funa-kema	funa-kema	construcción	método de objeto (función de objeto)	APROBAD
 doke-dore	doke-dore	construcción	tipo de dato (forma de datos)	APROBADA	Programación	Informática	
 mado-seta	mado-seta	construcción	biblioteca de código (conjunto de código)	APROBADA	Programación	Informática	
 mado-dare	mado-dare	construcción	ejecutar (hacer el cálculo)	APROBADA	Programación	Informática	
-beka-telo	beka-telo	construcción	compilar (cambiar la escritura)	APROBADA	Programación	Informática	
+beka-telo	beka-telo	construcción	compilar / compilador (cambiar la escritura)	APROBADA	Programación	Informática	
 ke-no	ke-no	construcción	si no (else)	APROBADA	Programación	Informática	
 tare-no	tare-no	construcción	falso / mentira (no verdad)	APROBADA	Programación	Informática	
 telo-tera	telo-tera	construcción	evento (cambio en el tiempo)	APROBADA	Programación	Informática	
@@ -1041,7 +1041,7 @@ enu-pema-feke	enu-pema-feke	construcción	cargador (herramienta que da energía)
 enu-fena	enu-fena	construcción	cargar la batería (poner energía)	APROBADA	Sistema operativo y programas	Informática y sistema (lote 10)	
 nara-seta	nara-seta	construcción	contactos (conjunto de personas)	APROBADA	Sistema operativo y programas	Informática y sistema (lote 10)	
 luma-meka	luma-meka	construcción	sensor (máquina de percepción)	APROBADA	Sistema operativo y programas	Informática y sistema (lote 10)	
-meka-daro	meka-daro	construcción	robot (máquina de trabajo)	APROBADA	Sistema operativo y programas	Informática y sistema (lote 10)	
+meka-daro	meka-daro	construcción	robot / robótica (máquina de trabajo)	APROBADA	Sistema operativo y programas	Informática y sistema (lote 10)	
 fedo-gura	fedo-gura	construcción	cobrar (recibir pago)	APROBADA	Comercio	Comprar y vender (lote 11)	
 fedo-telo	fedo-telo	construcción	vuelto (pago de cambio)	APROBADA	Comercio	Comprar y vender (lote 11)	
 bado-goda	bado-goda	construcción	moneda (valor sólido)	APROBADA	Comercio	Comprar y vender (lote 11)	
@@ -1750,12 +1750,12 @@ pa-po-se	pa-po-se	construcción	equilibrio / balancear (más y menos iguales)	AP
 lare-malo	lare-malo	construcción	sabiduría (saber en calma)	APROBADA	Filosofía	Lote 25 narrativa	
 dare-no	dare-no	construcción	dejar ser / no actuar (no hacer)	APROBADA	Filosofía	Lote 25 narrativa	
 moke-lafe	moke-lafe	construcción	conveniencia (valor según la necesidad)	APROBADA	Filosofía	Lote 25 narrativa	
-dese-gura	dese-gura	construcción	aceptar / admitir (recibir la decisión)	APROBADA	Mensajes	Lote 26 programación, seguridad y mensajes	
+dese-gura	dese-gura	construcción	aceptar / admitir / consentir / consentimiento (recibir la decisión)	APROBADA	Mensajes	Lote 26 programación, seguridad y mensajes	
 dese-no	dese-no	construcción	cancelar (decisión negada)	APROBADA	Mensajes	Lote 26 programación, seguridad y mensajes	
 te-pode	te-pode	construcción	listo (posibilidad ahora)	APROBADA	Mensajes	Lote 26 programación, seguridad y mensajes	
 kare-mora	kare-mora	construcción	válido (la corrección existe)	APROBADA	Mensajes	Lote 26 programación, seguridad y mensajes	
-pu-nado	pu-nado	construcción	siguiente (paso posterior)	APROBADA	Mensajes	Lote 26 programación, seguridad y mensajes	
-pe-duma	pe-duma	construcción	atrás / volver (moverse al pasado)	APROBADA	Mensajes	Lote 26 programación, seguridad y mensajes	
+pu-nado	pu-nado	construcción	siguiente / adelantar (paso posterior)	APROBADA	Mensajes	Lote 26 programación, seguridad y mensajes	
+pe-duma	pe-duma	construcción	atrás / volver / retroceder (moverse al pasado)	APROBADA	Mensajes	Lote 26 programación, seguridad y mensajes	
 gura-dure	gura-dure	construcción	cargando / en curso (recibiendo en el tiempo)	APROBADA	Mensajes	Lote 26 programación, seguridad y mensajes	
 kose-bosa	kose-bosa	construcción	fuga / filtración (cierre roto)	APROBADA	Seguridad	Lote 26 programación, seguridad y mensajes	
 gade-tare-no	gade-tare-no	construcción	suplantación / phishing (identidad no verdadera)	APROBADA	Seguridad	Lote 26 programación, seguridad y mensajes	
@@ -1868,7 +1868,7 @@ go-telo	go-telo	construcción	elevar / subir de nivel	APROBADA	Interfaz	L_IT
 gade-kema	gade-kema	construcción	entidad	APROBADA	Interfaz	L_IT	
 mena-kera	mena-kera	construcción	recordar	APROBADA	Interfaz	L_IT	
 gu-dase	gu-dase	construcción	profundidad	APROBADA	Interfaz	L_IT	
-soma-pema	soma-pema	construcción	recomendar / sugerir	APROBADA	Interfaz	L_IT	
+soma-pema	soma-pema	construcción	recomendar / sugerir / recomendación	APROBADA	Interfaz	L_IT	
 bo-kefe	bo-kefe	construcción	contener / contiene	APROBADA	Interfaz	L_IT	
 paku-dare	paku-dare	construcción	resaltar / destacar	APROBADA	Interfaz	L_IT	
 pade-gura	pade-gura	construcción	heredar / heredado	APROBADA	Interfaz	L_IT	
@@ -1907,22 +1907,31 @@ saro-bure	saro-bure	construcción	publico	APROBADA	Seguridad	L_IT
 tera-gune	tera-gune	construcción	caducar / caducado	APROBADA	Seguridad	L_IT	
 lu-kore	lu-kore	construcción	remoto	APROBADA	Seguridad	L_IT	
 meka-mode	meka-mode	construcción	automatico	APROBADA	Paquetes	L_IT	
-kuma-fena	kuma-fena	construcción	alojar / alojamiento	VERIFICADA	Web	L_IT	
-tera-beka	tera-beka	construcción	blog / diario	VERIFICADA	Web	L_IT	
-lafe-beka	lafe-beka	construcción	resena / critica escrita	VERIFICADA	Web	L_IT	
-duma-ko-nara	duma-ko-nara	construcción	seguidor	VERIFICADA	Web	L_IT	
-se-pa	se-pa	construcción	redundancia	VERIFICADA	Servidores	L_IT	
-daro-no	daro-no	construcción	inactividad	VERIFICADA	Servidores	L_IT	
-kelo-tera	kelo-tera	construcción	periodico / periodica	VERIFICADA	Servidores	L_IT	
-sora-dare	sora-dare	construcción	serializar / serializacion	VERIFICADA	Datos	L_IT	
-fese-kare	fese-kare	construcción	integridad	VERIFICADA	Datos	L_IT	
-poba-mado	poba-mado	construcción	estadistica	VERIFICADA	Datos	L_IT	
-rela-bema	rela-bema	construcción	correlacion	VERIFICADA	Datos	L_IT	
-tora-feke	tora-feke	construcción	brujula	VERIFICADA	Moviles	L_IT	
-tada-loke-tabe	tada-loke-tabe	construcción	pantalla tactil	VERIFICADA	Hardware	L_IT	
-fure-mude	fure-mude	construcción	sobrecalentamiento	VERIFICADA	Hardware	L_IT	
-tera-mede	tera-mede	construcción	cronometro / temporizador	VERIFICADA	Aplicaciones	L_IT	
-mena-reka	mena-reka	construcción	recordatorio	VERIFICADA	Aplicaciones	L_IT	
-kume-kopa	kume-kopa	construcción	carrito de compras	VERIFICADA	Aplicaciones	L_IT	
-dese-reka	dese-reka	construcción	encuesta	VERIFICADA	Aplicaciones	L_IT	
-nofo-kema	nofo-kema	construcción	juguete	VERIFICADA	Aplicaciones	L_IT	
+kuma-fena	kuma-fena	construcción	alojar / alojamiento	APROBADA	Web	L_IT	
+tera-beka	tera-beka	construcción	blog / diario	APROBADA	Web	L_IT	
+lafe-beka	lafe-beka	construcción	resena / critica escrita	APROBADA	Web	L_IT	
+duma-ko-nara	duma-ko-nara	construcción	seguidor	APROBADA	Web	L_IT	
+se-pa	se-pa	construcción	redundancia	APROBADA	Servidores	L_IT	
+daro-no	daro-no	construcción	inactividad	APROBADA	Servidores	L_IT	
+kelo-tera	kelo-tera	construcción	periodico / periodica	APROBADA	Servidores	L_IT	
+sora-dare	sora-dare	construcción	serializar / serializacion	APROBADA	Datos	L_IT	
+fese-kare	fese-kare	construcción	integridad	APROBADA	Datos	L_IT	
+poba-mado	poba-mado	construcción	estadistica	APROBADA	Datos	L_IT	
+rela-bema	rela-bema	construcción	correlacion	APROBADA	Datos	L_IT	
+tora-feke	tora-feke	construcción	brujula	APROBADA	Moviles	L_IT	
+tada-loke-tabe	tada-loke-tabe	construcción	pantalla tactil	APROBADA	Hardware	L_IT	
+fure-mude	fure-mude	construcción	sobrecalentamiento	APROBADA	Hardware	L_IT	
+tera-mede	tera-mede	construcción	cronometro / temporizador	APROBADA	Aplicaciones	L_IT	
+mena-reka	mena-reka	construcción	recordatorio	APROBADA	Aplicaciones	L_IT	
+kume-kopa	kume-kopa	construcción	carrito de compras	APROBADA	Aplicaciones	L_IT	
+dese-reka	dese-reka	construcción	encuesta	APROBADA	Aplicaciones	L_IT	
+nofo-kema	nofo-kema	construcción	juguete	APROBADA	Aplicaciones	L_IT	
+foma-sena	foma-sena	construcción	sintaxis	VERIFICADA	Programación	L_IT	
+dare-pado-feke	dare-pado-feke	construcción	generador	VERIFICADA	Programación	L_IT	
+mata-palo	mata-palo	construcción	celda	VERIFICADA	Edición	L_IT	
+faro-dore	faro-dore	construcción	negrita	VERIFICADA	Edición	L_IT	
+tora-dore	tora-dore	construcción	cursiva / inclinado	VERIFICADA	Edición	L_IT	
+gu-loka	gu-loka	construcción	subrayado / subrayar	VERIFICADA	Edición	L_IT	
+reka-fese-seta	reka-fese-seta	construcción	parrafo	VERIFICADA	Edición	L_IT	
+tora-meka	tora-meka	construcción	enrutador	VERIFICADA	Red	L_IT	
+tare-no-dore	tare-no-dore	construcción	virtual	VERIFICADA	Red	L_IT	
