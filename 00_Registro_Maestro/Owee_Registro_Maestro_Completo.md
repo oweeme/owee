@@ -1879,3 +1879,7 @@ El sitio tiene ahora **228 textos en Owee** (`07_Sitio_Web/ui_owee*.tsv`, valida
 
 - 9 compuestos: decidir, olor, ola, orilla, asomarse, pasear, susurrar, gritar, nostalgia; glosas ampliadas: fruto, sonreír, risa, neblina, atardecer. Pendiente de aprobación del autor: `luma-salo` también «mirar» (palabra base).
 - Nombres propios: el autor pidió adaptar nombres de personas de su entorno; se muestran en la conversación y no se guardan en el repositorio (es público).
+
+## 130. Aprobaciones y primer esbozo del mundo de Owee
+
+- Aprobadas las 8 palabras del lote 40 y `luma-salo` «mirar» (APROBADA: 1818). Primer esbozo del mundo en `03_Material_Ensenanza/Literatura_Poesia/Mundo_Owee_0.1.md` (principios, 6 lugares, 6 personajes, plan de textos 12.4–12.8).

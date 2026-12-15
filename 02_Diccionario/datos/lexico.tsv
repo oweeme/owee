@@ -199,7 +199,7 @@ dopo	dopo	operación matemática	resta	ESTABLE	Sistema numérico
 kebu	kebu	operación matemática	multiplicación	ESTABLE	Sistema numérico
 faku	faku	operación matemática	división	ESTABLE	Sistema numérico
 doto	doto	operación matemática	separador decimal	ESTABLE	Sistema numérico
-luma-salo	luma-salo	derivado (percepción + luz)	visión / ver	ESTABLE	Derivaciones (Primer Diccionario 1.0)
+luma-salo	luma-salo	derivado (percepción + luz)	visión / ver / mirar	ESTABLE	Derivaciones (Primer Diccionario 1.0)
 luma-sone	luma-sone	derivado (percepción + sonido)	oír / audición	ESTABLE	Derivaciones (Primer Diccionario 1.0)
 reka-sone	reka-sone	derivado (comunicación + sonido)	hablar / comunicación sonora	ESTABLE	Derivaciones (Primer Diccionario 1.0)
 reka-salo	reka-salo	derivado (comunicación + luz)	comunicación visual	ESTABLE	Derivaciones (Primer Diccionario 1.0)
