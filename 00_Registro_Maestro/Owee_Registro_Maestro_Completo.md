@@ -1851,3 +1851,7 @@ El sitio tiene ahora **228 textos en Owee** (`07_Sitio_Web/ui_owee*.tsv`, valida
 ## 124. Lote 37: mensajes de estado, escritorio y archivos
 
 - 7 compuestos (animación, lanzador, inválido, restablecer, multitarea, salvapantallas, completado) y glosas ampliadas (pausado, disco duro, comprimido, dañado, vaciar, clic); 9 préstamos más (Intro, Escape, Dron, Hash, Chip…). Las 9 palabras del lote 36 siguen pendientes de revisión del autor.
+
+## 125. Lote 38: shell y commit (decisión del autor)
+
+- `dare-reka-nado` = shell («entrada de órdenes», propuesta del autor); `tera-dore-fena` = commit; glosas ampliadas: respaldo (`dare-se-fadu`), firewall (`rela-fadu`).

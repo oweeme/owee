@@ -1005,7 +1005,7 @@ mado-foma-nuse	mado-foma-nuse	construcción	desinstalar (programa vacío)	APROBA
 mado-foma-kuma	mado-foma-kuma	construcción	repositorio de programas (casa de programas)	APROBADA	Sistema operativo y programas	Informática y sistema (lote 10)	
 lu-doke-gura	lu-doke-gura	construcción	descargar (recibir datos de lejos)	APROBADA	Sistema operativo y programas	Informática y sistema (lote 10)	
 lu-doke-pema	lu-doke-pema	construcción	subir (dar datos lejos)	APROBADA	Sistema operativo y programas	Informática y sistema (lote 10)	
-dare-se-fadu	dare-se-fadu	construcción	copia de seguridad (copia con seguridad)	APROBADA	Sistema operativo y programas	Informática y sistema (lote 10)	
+dare-se-fadu	dare-se-fadu	construcción	copia de seguridad / respaldo (copia con seguridad)	APROBADA	Sistema operativo y programas	Informática y sistema (lote 10)	
 doke-rude	doke-rude	construcción	restaurar / recuperar / recuperación (reparar los datos)	APROBADA	Sistema operativo y programas	Informática y sistema (lote 10)	
 meka-gora-bade	meka-gora-bade	construcción	administrador (autoridad del sistema operativo)	APROBADA	Sistema operativo y programas	Informática y sistema (lote 10)	
 nado-pode	nado-pode	construcción	permiso / permitir (posibilidad de acceso)	APROBADA	Sistema operativo y programas	Informática y sistema (lote 10)	
@@ -1025,7 +1025,7 @@ doke-gore-po	doke-gore-po	construcción	comprimir / compresión (datos pequeños
 doke-gore-pa	doke-gore-pa	construcción	descomprimir (datos grandes)	APROBADA	Sistema operativo y programas	Informática y sistema (lote 10)	
 mado-foma-bosa	mado-foma-bosa	construcción	virus informático / malware (programa de rotura)	APROBADA	Sistema operativo y programas	Informática y sistema (lote 10)	
 mado-foma-fadu	mado-foma-fadu	construcción	antivirus (programa de seguridad)	APROBADA	Sistema operativo y programas	Informática y sistema (lote 10)	
-rela-fadu	rela-fadu	construcción	cortafuegos (seguridad de la red)	APROBADA	Sistema operativo y programas	Informática y sistema (lote 10)	
+rela-fadu	rela-fadu	construcción	cortafuegos / firewall (seguridad de la red)	APROBADA	Sistema operativo y programas	Informática y sistema (lote 10)	
 meka-foma	meka-foma	construcción	controlador de dispositivo (reglas de la máquina)	APROBADA	Sistema operativo y programas	Informática y sistema (lote 10)	
 dare-reka-kore	dare-reka-kore	construcción	terminal de comandos (lugar de comandos)	APROBADA	Sistema operativo y programas	Informática y sistema (lote 10)	
 dare-reka-beka	dare-reka-beka	construcción	script (comandos escritos)	APROBADA	Sistema operativo y programas	Informática y sistema (lote 10)	
@@ -1942,3 +1942,5 @@ pe-fena	pe-fena	construcción	restablecer / reponer	VERIFICADA	Mensajes	L_IT
 pa-daro	pa-daro	construcción	multitarea	VERIFICADA	Interfaz	L_IT	
 loke-tabe-fadu	loke-tabe-fadu	construcción	salvapantallas	VERIFICADA	Interfaz	L_IT	
 gune-pe	gune-pe	construcción	completado / terminado	VERIFICADA	Mensajes	L_IT	
+dare-reka-nado	dare-reka-nado	construcción	shell / entrada de ordenes	VERIFICADA	Consola	L_IT	
+tera-dore-fena	tera-dore-fena	construcción	commit / confirmar cambios	VERIFICADA	Programación	L_IT	

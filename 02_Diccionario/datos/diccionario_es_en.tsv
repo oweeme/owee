@@ -2600,3 +2600,9 @@ comprimido	compressed
 disco duro	hard disk
 pausado	paused
 vaciar	empty
+shell	shell
+entrada de ordenes	shell
+commit	commit
+confirmar cambios	commit
+respaldo	backup
+firewall	firewall

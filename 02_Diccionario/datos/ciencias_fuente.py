@@ -560,7 +560,7 @@ COMPUESTOS += [
  ("mado-foma-kuma","repositorio de programas (casa de programas)",L10,"Sistema operativo y programas"),
  ("lu-doke-gura","descargar (recibir datos de lejos)",L10,"Sistema operativo y programas"),
  ("lu-doke-pema","subir (dar datos lejos)",L10,"Sistema operativo y programas"),
- ("dare-se-fadu","copia de seguridad (copia con seguridad)",L10,"Sistema operativo y programas"),
+ ("dare-se-fadu","copia de seguridad / respaldo (copia con seguridad)",L10,"Sistema operativo y programas"),
  ("doke-rude","restaurar / recuperar / recuperación (reparar los datos)",L10,"Sistema operativo y programas"),
  ("meka-gora-bade","administrador (autoridad del sistema operativo)",L10,"Sistema operativo y programas"),
  ("nado-pode","permiso / permitir (posibilidad de acceso)",L10,"Sistema operativo y programas"),
@@ -580,7 +580,7 @@ COMPUESTOS += [
  ("doke-gore-pa","descomprimir (datos grandes)",L10,"Sistema operativo y programas"),
  ("mado-foma-bosa","virus informático / malware (programa de rotura)",L10,"Sistema operativo y programas"),
  ("mado-foma-fadu","antivirus (programa de seguridad)",L10,"Sistema operativo y programas"),
- ("rela-fadu","cortafuegos (seguridad de la red)",L10,"Sistema operativo y programas"),
+ ("rela-fadu","cortafuegos / firewall (seguridad de la red)",L10,"Sistema operativo y programas"),
  ("meka-foma","controlador de dispositivo (reglas de la máquina)",L10,"Sistema operativo y programas"),
  ("dare-reka-kore","terminal de comandos (lugar de comandos)",L10,"Sistema operativo y programas"),
  ("dare-reka-beka","script (comandos escritos)",L10,"Sistema operativo y programas"),
@@ -1892,4 +1892,11 @@ COMPUESTOS += [
  ("pa-daro","multitarea",L_IT,"Interfaz"),
  ("loke-tabe-fadu","salvapantallas",L_IT,"Interfaz"),
  ("gune-pe","completado / terminado",L_IT,"Mensajes"),
+]
+
+# L_IT: generado con analizar_it.py desde propuestas (contexto = dominio en que se usa). Compuestos de 2-3 elementos con raíces existentes.
+L_IT = "L_IT"
+COMPUESTOS += [
+ ("dare-reka-nado","shell / entrada de ordenes",L_IT,"Consola"),
+ ("tera-dore-fena","commit / confirmar cambios",L_IT,"Programación"),
 ]
