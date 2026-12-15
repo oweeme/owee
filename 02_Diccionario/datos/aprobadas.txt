@@ -1844,3 +1844,14 @@ suna-kado
 sone-po
 sone-pa
 pe-nume
+
+# Aprobadas el 2026-12-15 (lote 41):
+noke-pore
+noke-pema
+kefe-kema
+suma-dore
+pe-suma-dore
+dema-reka
+nado-pema
+po-gade-dune
+selo-duma

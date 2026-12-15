@@ -1,0 +1,132 @@
+{
+ "titulo": "12.7 Fonu-kema re suma — *El dios y la vida* (leyenda)",
+ "voz": "es_MX-claude-high",
+ "duracion": 45.9,
+ "versos": [
+  {
+   "verso": "fonu-kema pe taro-go bo mora",
+   "inicio": 0.0,
+   "fin": 1.91
+  },
+  {
+   "verso": "fonu-kema noke-pema gura",
+   "inicio": 2.36,
+   "fin": 4.14
+  },
+  {
+   "verso": "noke-pore sura bo duma",
+   "inicio": 4.59,
+   "fin": 6.23
+  },
+  {
+   "verso": "fonu-kema faro-pa",
+   "inicio": 6.68,
+   "fin": 8.01
+  },
+  {
+   "verso": "fonu-kema suma lore",
+   "inicio": 8.46,
+   "fin": 9.94
+  },
+  {
+   "verso": "fonu-kema nara luma",
+   "inicio": 10.39,
+   "fin": 11.71
+  },
+  {
+   "verso": "fonu-kema suma-dore nume",
+   "inicio": 12.16,
+   "fin": 13.89
+  },
+  {
+   "verso": "suma-dore",
+   "inicio": 14.89,
+   "fin": 15.6
+  },
+  {
+   "verso": "naku mora",
+   "inicio": 16.05,
+   "fin": 16.94
+  },
+  {
+   "verso": "naku fonu-kema mena no",
+   "inicio": 17.39,
+   "fin": 19.05
+  },
+  {
+   "verso": "naku faro no",
+   "inicio": 19.5,
+   "fin": 20.47
+  },
+  {
+   "verso": "pade-bufu naku defupe",
+   "inicio": 20.92,
+   "fin": 22.42
+  },
+  {
+   "verso": "naku gore-pa",
+   "inicio": 23.42,
+   "fin": 24.53
+  },
+  {
+   "verso": "naku suna-duma luma",
+   "inicio": 24.98,
+   "fin": 26.52
+  },
+  {
+   "verso": "naku taro-go luma",
+   "inicio": 26.97,
+   "fin": 28.29
+  },
+  {
+   "verso": "naku kuna luma",
+   "inicio": 28.74,
+   "fin": 29.89
+  },
+  {
+   "verso": "naku pe-nume",
+   "inicio": 30.34,
+   "fin": 31.28
+  },
+  {
+   "verso": "naku lare no",
+   "inicio": 31.73,
+   "fin": 32.79
+  },
+  {
+   "verso": "nara gule",
+   "inicio": 33.79,
+   "fin": 34.65
+  },
+  {
+   "verso": "nara sule",
+   "inicio": 35.1,
+   "fin": 35.93
+  },
+  {
+   "verso": "nara suma-gune",
+   "inicio": 36.38,
+   "fin": 37.48
+  },
+  {
+   "verso": "nara reka: «sule»",
+   "inicio": 38.48,
+   "fin": 40.13
+  },
+  {
+   "verso": "nara reka: «nuse»",
+   "inicio": 40.58,
+   "fin": 42.27
+  },
+  {
+   "verso": "lare no",
+   "inicio": 42.72,
+   "fin": 43.35
+  },
+  {
+   "verso": "suma mora",
+   "inicio": 43.8,
+   "fin": 44.58
+  }
+ ]
+}

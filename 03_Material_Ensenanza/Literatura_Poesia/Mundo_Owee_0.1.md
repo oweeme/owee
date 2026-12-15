@@ -86,3 +86,6 @@
 5. *Leyenda siguiente:* «el dios y el olor» (12.6): una persona agradece al bosque, ofrece olor y un guardián la avisa del peligro sin tocarla.
 
 **La gran incógnita (respuesta del autor, 2026-12-15):** qué es «ser parte de la vida» **nadie lo sabe ni lo sabrá**: nadie es el mismo, solo hay un recorrido, para los dioses y para todo ser vivo. Lo único que queda es **la esencia o el recuerdo**. Unos dirán que es descanso y otros que es desaparecer; **así es la vida**. En los textos nunca se responde: se deja abierta.
+
+**«Dios» en la lengua (decisión del autor, 2026-12-15):** `fonu-kema` = dios / ser sagrado (nunca es humano; si toma una apariencia humana es solo un espejismo). `kuna-nara` («persona del cielo») pasa a decir **a un humano al que se llama «dios» por un talento especial** (de las finanzas, de la informática, de las apuestas…): se parece a un dios solo en el modo de hablar, muy distinto a los dioses. Las palabras del lote 41 (incienso, ofrenda, guardián, encarnar, reencarnar, advertir, ceder, humildad, rodear) quedaron aprobadas.
+

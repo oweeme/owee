@@ -1290,3 +1290,45 @@ gura-lena gura
 **Estructura:** tres momentos: el gesto (agradecer y ofrecer), el aviso (el ruido, sin tocar) y la vuelta (olor, fuerza, silencio). El único `pe` está en el primer verso. El guardián tiene forma de pájaro (`ruma-kuna`), pero ni la persona ni el relato dicen que sea un dios: eso lo sabe quien conoce el mundo (§6). Respeta las reglas: no ataca, no toca, solo advierte; se fortalece con el olor; la persona no sabe nada.
 
 **Vocabulario nuevo (lote 41):** `noke-pore` incienso, `kefe-kema` guardián, `selo-duma` rodear, `noke-pema` ofrenda, `suma-dore` encarnar, `pe-suma-dore` reencarnar, `dema-reka` advertir, `nado-pema` ceder, `po-gade-dune` humildad. Para «dios» se usa la forma ya existente `kuna-nara` (su glosa se amplió a «deidad / dios»).
+
+### 12.7 Fonu-kema re suma — *El dios y la vida* (leyenda)
+
+**Idea:** segunda leyenda de los dioses (Mundo 0.1 §6). Un dios (`fonu-kema`) que recibe mucho olor encuentra la oportunidad de encarnar. Nace como persona común, sin poderes y sin recordar que fue dios; vive, envejece y muere. Nadie sabe qué hay después: unos dicen que descanso, otros que desaparecer. El texto no responde, como pide el mundo (la gran incógnita). Las huellas del dios son solo una tristeza sin causa (`pe-nume`) ante la montaña y el cielo.
+
+```owee
+fonu-kema pe taro-go bo mora
+fonu-kema noke-pema gura
+noke-pore sura bo duma
+fonu-kema faro-pa
+fonu-kema suma lore
+fonu-kema nara luma
+fonu-kema suma-dore nume
+
+suma-dore
+naku mora
+naku fonu-kema mena no
+naku faro no
+pade-bufu naku defupe
+
+naku gore-pa
+naku suna-duma luma
+naku taro-go luma
+naku kuna luma
+naku pe-nume
+naku lare no
+
+nara gule
+nara sule
+nara suma-gune
+
+nara reka: «sule»
+nara reka: «nuse»
+lare no
+suma mora
+```
+
+*un dios estaba en la montaña / el dios recibió ofrendas / el olor del incienso iba por el aire / el dios, más fuerte / el dios quería la vida / el dios miró a las personas / el dios quiso encarnar // encarnó / hubo un niño / el niño no recordaba al dios / el niño no tenía fuerza / la madre abrazó al niño // el niño creció / el niño miró el río / el niño miró la montaña / el niño miró el cielo / el niño, nostalgia / el niño no sabía por qué // la persona, vieja / la persona durmió / la persona murió // unos dicen: «descanso» / otros dicen: «vacío» / no se sabe / la vida existe.*
+
+**Estructura:** tres momentos, igual que el 12.6: el dios (se llena de olor y quiere vivir), el niño (nace sin memoria, con una nostalgia sin causa) y la persona (envejece y muere). El único `pe` va en el primer verso. El final deja abierta la gran incógnita: dos respuestas posibles y `lare no` («no se sabe»), y cierra con `suma mora`, la misma afirmación de los relatos anteriores. El dios nunca muere: lo que muere es la persona.
+
+**Vocabulario:** todo existente (lotes 25-41); «dios» se dice ahora `fonu-kema` (ser sagrado), y `kuna-nara` queda para quien un humano llama «dios» por un talento especial.

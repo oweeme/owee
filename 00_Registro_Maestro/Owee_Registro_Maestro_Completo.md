@@ -1900,3 +1900,7 @@ El autor definió a los dioses: crean y destruyen formas pero no dan vida (la vi
 ## §134. Lote 41 y leyenda 12.6 «Kefe-kema re noke-pore», 2026-12-15
 
 Lote 41 (9 palabras, VERIFICADAS hasta que el autor las apruebe): noke-pore incienso, noke-pema ofrenda/ofrecer, kefe-kema guardián, suma-dore encarnar, pe-suma-dore reencarnar, dema-reka advertir, nado-pema ceder, po-gade-dune humildad, selo-duma rodear. «Dios» ya existía como `kuna-nara` (glosa ampliada a «deidad / dios»). Leyenda 12.6 (guardián y incienso) con audio de 48,9 s (8 de 24 frases marcadas). Audio de las 9 palabras generado.
+
+## §135. «Dios» = fonu-kema, lote 41 aprobado y leyenda 12.7, 2026-12-15
+
+El autor decidió que «dios» es `fonu-kema` (ser sagrado; nunca humano, solo puede parecerlo como espejismo) y que `kuna-nara` pasa a nombrar al humano al que se llama «dios» por un talento (finanzas, informática, apuestas…). Aprobadas las 9 palabras del lote 41; `fonu-kema` queda VERIFICADA a la espera de su visto bueno. Leyenda 12.7 «Fonu-kema re suma» (el dios que encarna, olvida, vive y muere como persona; la incógnita de «ser parte de la vida» queda abierta), audio 45,9 s (11 de 26 frases marcadas). Pendiente de decisión: `pore-nara`, `suna-nara`, `taro-nara`, `sura-nara`, `suma-nara`, `sade-nara`, `mune-nara`, `suma-gune-nara` (deidades) y `kuna-nara-kuma` (iglesia) aún dicen «deidad»/«persona».
