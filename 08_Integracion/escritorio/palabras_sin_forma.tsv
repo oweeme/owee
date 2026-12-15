@@ -1,6 +1,5 @@
 palabra	apariciones	programas
 directo	185	13
-leer	176	40
 selector	166	24
 elige	166	9
 medio	148	31
@@ -11,12 +10,10 @@ actividad	126	35
 general	125	76
 usando	123	24
 alfa	110	15
-escribir	110	30
 sans	110	10
 directos	98	7
 crea	95	13
 jis	94	9
-escribe	92	10
 usa	91	9
 introducir	91	19
 pkcs	91	10
@@ -26,7 +23,6 @@ actividades	84	34
 net	82	82
 ecuadra	81	81
 eloihr	81	81
-necesita	80	23
 javascript	75	14
 existe	73	30
 marcar	72	18
@@ -34,7 +30,6 @@ pay	70	7
 alt	68	29
 info	66	16
 comprueba	66	10
-transacción	66	7
 ampliación	64	14
 decodificador	63	1
 filtrar	62	30
@@ -51,7 +46,6 @@ abre	53	15
 lens	53	9
 comprobación	52	17
 desarrolladores	52	22
-intercambiar	51	16
 hid	50	9
 depuración	49	23
 incorrecto	49	18
@@ -73,7 +67,6 @@ admite	44	12
 ortográfica	43	13
 resaltado	43	13
 vuelve	43	8
-funciona	43	10
 ordenador	43	9
 usado	42	25
 beta	42	11
@@ -377,7 +370,6 @@ sospechoso	21	7
 webauthn	21	7
 banner	21	9
 desenfocar	20	14
-escriba	20	16
 demora	20	9
 precisión	20	10
 cualquiera	20	17
@@ -633,7 +625,6 @@ conectarse	15	10
 necesaria	15	8
 aleatorizar	15	3
 antihorario	15	6
-escribiendo	15	12
 vistazo	15	14
 unicode	15	4
 ventisca	15	2
@@ -1526,7 +1517,6 @@ cid	8	3
 rpn	8	1
 fantástica	8	8
 inapropiado	8	4
-necesitan	8	8
 estática	8	7
 sqlite	8	8
 personalización	8	4
@@ -1581,7 +1571,6 @@ promocional	8	4
 devolución	8	4
 creadores	8	4
 pwa	8	2
-transacciones	8	2
 saldos	8	2
 fil	8	2
 gwei	8	2
@@ -2581,7 +2570,6 @@ reproductores	5	4
 robótica	5	5
 capitalización	5	4
 pgp	5	3
-funcionando	5	4
 disparado	5	2
 depósitos	5	3
 chaparrón	5	1
@@ -6548,7 +6536,6 @@ droid	2	2
 remplazar	2	2
 mseg	2	2
 tambaleo	2	2
-necesite	2	2
 cristian	2	2
 tibirna	2	2
 duley	2	2
@@ -10500,7 +10487,6 @@ alpn	1	1
 fzsftp	1	1
 gurpo	1	1
 leen	1	1
-escriben	1	1
 wxwidgets	1	1
 digitalzoom	1	1
 textual	1	1
@@ -10508,7 +10494,6 @@ multicolumna	1	1
 multifila	1	1
 kksrc	1	1
 whatsthis	1	1
-funcionan	1	1
 evaluado	1	1
 condicionales	1	1
 incompletos	1	1
@@ -10680,7 +10665,6 @@ envíanos	1	1
 trusted	1	1
 memorándum	1	1
 directivas	1	1
-intercambiada	1	1
 despertadores	1	1
 portuario	1	1
 what	1	1

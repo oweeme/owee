@@ -32,7 +32,7 @@ suma	su-ma	sustantivo conceptual	vida	ESTABLE	Conceptos fundamentales
 gora	go-ra	sustantivo conceptual	mundo / entorno	ESTABLE	Conceptos fundamentales
 kore	ko-re	sustantivo conceptual	lugar / ubicación	ESTABLE	Conceptos fundamentales
 duma	du-ma	concepto	movimiento	ESTABLE	Conceptos fundamentales
-dare	da-re	acción	hacer / producir	ESTABLE	Conceptos fundamentales
+dare	da-re	acción	hacer / producir / crear	ESTABLE	Conceptos fundamentales
 rela	re-la	concepto	unión / conexión	ESTABLE	Conceptos fundamentales
 faro	fa-ro	concepto	fuerza (vigor)	ESTABLE	Conceptos fundamentales
 salo	sa-lo	concepto	luz	ESTABLE	Conceptos fundamentales
@@ -119,7 +119,7 @@ sede	se-de	concepto	asiento	ESTABLE	Hogar y necesidades
 bume	bu-me	concepto	ropa / vestimenta	ESTABLE	Hogar y necesidades
 gase	ga-se	concepto	limpieza	ESTABLE	Hogar y necesidades
 dabo	da-bo	concepto	suciedad	ESTABLE	Hogar y necesidades
-moke	mo-ke	modalidad	necesidad	ESTABLE	Hogar y necesidades
+moke	mo-ke	modalidad	necesidad / necesitar	ESTABLE	Hogar y necesidades
 fadu	fa-du	concepto	seguridad	ESTABLE	Hogar y necesidades
 lobe	lo-be	concepto	cubierta / techo	ESTABLE	Hogar y necesidades
 feke	fe-ke	concepto	herramienta	ESTABLE	Hogar y necesidades
@@ -144,12 +144,12 @@ tase	ta-se	acción	aprender	ESTABLE	Conocimiento, información y tecnología
 fela	fe-la	acción	enseñar	ESTABLE	Conocimiento, información y tecnología
 doke	do-ke	concepto	información / datos	ESTABLE	Conocimiento, información y tecnología
 sena	se-na	concepto	signo	ESTABLE	Conocimiento, información y tecnología
-beka	be-ka	concepto	escritura	ESTABLE	Conocimiento, información y tecnología
-lodu	lo-du	concepto	lectura	ESTABLE	Conocimiento, información y tecnología
+beka	be-ka	concepto	escritura / escribir	ESTABLE	Conocimiento, información y tecnología
+lodu	lo-du	concepto	lectura / leer	ESTABLE	Conocimiento, información y tecnología
 meka	me-ka	concepto	máquina	ESTABLE	Conocimiento, información y tecnología
 mado	ma-do	concepto	cálculo / procesamiento	ESTABLE	Conocimiento, información y tecnología
-daro	da-ro	concepto / acción	trabajo / trabajar	ESTABLE	Trabajo, comercio y valor
-kume	ku-me	concepto	intercambio	ESTABLE	Trabajo, comercio y valor
+daro	da-ro	concepto / acción	trabajo / trabajar / funcionar	ESTABLE	Trabajo, comercio y valor
+kume	ku-me	concepto	intercambio / intercambiar	ESTABLE	Trabajo, comercio y valor
 bado	ba-do	concepto	valor	ESTABLE	Trabajo, comercio y valor
 mase	ma-se	concepto	recurso	ESTABLE	Trabajo, comercio y valor
 fedo	fe-do	concepto / acción	pago / pagar	ESTABLE	Trabajo, comercio y valor
@@ -227,7 +227,7 @@ dune-lena	dune-lena	derivado (sentir + agrado)	alegría / sentimiento agradable	
 dune-saku	dune-saku	derivado (sentir + alerta)	miedo / alerta interna	ESTABLE	Derivaciones (Primer Diccionario 1.0)
 dune-malo	dune-malo	derivado (sentir + calma)	calma interna	ESTABLE	Derivaciones (Primer Diccionario 1.0)
 dune-fada	dune-fada	derivado (sentir + enojo)	enojo sentido (estado interno)	ESTABLE	Derivaciones (Primer Diccionario 1.0)
-kume-fedo	kume-fedo	derivado (intercambio + pago)	comercio / intercambio con pago	ESTABLE	Derivaciones (Primer Diccionario 1.0)
+kume-fedo	kume-fedo	derivado (intercambio + pago)	comercio / intercambio con pago / transacción	ESTABLE	Derivaciones (Primer Diccionario 1.0)
 bado-bema	bado-bema	derivado (valor + cantidad)	precio	ESTABLE	Derivaciones (Primer Diccionario 1.0)
 mede-gore	mede-gore	derivado (medida + tamaño)	medida de dimensión	ESTABLE	Derivaciones (Primer Diccionario 1.0)
 mede-tera	mede-tera	derivado (medida + tiempo)	medida de tiempo	ESTABLE	Derivaciones (Primer Diccionario 1.0)
