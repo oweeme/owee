@@ -424,7 +424,7 @@ be-pose	be-pose	construcción	primero	APROBADA	Construcciones	Gramática 1.1
 ga-pose	ga-pose	construcción	tercero	APROBADA	Construcciones	Gramática 1.1	
 kalu-duma	kalu-duma	construcción	caminar	APROBADA	Construcciones	Cotidiano 0.1	
 loke-suna	loke-suna	construcción	llorar	APROBADA	Construcciones	Cotidiano 0.1	
-sabe-lena	sabe-lena	construcción	reír	APROBADA	Construcciones	Cotidiano 0.1	
+sabe-lena	sabe-lena	construcción	reír / risa	APROBADA	Construcciones	Cotidiano 0.1	
 sabe-sone	sabe-sone	construcción	cantar	APROBADA	Construcciones	Cotidiano 0.1	
 lena-duma	lena-duma	construcción	jugar / juego	APROBADA	Construcciones	Cotidiano 0.1	
 nume-reka	nume-reka	construcción	pedir / solicitud / solicitar	APROBADA	Construcciones	Cotidiano 0.1	
@@ -620,7 +620,7 @@ suna-nuse	suna-nuse	construcción	seco (agua vacía)	APROBADA	Naturaleza concret
 suna-mude	suna-mude	construcción	húmedo (lleno de agua)	APROBADA	Naturaleza concreta	Cuerpo y naturaleza	
 selo-dore	selo-dore	construcción	redondo (forma de círculo)	APROBADA	Naturaleza concreta	Cuerpo y naturaleza	
 nelo-saro	nelo-saro	construcción	bosque (comunidad de plantas)	APROBADA	Naturaleza concreta	Cuerpo y naturaleza	
-nelo-fame	nelo-fame	construcción	fruta / alimento vegetal (comida de planta)	APROBADA	Naturaleza concreta	Cuerpo y naturaleza	
+nelo-fame	nelo-fame	construcción	fruta / alimento vegetal / fruto (comida de planta)	APROBADA	Naturaleza concreta	Cuerpo y naturaleza	
 nelo-maku	nelo-maku	construcción	hoja (mano de la planta)	APROBADA	Naturaleza concreta	Cuerpo y naturaleza	
 nelo-taro	nelo-taro	construcción	raíz de planta (planta de tierra)	APROBADA	Naturaleza concreta	Cuerpo y naturaleza	
 nelo-lobe	nelo-lobe	construcción	corteza (cubierta de planta)	APROBADA	Naturaleza concreta	Cuerpo y naturaleza	
@@ -1116,7 +1116,7 @@ bora-dabo-suna	bora-dabo-suna	construcción	orina (agua de desecho del cuerpo)	A
 bora-dabo-gume	bora-dabo-gume	construcción	excremento (materia de desecho del cuerpo)	APROBADA	Cuerpo y sentidos	Cuerpo humano (lote 12)	
 naku-bo	naku-bo	construcción	embarazo (hijo en el interior)	APROBADA	Cuerpo y sentidos	Cuerpo humano (lote 12)	
 sura-bosa-sone	sura-bosa-sone	construcción	tos (sonido del aire roto)	APROBADA	Cuerpo y sentidos	Cuerpo humano (lote 12)	
-sabe-lena-po	sabe-lena-po	construcción	sonrisa (risa menor)	APROBADA	Cuerpo y sentidos	Cuerpo humano (lote 12)	
+sabe-lena-po	sabe-lena-po	construcción	sonrisa / sonreír (risa menor)	APROBADA	Cuerpo y sentidos	Cuerpo humano (lote 12)	
 suna-boga-dare	suna-boga-dare	construcción	hervir (hacer vapor del agua)	APROBADA	Cocina	Cocina y alimentos (lote 13)	
 mase-pore-dare	mase-pore-dare	construcción	freír (cocinar con grasa y fuego)	APROBADA	Cocina	Cocina y alimentos (lote 13)	
 pore-kuma	pore-kuma	construcción	horno (casa de fuego)	APROBADA	Cocina	Cocina y alimentos (lote 13)	
@@ -1236,7 +1236,7 @@ nelo-lena-kore	nelo-lena-kore	construcción	parque (lugar agradable de plantas)	
 kuna-nara-kuma	kuna-nara-kuma	construcción	iglesia (casa de la deidad)	APROBADA	Escuela y ciudad	Ampliación diaria (lote 15)	
 pore-gune-nara	pore-gune-nara	construcción	bombero (persona que acaba el fuego)	APROBADA	Escuela y ciudad	Ampliación diaria (lote 15)	
 kuma-seta-palo	kuma-seta-palo	construcción	barrio (parte de la ciudad)	APROBADA	Escuela y ciudad	Ampliación diaria (lote 15)	
-sura-suna-gu	sura-suna-gu	construcción	niebla (nube baja)	APROBADA	Naturaleza y clima	Ampliación diaria (lote 15)	
+sura-suna-gu	sura-suna-gu	construcción	niebla / neblina (nube baja)	APROBADA	Naturaleza y clima	Ampliación diaria (lote 15)	
 salo-lafe-seta	salo-lafe-seta	construcción	arcoíris (conjunto de colores de la luz)	APROBADA	Naturaleza y clima	Ampliación diaria (lote 15)	
 nelo-saro-suna	nelo-saro-suna	construcción	selva (bosque con agua)	APROBADA	Naturaleza y clima	Ampliación diaria (lote 15)	
 nelo-lena-tera	nelo-lena-tera	construcción	primavera (tiempo de flores)	APROBADA	Naturaleza y clima	Ampliación diaria (lote 15)	
@@ -1312,7 +1312,7 @@ pe-fusu	pe-fusu	construcción	ayer (el día anterior)	APROBADA	Tiempo	Palabras p
 pu-fusu	pu-fusu	construcción	mañana, el día siguiente	APROBADA	Tiempo	Palabras prácticas de cada día (lote 20)	
 mu-fusu	mu-fusu	construcción	semana (siete días)	APROBADA	Tiempo	Palabras prácticas de cada día (lote 20)	
 fusu-pado	fusu-pado	construcción	mañana (comienzo del día) / amanecer	APROBADA	Tiempo	Palabras prácticas de cada día (lote 20)	
-fusu-gune	fusu-gune	construcción	tarde (fin del día)	APROBADA	Tiempo	Palabras prácticas de cada día (lote 20)	
+fusu-gune	fusu-gune	construcción	tarde / atardecer (fin del día)	APROBADA	Tiempo	Palabras prácticas de cada día (lote 20)	
 fusu-seta	fusu-seta	construcción	calendario / agenda (conjunto de días)	APROBADA	Tiempo	Palabras prácticas de cada día (lote 20)	
 fusu-lena	fusu-lena	construcción	feriado (día agradable, sin trabajo)	APROBADA	Tiempo	Palabras prácticas de cada día (lote 20)	
 mu-fusu-gune	mu-fusu-gune	construcción	fin de semana	APROBADA	Tiempo	Palabras prácticas de cada día (lote 20)	
@@ -1950,3 +1950,12 @@ lena-dore	lena-dore	construcción	belleza / bello	APROBADA	Vida diaria	L_VD
 daro-kema	daro-kema	construcción	obra (cosa hecha)	APROBADA	Vida diaria	L_VD	
 nelo-fena	nelo-fena	construcción	plantar	APROBADA	Vida diaria	L_VD	
 tada-saro	tada-saro	construcción	encuentro / reunion	APROBADA	Vida diaria	L_VD	
+dese-dare	dese-dare	construcción	decidir	VERIFICADA	Narrativa	L_IT	
+noke-luma	noke-luma	construcción	olor	APROBADA	Narrativa	L_IT	
+suna-shola	suna-shola	construcción	ola	VERIFICADA	Narrativa	L_IT	
+suna-kado	suna-kado	construcción	orilla	VERIFICADA	Narrativa	L_IT	
+tume-ba	tume-ba	construcción	asomarse	VERIFICADA	Narrativa	L_IT	
+kalu-duma-lena	kalu-duma-lena	construcción	pasear	VERIFICADA	Narrativa	L_IT	
+sone-po	sone-po	construcción	susurrar / susurro	VERIFICADA	Narrativa	L_IT	
+sone-pa	sone-pa	construcción	gritar / grito	VERIFICADA	Narrativa	L_IT	
+pe-nume	pe-nume	construcción	nostalgia / anoranza	VERIFICADA	Narrativa	L_IT	

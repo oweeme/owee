@@ -84,7 +84,7 @@ COMPUESTOS += [
  ("bosa-rude","perdón",GRA),("pu-reme","adiós / hasta la próxima",GRA),("pu-kelo","otra vez (otro ciclo)",GRA),("be-pose","primero",GRA),("ga-pose","tercero",GRA),
  # verbos y nombres cotidianos
  
- ("kalu-duma","caminar",COT),("loke-suna","llorar",COT),("sabe-lena","reír",COT),("sabe-sone","cantar",COT),("lena-duma","jugar / juego",COT),
+ ("kalu-duma","caminar",COT),("loke-suna","llorar",COT),("sabe-lena","reír / risa",COT),("sabe-sone","cantar",COT),("lena-duma","jugar / juego",COT),
  ("nume-reka","pedir / solicitud / solicitar",COT),("kera-nume","buscar / búsqueda",COT),("reka-pema","responder / respuesta",COT),("pu-dure","esperar",COT),("reka-tera","cuento / narración",COT),
  ("sena-nara","nombre (signo de persona)",COT),("ruma-kuna","pájaro",COT),("ruma-suna","pez",COT),("nelo-lena","flor",COT),("saro-kore","país",COT),
  ("sade-kelo","año (ciclo del sol)",COT),("mune-kelo","mes (ciclo de la luna)",COT),
@@ -185,7 +185,7 @@ COMPUESTOS += [
  ("kuna-sone","trueno (sonido del cielo)",CN,NA),("kuna-faro","rayo (fuerza del cielo)",CN,NA),("suna-taro","isla (tierra del agua)",CN,NA),
  ("taro-nuse","cueva (tierra vacía)",CN,NA),("suna-nuse","seco (agua vacía)",CN,NA),("suna-mude","húmedo (lleno de agua)",CN,NA),("selo-dore","redondo (forma de círculo)",CN,NA),
  # plantas
- ("nelo-saro","bosque (comunidad de plantas)",CN,NA),("nelo-fame","fruta / alimento vegetal (comida de planta)",CN,NA),("nelo-maku","hoja (mano de la planta)",CN,NA),("nelo-taro","raíz de planta (planta de tierra)",CN,NA),
+ ("nelo-saro","bosque (comunidad de plantas)",CN,NA),("nelo-fame","fruta / alimento vegetal / fruto (comida de planta)",CN,NA),("nelo-maku","hoja (mano de la planta)",CN,NA),("nelo-taro","raíz de planta (planta de tierra)",CN,NA),
  ("nelo-lobe","corteza (cubierta de planta)",CN,NA),("pado-nelo","semilla (comienzo de planta)",CN,NA),("nelo-rela","rama (unión de la planta)",CN,NA),("nelo-bora","tronco (cuerpo de planta)",CN,NA),
  # posturas y acciones del cuerpo
  ("kalu-kefe","estar de pie (la pierna sostiene)",CN,AC),("bora-gu","acostarse (cuerpo abajo)",CN,AC),("sede-pose","sentarse (postura de asiento)",CN,AC),("sabe-bosa","morder (romper con la boca)",CN,AC),
@@ -679,7 +679,7 @@ COMPUESTOS += [
  ("bora-dabo-gume","excremento (materia de desecho del cuerpo)",L12,"Cuerpo y sentidos"),
  ("naku-bo","embarazo (hijo en el interior)",L12,"Cuerpo y sentidos"),
  ("sura-bosa-sone","tos (sonido del aire roto)",L12,"Cuerpo y sentidos"),
- ("sabe-lena-po","sonrisa (risa menor)",L12,"Cuerpo y sentidos"),
+ ("sabe-lena-po","sonrisa / sonreír (risa menor)",L12,"Cuerpo y sentidos"),
 ]
 
 L13 = "Cocina y alimentos (lote 13)"
@@ -829,7 +829,7 @@ COMPUESTOS += [
  ("kuma-seta-palo","barrio (parte de la ciudad)",L15,"Escuela y ciudad"),
 ]
 COMPUESTOS += [
- ("sura-suna-gu","niebla (nube baja)",L15,"Naturaleza y clima"),
+ ("sura-suna-gu","niebla / neblina (nube baja)",L15,"Naturaleza y clima"),
  ("salo-lafe-seta","arcoíris (conjunto de colores de la luz)",L15,"Naturaleza y clima"),
  ("nelo-saro-suna","selva (bosque con agua)",L15,"Naturaleza y clima"),
  ("nelo-lena-tera","primavera (tiempo de flores)",L15,"Naturaleza y clima"),
@@ -1139,7 +1139,7 @@ COMPUESTOS += [
  ("pu-fusu","mañana, el día siguiente",L20,"Tiempo"),
  ("mu-fusu","semana (siete días)",L20,"Tiempo"),
  ("fusu-pado","mañana (comienzo del día) / amanecer",L20,"Tiempo"),
- ("fusu-gune","tarde (fin del día)",L20,"Tiempo"),
+ ("fusu-gune","tarde / atardecer (fin del día)",L20,"Tiempo"),
  ("fusu-seta","calendario / agenda (conjunto de días)",L20,"Tiempo"),
  ("fusu-lena","feriado (día agradable, sin trabajo)",L20,"Tiempo"),
  ("mu-fusu-gune","fin de semana",L20,"Tiempo"),
@@ -1910,4 +1910,18 @@ COMPUESTOS += [
  ("daro-kema","obra (cosa hecha)",L_IT,"Vida diaria"),
  ("nelo-fena","plantar",L_IT,"Vida diaria"),
  ("tada-saro","encuentro / reunion",L_IT,"Vida diaria"),
+]
+
+# L_IT: generado con analizar_it.py desde propuestas (contexto = dominio en que se usa). Compuestos de 2-3 elementos con raíces existentes.
+L_IT = "L_IT"
+COMPUESTOS += [
+ ("dese-dare","decidir",L_IT,"Narrativa"),
+ ("noke-luma","olor",L_IT,"Narrativa"),
+ ("suna-shola","ola",L_IT,"Narrativa"),
+ ("suna-kado","orilla",L_IT,"Narrativa"),
+ ("tume-ba","asomarse",L_IT,"Narrativa"),
+ ("kalu-duma-lena","pasear",L_IT,"Narrativa"),
+ ("sone-po","susurrar / susurro",L_IT,"Narrativa"),
+ ("sone-pa","gritar / grito",L_IT,"Narrativa"),
+ ("pe-nume","nostalgia / anoranza",L_IT,"Narrativa"),
 ]

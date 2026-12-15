@@ -1874,3 +1874,8 @@ El sitio tiene ahora **228 textos en Owee** (`07_Sitio_Web/ui_owee*.tsv`, valida
 - Tercer relato del universo Owee, primero de vida diaria con tecnología (tren, teléfono, mapa, recordatorio) con la protagonista *Rosa* (nombre por el sonido). Un solo `pe`, cierra con la imagen de 12.2 («el cariño no se toma, se recibe»). Validado con `validar_owee.py`.
 - Narración con voz femenina (66,7 s; 27 de 38 frases marcadas para oído humano) y reproductor en el sitio local.
 - Faltó vocabulario: mirar, decidir, olor, sonreír (se resolvió con `luma` y `dese dare`).
+
+## 129. Lote 40: vocabulario de los relatos
+
+- 9 compuestos: decidir, olor, ola, orilla, asomarse, pasear, susurrar, gritar, nostalgia; glosas ampliadas: fruto, sonreír, risa, neblina, atardecer. Pendiente de aprobación del autor: `luma-salo` también «mirar» (palabra base).
+- Nombres propios: el autor pidió adaptar nombres de personas de su entorno; se muestran en la conversación y no se guardan en el repositorio (es público).
