@@ -102,7 +102,7 @@ COMPUESTOS += [
  ("pore-dure","Leo (fuego fijo)",ASL),("taro-telo","Virgo (tierra mutable)",ASL),("sura-pado","Libra (aire cardinal)",ASL),("suna-dure","Escorpio (agua fija)",ASL),
  ("pore-telo","Sagitario (fuego mutable)",ASL),("taro-pado","Capricornio (tierra cardinal)",ASL),("sura-dure","Acuario (aire fijo)",ASL),("suna-telo","Piscis (agua mutable)",ASL),
  # mitologia
- ("kuna-nara","deidad (persona del cielo)",MIT),("pore-nara","deidad del fuego",MIT),("suna-nara","deidad del agua",MIT),("taro-nara","deidad de la tierra",MIT),
+ ("kuna-nara","deidad / dios (persona del cielo)",MIT),("pore-nara","deidad del fuego",MIT),("suna-nara","deidad del agua",MIT),("taro-nara","deidad de la tierra",MIT),
  ("sura-nara","deidad del aire",MIT),("suma-nara","deidad de la vida",MIT),("sade-nara","deidad del sol",MIT),("mune-nara","deidad de la luna",MIT),
  ("suma-gune-nara","deidad de la muerte",MIT),
 ]
@@ -1924,4 +1924,18 @@ COMPUESTOS += [
  ("sone-po","susurrar / susurro",L_IT,"Narrativa"),
  ("sone-pa","gritar / grito",L_IT,"Narrativa"),
  ("pe-nume","nostalgia / anoranza",L_IT,"Narrativa"),
+]
+
+# L_IT: generado con analizar_it.py desde propuestas (contexto = dominio en que se usa). Compuestos de 2-3 elementos con raíces existentes.
+L_IT = "L_IT"
+COMPUESTOS += [
+ ("noke-pema","ofrenda / ofrecer (dar olor)",L_IT,"Narrativa"),
+ ("noke-pore","incienso (olor del fuego)",L_IT,"Narrativa"),
+ ("kefe-kema","guardian (ser que sostiene)",L_IT,"Narrativa"),
+ ("suma-dore","encarnar (tomar forma de vida)",L_IT,"Narrativa"),
+ ("pe-suma-dore","reencarnar (volver a tomar forma de vida)",L_IT,"Narrativa"),
+ ("dema-reka","advertir / avisar de un peligro (comunicar dificultad)",L_IT,"Narrativa"),
+ ("nado-pema","ceder / ceder el paso (dar acceso)",L_IT,"Narrativa"),
+ ("po-gade-dune","humildad / humilde (poco orgullo)",L_IT,"Narrativa"),
+ ("selo-duma","rodear (moverse en circulo)",L_IT,"Narrativa"),
 ]

@@ -1896,3 +1896,7 @@ Mito mayor del mundo de Owee, de inspiración taoísta: del vacío (`nuse`) sale
 ## §133. Los dioses de Owee (canon del autor) y ajuste del 12.5, 2026-12-15
 
 El autor definió a los dioses: crean y destruyen formas pero no dan vida (la vida les da vida); nunca mueren, solo se debilitan; se alimentan de olores ofrecidos; toman forma de río, fuego, montaña o animal, nunca de humano; hablan por señales; pueden ser guardianes que avisan sin tocar; encarnan sin poderes y olvidan que fueron dioses; el humano decide antes de morir si reencarna (aleatorio, nunca misma época/región); un humano puede llegar a ser dios en casos especiales; ser dios es un castigo autoimpuesto. Recogido en `Mundo_Owee_0.1.md` §6 (con propuestas mías pendientes de aprobación). El 12.5 se ajustó para que nada «termine» (todo se debilita/fortalece) y se regeneró el audio (135,9 s; 35 de 76 frases marcadas).
+
+## §134. Lote 41 y leyenda 12.6 «Kefe-kema re noke-pore», 2026-12-15
+
+Lote 41 (9 palabras, VERIFICADAS hasta que el autor las apruebe): noke-pore incienso, noke-pema ofrenda/ofrecer, kefe-kema guardián, suma-dore encarnar, pe-suma-dore reencarnar, dema-reka advertir, nado-pema ceder, po-gade-dune humildad, selo-duma rodear. «Dios» ya existía como `kuna-nara` (glosa ampliada a «deidad / dios»). Leyenda 12.6 (guardián y incienso) con audio de 48,9 s (8 de 24 frases marcadas). Audio de las 9 palabras generado.

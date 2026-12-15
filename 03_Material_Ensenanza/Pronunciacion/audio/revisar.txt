@@ -108,3 +108,7 @@ suna-shola
 tume-ba
 sone-po
 pe-nume
+suma-dore
+pe-suma-dore
+dema-reka
+po-gade-dune

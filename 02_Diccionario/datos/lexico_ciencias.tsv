@@ -483,7 +483,7 @@ pore-telo	pore-telo	construcción	Sagitario (fuego mutable)	APROBADA	Construccio
 taro-pado	taro-pado	construcción	Capricornio (tierra cardinal)	APROBADA	Construcciones	Astrología	
 sura-dure	sura-dure	construcción	Acuario (aire fijo)	APROBADA	Construcciones	Astrología	
 suna-telo	suna-telo	construcción	Piscis (agua mutable)	APROBADA	Construcciones	Astrología	
-kuna-nara	kuna-nara	construcción	deidad (persona del cielo)	APROBADA	Construcciones	Mitología	
+kuna-nara	kuna-nara	construcción	deidad / dios (persona del cielo)	APROBADA	Construcciones	Mitología	
 pore-nara	pore-nara	construcción	deidad del fuego	APROBADA	Construcciones	Mitología	
 suna-nara	suna-nara	construcción	deidad del agua	APROBADA	Construcciones	Mitología	
 taro-nara	taro-nara	construcción	deidad de la tierra	APROBADA	Construcciones	Mitología	
@@ -1959,3 +1959,12 @@ kalu-duma-lena	kalu-duma-lena	construcción	pasear	APROBADA	Narrativa	L_IT
 sone-po	sone-po	construcción	susurrar / susurro	APROBADA	Narrativa	L_IT	
 sone-pa	sone-pa	construcción	gritar / grito	APROBADA	Narrativa	L_IT	
 pe-nume	pe-nume	construcción	nostalgia / anoranza	APROBADA	Narrativa	L_IT	
+noke-pema	noke-pema	construcción	ofrenda / ofrecer (dar olor)	VERIFICADA	Narrativa	L_IT	
+noke-pore	noke-pore	construcción	incienso (olor del fuego)	VERIFICADA	Narrativa	L_IT	
+kefe-kema	kefe-kema	construcción	guardian (ser que sostiene)	VERIFICADA	Narrativa	L_IT	
+suma-dore	suma-dore	construcción	encarnar (tomar forma de vida)	VERIFICADA	Narrativa	L_IT	
+pe-suma-dore	pe-suma-dore	construcción	reencarnar (volver a tomar forma de vida)	VERIFICADA	Narrativa	L_IT	
+dema-reka	dema-reka	construcción	advertir / avisar de un peligro (comunicar dificultad)	VERIFICADA	Narrativa	L_IT	
+nado-pema	nado-pema	construcción	ceder / ceder el paso (dar acceso)	VERIFICADA	Narrativa	L_IT	
+po-gade-dune	po-gade-dune	construcción	humildad / humilde (poco orgullo)	VERIFICADA	Narrativa	L_IT	
+selo-duma	selo-duma	construcción	rodear (moverse en circulo)	VERIFICADA	Narrativa	L_IT	

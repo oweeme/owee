@@ -1249,3 +1249,44 @@ ku bo, nuse mora
 - *No hay camino que elegir:* a la persona que pregunta «¿a cuál sigo?» se le responde «a ninguno».
 
 **Vocabulario que usa:** todo existente. Lo que se echó de menos: «dios/deidad» (se usó «los seis» y `fonu`), «ceder/humildad» (se mostró con el acto del agua), «uno» como pronombre y «cada uno», «rodear». Posibles palabras para un próximo lote si la apruebas.
+
+### 12.6 Kefe-kema re noke-pore — *El guardián y el incienso* (leyenda)
+
+**Idea:** primera leyenda de los dioses (Mundo 0.1 §6). Una persona cansada agradece al bosque y enciende incienso; un dios que hay en el bosque se vuelve guardián. No puede tocarla ni detenerla: solo hace ruido. La persona entiende y se salva sola. Nadie ve al dios y nadie le debe nada: el agradecimiento se da y se recibe. Cierra con la imagen de la luz de los relatos anteriores, ahora con `gura-lena`.
+
+```owee
+nara pe nelo-saro bo duma
+nara faro-po
+nara nelo-saro luma
+«gura-lena, nelo-saro»
+nara noke-pore pore dare
+noke-pore sura bo duma
+noke-pore kuna to duma
+
+ruma-kuna nelo bo mora
+ruma-kuna sone-dabo
+suna-duma pa duma
+nara suna-duma luma no
+ruma-kuna nara delo no
+ruma-kuna sone-dabo
+nara karo
+
+nara suna-duma selo-duma
+nara kuma to duma
+
+noke-pore sura bo mora
+kefe-kema noke-pore lena
+kefe-kema faro-pa
+kefe-kema nara luma no
+nara kefe-kema lare no
+nara lena-dune
+
+gura-lena delo no
+gura-lena gura
+```
+
+*una persona iba por el bosque / la persona, cansada / miró el bosque: «gracias, bosque» / hizo fuego con incienso / el olor se movió en el aire / el olor fue al cielo // en el árbol había un pájaro / el pájaro hizo ruido / el río crecía / la persona no miraba el río / el pájaro no tomó a la persona (no la tocó, solo avisó) / el pájaro siguió haciendo ruido / la persona entendió // la persona rodeó el río / la persona fue a casa // el olor seguía en el aire / el guardián, el olor le agrada / el guardián, más fuerte / el guardián no miró a la persona / la persona no conoció al guardián / la persona, feliz // el agradecimiento no se toma / el agradecimiento se recibe.*
+
+**Estructura:** tres momentos: el gesto (agradecer y ofrecer), el aviso (el ruido, sin tocar) y la vuelta (olor, fuerza, silencio). El único `pe` está en el primer verso. El guardián tiene forma de pájaro (`ruma-kuna`), pero ni la persona ni el relato dicen que sea un dios: eso lo sabe quien conoce el mundo (§6). Respeta las reglas: no ataca, no toca, solo advierte; se fortalece con el olor; la persona no sabe nada.
+
+**Vocabulario nuevo (lote 41):** `noke-pore` incienso, `kefe-kema` guardián, `selo-duma` rodear, `noke-pema` ofrenda, `suma-dore` encarnar, `pe-suma-dore` reencarnar, `dema-reka` advertir, `nado-pema` ceder, `po-gade-dune` humildad. Para «dios» se usa la forma ya existente `kuna-nara` (su glosa se amplió a «deidad / dios»).
