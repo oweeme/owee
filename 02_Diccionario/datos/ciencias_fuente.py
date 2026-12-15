@@ -1991,3 +1991,23 @@ COMPUESTOS += [
  ("shuse-duma-bo","llamada entrante (llamada recibida)",L_IT,"Móviles"),
  ("sena-pema-kore","cobertura (lugar de señal)",L_IT,"Móviles"),
 ]
+
+# L_IT: generado con analizar_it.py desde propuestas (contexto = dominio en que se usa). Compuestos de 2-3 elementos con raíces existentes.
+L_IT = "L_IT"
+COMPUESTOS += [
+ ("nado-tare-no","no disponible (sin acceso real)",L_IT,"Mensajes y estados del sistema"),
+ ("fena-kade","aplicar (poner en uso)",L_IT,"Mensajes y estados del sistema"),
+ ("kelo-pode-dare","reintentar (intentar de nuevo en otro ciclo)",L_IT,"Mensajes y estados del sistema"),
+ ("pado-telo-moke","requiere reiniciar (necesita reiniciar)",L_IT,"Mensajes y estados del sistema"),
+ ("kera-seta-nuse","sin resultados (conjunto vacío)",L_IT,"Mensajes y estados del sistema"),
+ ("meka-nado","puerto del equipo / conector (acceso de la máquina)",L_IT,"Hardware y dispositivos"),
+ ("remu-fedo-kema","tarjeta gráfica (tarjeta de imagen)",L_IT,"Hardware y dispositivos"),
+ ("sone-fedo-kema","tarjeta de sonido (tarjeta de sonido)",L_IT,"Hardware y dispositivos"),
+ ("enu-pado-kore","fuente de poder (origen de la energía)",L_IT,"Hardware y dispositivos"),
+ ("fedo-kema-lodu","lector de tarjetas (leer la tarjeta)",L_IT,"Hardware y dispositivos"),
+ ("doke-gura-meka","dispositivo de entrada (máquina que recibe datos)",L_IT,"Hardware y dispositivos"),
+ ("doke-pema-meka","dispositivo de salida (máquina que da datos)",L_IT,"Hardware y dispositivos"),
+ 
+ ("remu-seta","galería de imágenes (conjunto de imágenes)",L_IT,"Aplicaciones cotidianas"),
+ ("remu-telo-mado","editor de fotos (programa que cambia imágenes)",L_IT,"Aplicaciones cotidianas"),
+]

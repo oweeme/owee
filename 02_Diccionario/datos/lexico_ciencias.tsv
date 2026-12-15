@@ -2010,3 +2010,17 @@ enu-lorudu	enu-lorudu	construcción	botón de encendido (botón de energía)	VER
 shuse-pase-no	shuse-pase-no	construcción	llamada perdida (llamada no tenida)	VERIFICADA	Móviles	L_IT	
 shuse-duma-bo	shuse-duma-bo	construcción	llamada entrante (llamada recibida)	VERIFICADA	Móviles	L_IT	
 sena-pema-kore	sena-pema-kore	construcción	cobertura (lugar de señal)	VERIFICADA	Móviles	L_IT	
+nado-tare-no	nado-tare-no	construcción	no disponible (sin acceso real)	VERIFICADA	Mensajes y estados del sistema	L_IT	
+fena-kade	fena-kade	construcción	aplicar (poner en uso)	VERIFICADA	Mensajes y estados del sistema	L_IT	
+kelo-pode-dare	kelo-pode-dare	construcción	reintentar (intentar de nuevo en otro ciclo)	VERIFICADA	Mensajes y estados del sistema	L_IT	
+pado-telo-moke	pado-telo-moke	construcción	requiere reiniciar (necesita reiniciar)	VERIFICADA	Mensajes y estados del sistema	L_IT	
+kera-seta-nuse	kera-seta-nuse	construcción	sin resultados (conjunto vacío)	VERIFICADA	Mensajes y estados del sistema	L_IT	
+meka-nado	meka-nado	construcción	puerto del equipo / conector (acceso de la máquina)	VERIFICADA	Hardware y dispositivos	L_IT	
+remu-fedo-kema	remu-fedo-kema	construcción	tarjeta gráfica (tarjeta de imagen)	VERIFICADA	Hardware y dispositivos	L_IT	
+sone-fedo-kema	sone-fedo-kema	construcción	tarjeta de sonido (tarjeta de sonido)	VERIFICADA	Hardware y dispositivos	L_IT	
+enu-pado-kore	enu-pado-kore	construcción	fuente de poder (origen de la energía)	VERIFICADA	Hardware y dispositivos	L_IT	
+fedo-kema-lodu	fedo-kema-lodu	construcción	lector de tarjetas (leer la tarjeta)	VERIFICADA	Hardware y dispositivos	L_IT	
+doke-gura-meka	doke-gura-meka	construcción	dispositivo de entrada (máquina que recibe datos)	VERIFICADA	Hardware y dispositivos	L_IT	
+doke-pema-meka	doke-pema-meka	construcción	dispositivo de salida (máquina que da datos)	VERIFICADA	Hardware y dispositivos	L_IT	
+remu-seta	remu-seta	construcción	galería de imágenes (conjunto de imágenes)	VERIFICADA	Aplicaciones cotidianas	L_IT	
+remu-telo-mado	remu-telo-mado	construcción	editor de fotos (programa que cambia imágenes)	VERIFICADA	Aplicaciones cotidianas	L_IT	

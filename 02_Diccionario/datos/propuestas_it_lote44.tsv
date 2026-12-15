@@ -1,0 +1,17 @@
+owee	espanol	ingles	contexto	seccion
+# Lote 44 (propuesta): mensajes del sistema, hardware y aplicaciones cotidianas. Solo compuestos de raices existentes.
+nado-tare-no	no disponible (sin acceso real)	unavailable	Mensajes	Mensajes y estados del sistema
+fena-kade	aplicar (poner en uso)	to apply	Mensajes	Mensajes y estados del sistema
+kelo-pode-dare	reintentar (intentar de nuevo en otro ciclo)	to retry	Mensajes	Mensajes y estados del sistema
+pado-telo-moke	requiere reiniciar (necesita reiniciar)	restart required	Mensajes	Mensajes y estados del sistema
+kera-seta-nuse	sin resultados (conjunto vacío)	no results	Mensajes	Mensajes y estados del sistema
+meka-nado	puerto del equipo / conector (acceso de la máquina)	port / connector	Hardware	Hardware y dispositivos
+remu-fedo-kema	tarjeta gráfica (tarjeta de imagen)	graphics card	Hardware	Hardware y dispositivos
+sone-fedo-kema	tarjeta de sonido (tarjeta de sonido)	sound card	Hardware	Hardware y dispositivos
+enu-pado-kore	fuente de poder (origen de la energía)	power supply	Hardware	Hardware y dispositivos
+fedo-kema-lodu	lector de tarjetas (leer la tarjeta)	card reader	Hardware	Hardware y dispositivos
+doke-gura-meka	dispositivo de entrada (máquina que recibe datos)	input device	Hardware	Hardware y dispositivos
+doke-pema-meka	dispositivo de salida (máquina que da datos)	output device	Hardware	Hardware y dispositivos
+sone-saku	alarma (sonido de alerta)	alarm	Aplicaciones	Aplicaciones cotidianas
+remu-seta	galería de imágenes (conjunto de imágenes)	gallery	Aplicaciones	Aplicaciones cotidianas
+remu-telo-mado	editor de fotos (programa que cambia imágenes)	photo editor	Aplicaciones	Aplicaciones cotidianas

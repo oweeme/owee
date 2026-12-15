@@ -139,3 +139,11 @@ enu-gura-sape
 enu-lorudu
 shuse-pase-no
 shuse-duma-bo
+fena-kade
+remu-fedo-kema
+sone-fedo-kema
+fedo-kema-lodu
+doke-gura-meka
+doke-pema-meka
+remu-seta
+remu-telo-mado
