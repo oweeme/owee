@@ -33,7 +33,7 @@ RAICES = [
  ("dena","densidad",FIS,"Fluidos"),("pesa","presión",FIS,"Fluidos"),("fuda","fluido",FIS,"Fluidos"),("nosa","viscosidad",FIS,"Fluidos"),
  ("shome","calor (transferencia térmica)",FIS,"Termodinámica"),("tupa","entropía",FIS,"Termodinámica"),
  ("goda","estado sólido",FIS,"Estados de la materia"),("luda","estado líquido",FIS,"Estados de la materia"),("boga","estado gaseoso",FIS,"Estados de la materia"),("pura","plasma",FIS,"Estados de la materia"),
- ("shola","onda",FIS,"Ondas y óptica"),("falo","reflexión",FIS,"Ondas y óptica"),("kuda","refracción",FIS,"Ondas y óptica"),
+ ("shola","onda",FIS,"Ondas y óptica"),("falo","reflexión / reflejo / reflejar",FIS,"Ondas y óptica"),("kuda","refracción",FIS,"Ondas y óptica"),
  ("chaga","carga eléctrica",FIS,"Electricidad"),("eleka","electricidad",FIS,"Electricidad"),("kura","corriente eléctrica",FIS,"Electricidad"),
  ("shelu","potencial eléctrico",FIS,"Electricidad"),("kesa","resistencia eléctrica",FIS,"Electricidad"),("reku","circuito / red conectada",FIS,"Electricidad"),
  ("magu","magnetismo",FIS,"Magnetismo"),
@@ -42,7 +42,7 @@ RAICES = [
 ]
 # construcciones documentadas (guion = raiz + modificador). (forma, significado, dominio)
 COMPUESTOS = [
- ("ga-kado","triángulo",MAT),("fo-kado","cuadrilátero / cuadrado / cuadro",MAT),("sa-kado","pentágono",MAT),("ku-kado","hexágono",MAT),
+ ("ga-kado","triángulo",MAT),("fo-kado","cuadrilátero / cuadrado / cuadro / rectángulo",MAT),("sa-kado","pentágono",MAT),("ku-kado","hexágono",MAT),
  ("du-dora","2D",MAT),("ga-dora","3D",MAT),("seka-rela","sistema de ecuaciones",MAT),("gabu-palo","porcentaje",MAT),
  ("pa-lo-se","mayor o igual",MAT),("po-lo-se","menor o igual",MAT),("pose-mede","coordenada",MAT),
  ("duma-loka","trayectoria / trayecto",FIS),("gadu-fasa","peso / fuerza gravitatoria",FIS),("gadu-kapa","campo gravitatorio",FIS),("fasa-dure","impulso",FIS),
@@ -157,7 +157,7 @@ COMPUESTOS += [
  ("dabo-kopa","papelera (contenedor de suciedad)",UI,"Elementos"),("meka-tabe","escritorio (superficie de la máquina)",UI,"Elementos"),
  ("enu-kopa","batería (contenedor de energía)",UI,"Equipo"),("sone-gore","volumen de sonido (tamaño del sonido)",UI,"Equipo"),("salo-gore","brillo / luminosidad (tamaño de la luz)",UI,"Equipo"),
  ("rela-sura","red inalámbrica (conexión del aire)",UI,"Equipo"),("meka-beka","impresora (máquina de escritura)",UI,"Equipo"),
- ("pe-telo","deshacer (cambio al pasado)",UI,"Acciones"),("pu-telo","rehacer (cambio al futuro)",UI,"Acciones"),("tera-sena","fecha y hora (signo de tiempo)",UI,"Acciones"),
+ ("pe-telo","deshacer / revertir (cambio al pasado)",UI,"Acciones"),("pu-telo","rehacer (cambio al futuro)",UI,"Acciones"),("tera-sena","fecha y hora (signo de tiempo)",UI,"Acciones"),
 ]
 
 # --- Lote 1: cuerpo, naturaleza concreta y posturas (cierra el hueco de Swadesh). 0 raices nuevas. PROPUESTA -> VERIFICADA
@@ -165,7 +165,7 @@ CN = "Cuerpo y naturaleza"
 CU, NA, AC = "Cuerpo humano y animal", "Naturaleza concreta", "Posturas y acciones"
 COMPUESTOS += [
  # cuerpo: piel, fluidos, tejidos
- ("bora-lobe","piel (cubierta del cuerpo)",CN,CU),("suma-suna","sangre (agua de la vida)",CN,CU),("bora-kefe","hueso (soporte del cuerpo)",CN,CU),
+ ("bora-lobe","piel (cubierta del cuerpo)",CN,CU),("suma-suna","sangre / sangrado (agua de la vida)",CN,CU),("bora-kefe","hueso (soporte del cuerpo)",CN,CU),
  ("bora-gume","carne (materia del cuerpo)",CN,CU),("bora-mase","grasa (recurso del cuerpo)",CN,CU),("bora-suna","sudor (agua del cuerpo)",CN,CU),
  # cabeza
  ("tume-nelo","cabello (planta de la cabeza)",CN,CU),("sone-loke","oreja (ojo del sonido)",CN,CU),("sabe-faro","diente (fuerza de la boca)",CN,CU),
@@ -392,17 +392,17 @@ COMPUESTOS += [
  ("doke-reka","comentario / anotación (información comunicada)",L5,"Interfaz"),
  ("kare-fese","éxito (corrección completa)",L5,"Interfaz"),
  ("pa-lare","avanzado (más saber)",L5,"Interfaz"),
- ("pode-no","desactivado / inactivo / desactivar / deshabilitar (sin posibilidad)",L5,"Interfaz"),
+ ("pode-no","desactivado / inactivo / desactivar / deshabilitar / inhabilitar (sin posibilidad)",L5,"Interfaz"),
  ("pode-tare","activado / activo / activar / habilitar (con posibilidad)",L5,"Interfaz"),
  ("lafe-reka","descripción (comunicar las cualidades)",L5,"Interfaz"),
  ("duma-nado","ruta (camino de acceso)",L5,"Interfaz"),
  ("go-sena","título (signo de arriba)",L5,"Interfaz"),
  ("kume-dare","reemplazar / sustituir (hacer un intercambio)",L5,"Interfaz"),
- ("sena-dore","fuente tipográfica (forma de los signos)",L5,"Interfaz"),
+ ("sena-dore","fuente tipográfica / tipografía (forma de los signos)",L5,"Interfaz"),
  ("kore-doke","dirección (signo de lugar)",L5,"Interfaz"),
  ("foma-ko","normal (con la regla)",L5,"Interfaz"),
  ("duma-dare","mover (hacer movimiento)",L5,"Interfaz"),
- ("gore-telo","crecer / escalar / cambiar de tamaño (cambio de tamaño)",L5,"Interfaz"),
+ ("gore-telo","crecer / escalar / cambiar de tamaño / redimensionar (cambio de tamaño)",L5,"Interfaz"),
  ("te-dore","estado (forma actual)",L5,"Interfaz"),
  ("rela-dare","conectar (hacer unión)",L5,"Interfaz"),
  ("nume-seta","preferencias (conjunto de deseos)",L5,"Interfaz"),
@@ -431,7 +431,7 @@ COMPUESTOS += [
  ("gore-pa-dare","maximizar (hacer grande)",L5,"Interfaz"),
  ("gore-po-dare","minimizar (hacer pequeño)",L5,"Interfaz"),
  ("salo-lafe","color (cualidad de la luz)",L5,"Interfaz"),
- ("kore-doma","centro (lugar del medio)",L5,"Interfaz"),
+ ("kore-doma","centro / medio (lugar del medio)",L5,"Interfaz"),
  ("seta-dore","tipo (forma del conjunto)",L5,"Interfaz"),
 ]
 
@@ -474,7 +474,7 @@ COMPUESTOS += [
  ("naro-meka","autobús (máquina de la comunidad)",L7,"Vida diaria 2"),
  ("kalu-meka","bicicleta (máquina de pierna)",L7,"Vida diaria 2"),
  ("delo-duma","arrastrar (tomar y mover)",L7,"Vida diaria 2"),
- ("delo-gune","soltar / descartar (fin de tomar)",L7,"Vida diaria 2"),
+ ("delo-gune","soltar / descartar / desfijar (fin de tomar)",L7,"Vida diaria 2"),
  ("tada-kade","pulsar (hacer contacto)",L7,"Vida diaria 2"),
  ("loke-duma","desplazar / desplazamiento (mover la vista)",L7,"Vida diaria 2"),
  ("doke-duma-bo","importar / importación (datos que entran)",L7,"Vida diaria 2"),
@@ -1235,7 +1235,7 @@ COMPUESTOS += [
  ("balo-ke","aunque (contraste y condición)",L21,"Palabras de enlace"),
  ("ke-tera","cuando (condición de tiempo)",L21,"Palabras de enlace"),
  ("pu-tera","después / más tarde (tiempo posterior)",L21,"Palabras de enlace"),
- ("pe-tera","antes / hace tiempo (tiempo anterior)",L21,"Palabras de enlace"),
+ ("pe-tera","antes / hace tiempo / previo (tiempo anterior)",L21,"Palabras de enlace"),
  ("re-pa","además (y más)",L21,"Palabras de enlace"),
  ("re-no","tampoco / ni (y no)",L21,"Palabras de enlace"),
  ("pado-le","temprano (cerca del comienzo)",L21,"Palabras de enlace"),
@@ -1458,7 +1458,7 @@ COMPUESTOS += [
  ("faro-sena","signo de exclamación (signo de fuerza)",L22,"Signos"),
  ("ka-sena","signo de interrogación (signo de pregunta)",L22,"Signos"),
  ("reka-kopa","comillas (contenedor de palabras)",L22,"Signos"),
- ("selo-palo","paréntesis (parte de círculo)",L22,"Signos"),
+ ("selo-palo","paréntesis / arco (parte de círculo)",L22,"Signos"),
  ("kado-palo","corchete (parte de lado)",L22,"Signos"),
  ("kado-selo","llave tipográfica (lado curvo)",L22,"Signos"),
  ("palo-loka","barra (línea que parte)",L22,"Signos"),
@@ -1503,7 +1503,7 @@ COMPUESTOS += [
  ("kasu-reda","efecto (resultado de una causa)",L_IT,"Diseño"),
  ("beka-kema","documento (objeto de escritura)",L_IT,"Edición"),
  ("tabe-sora","capa (superficies en secuencia)",L_IT,"Diseño"),
- ("luma-dore","vista / aspecto / apariencia (forma de percibir)",L_IT,"Interfaz"),
+ ("luma-dore","vista / aspecto (forma de percibir)",L_IT,"Interfaz"),
  ("lobe-dore","máscara (cubierta con forma)",L_IT,"Diseño"),
  ("salo-sora","degradado (secuencia de luz)",L_IT,"Diseño"),
  ("mude-dare","relleno / rellenar (hacer lleno)",L_IT,"Diseño"),
@@ -1546,7 +1546,7 @@ COMPUESTOS += [
  ("rela-no","desconectado (sin unión)",L_IT,"Estados"),
  ("rela-mora","conectado (la unión existe)",L_IT,"Estados"),
  ("nado-tare","disponible (acceso real)",L_IT,"Estados"),
- ("moke-tare","obligatorio (necesidad real)",L_IT,"Estados"),
+ ("moke-tare","obligatorio / necesario (necesidad real)",L_IT,"Estados"),
  ("moke-no","opcional (sin necesidad)",L_IT,"Estados"),
  ("fese-dare","completar (hacer completo)",L_IT,"Estados"),
  ("pado-lare","básico (saber de comienzo)",L_IT,"Estados"),
@@ -1618,7 +1618,7 @@ COMPUESTOS += [
  ("mede-doke","métrica (datos medidos)",L_IT,"Administración"),
  ("ka-doke","consulta (pregunta de datos)",L_IT,"Datos"),
  ("fese-sena","separador (signo del límite)",L_IT,"Datos"),
- ("kare-dare","ajustar / ajuste (hacer correcto)",L_IT,"Interfaz"),
+ ("kare-dare","ajustar / ajuste / corregir / corrector (hacer correcto)",L_IT,"Interfaz"),
  ("paku-no","ignorar / omitir / omisión (sin atención)",L_IT,"Interfaz"),
 ]
 
@@ -1645,7 +1645,7 @@ COMPUESTOS += [
 # Lote 26 programación, seguridad y mensajes: generado con analizar_it.py desde propuestas (contexto = dominio en que se usa). Compuestos de 2-3 elementos con raíces existentes.
 L_IT = "Lote 26 programación, seguridad y mensajes"
 COMPUESTOS += [
- ("dese-gura","aceptar (recibir la decisión)",L_IT,"Mensajes"),
+ ("dese-gura","aceptar / admitir (recibir la decisión)",L_IT,"Mensajes"),
  ("dese-no","cancelar (decisión negada)",L_IT,"Mensajes"),
  ("te-pode","listo (posibilidad ahora)",L_IT,"Mensajes"),
  ("kare-mora","válido (la corrección existe)",L_IT,"Mensajes"),
@@ -1656,7 +1656,7 @@ COMPUESTOS += [
  ("gade-tare-no","suplantación (identidad no verdadera)",L_IT,"Seguridad"),
  ("kume-tare-no","estafa (intercambio no verdadero)",L_IT,"Seguridad"),
  ("kare-lodu","auditoría / revisar / revisión (lectura de la corrección)",L_IT,"Seguridad"),
- ("rela-pode","compatibilidad (posibilidad de unión)",L_IT,"Programación"),
+ ("rela-pode","compatibilidad / compatible (posibilidad de unión)",L_IT,"Programación"),
  ("gule-kade-no","obsoleto (viejo sin uso)",L_IT,"Programación"),
  ("kema-rela","fusión / fusionar / combinar / combinación (unir objetos)",L_IT,"Programación"),
  ("loka-fena","despliegue / desplegar (poner en línea)",L_IT,"Programación"),
@@ -1668,7 +1668,7 @@ COMPUESTOS += [
 # Lote 27 navegadores y apps del equipo: generado con analizar_it.py desde propuestas (contexto = dominio en que se usa). Compuestos de 2-3 elementos con raíces existentes.
 L_IT = "Lote 27 navegadores y apps del equipo"
 COMPUESTOS += [
- ("rela-duma","navegar / navegación / desplazar / desplazarse (moverse por la conexión)",L_IT,"Web"),
+ ("rela-duma","navegar / navegación / desplazarse (moverse por la conexión)",L_IT,"Web"),
  ("kefe-fena","fijar (poner soporte)",L_IT,"Interfaz"),
  ("duma-ko","seguir (moverse con)",L_IT,"Interfaz"),
  ("remu-sone","multimedia (imagen y sonido)",L_IT,"Multimedia"),
@@ -1777,4 +1777,50 @@ COMPUESTOS += [
  ("sena-fena","marcar / marca",L_IT,"Interfaz"),
  ("beka-kare","ortografia / ortografico",L_IT,"Interfaz"),
  ("suna-faro","chubasco / aguacero",L_IT,"Interfaz"),
+]
+
+# L_IT: generado con analizar_it.py desde propuestas (contexto = dominio en que se usa). Compuestos de 2-3 elementos con raíces existentes.
+L_IT = "L_IT"
+COMPUESTOS += [
+ ("bo-pema","introducir / ingresar",L_IT,"Interfaz"),
+ ("lo-dese","alternativa / alternativo",L_IT,"Interfaz"),
+ ("go-telo","elevar / subir de nivel",L_IT,"Interfaz"),
+ ("gade-kema","entidad",L_IT,"Interfaz"),
+ ("mena-kera","recordar",L_IT,"Interfaz"),
+ ("gu-dase","profundidad",L_IT,"Interfaz"),
+ ("soma-pema","recomendar / sugerir",L_IT,"Interfaz"),
+ ("bo-kefe","contener / contiene",L_IT,"Interfaz"),
+ ("paku-dare","resaltar / destacar",L_IT,"Interfaz"),
+ ("pade-gura","heredar / heredado",L_IT,"Interfaz"),
+ ("gade-palo","atributo / propiedad",L_IT,"Interfaz"),
+ ("gade-doke","identificador",L_IT,"Datos"),
+ ("fese-foma","restriccion",L_IT,"Interfaz"),
+ ("kema-duma","transporte",L_IT,"Interfaz"),
+ ("po-gore","contraer / reducir tamano",L_IT,"Interfaz"),
+ ("choma-fena","centrar",L_IT,"Interfaz"),
+ ("tulupo-dare","liberar",L_IT,"Interfaz"),
+ ("telo-pode","dinamico",L_IT,"Interfaz"),
+ ("telo-bema","variacion",L_IT,"Interfaz"),
+ ("sena-sone","subtitulo",L_IT,"Interfaz"),
+ ("loka-palo","segmento",L_IT,"Interfaz"),
+ ("loka-dare","trazar",L_IT,"Interfaz"),
+ ("pa-fena","agregar / anadir",L_IT,"Interfaz"),
+ ("taro-dore","paisaje",L_IT,"Interfaz"),
+ ("kado-pota","esquina",L_IT,"Interfaz"),
+ ("so-gune","continuo",L_IT,"Interfaz"),
+ ("rela-fena","vincular / enlazar",L_IT,"Interfaz"),
+ ("dore-reka","describir (comunicar la forma)",L_IT,"Interfaz"),
+]
+
+# L_IT: generado con analizar_it.py desde propuestas (contexto = dominio en que se usa). Compuestos de 2-3 elementos con raíces existentes.
+L_IT = "L_IT"
+COMPUESTOS += [
+ ("pa-seta","general",L_IT,"Interfaz"),
+ ("po-mora","falta / faltar",L_IT,"Interfaz"),
+ ("go-pose","encima",L_IT,"Interfaz"),
+ ("gu-pose","debajo",L_IT,"Interfaz"),
+ ("galo-pema","contribucion / contribuir",L_IT,"Interfaz"),
+ ("pu-dare","preparar",L_IT,"Interfaz"),
+ ("dare-pado","generar",L_IT,"Interfaz"),
+ ("banu-palo","digito",L_IT,"Datos"),
 ]

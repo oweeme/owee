@@ -48,7 +48,7 @@ reka	communication
 luma	perception
 nume	desire
 kuma	home / house
-mora	existence / presence
+mora	existence / presence / exist
 gade	identity
 kema	object
 palo	part / fraction
@@ -306,7 +306,7 @@ luda	liquid state
 boga	gaseous state
 pura	plasma
 shola	wave
-falo	reflection
+falo	reflection / reflect
 kuda	refraction
 chaga	electric charge
 eleka	electricity
@@ -557,7 +557,7 @@ tabepu	violin
 mukule	to swim
 mapube	chess
 ga-kado	triangle
-fo-kado	quadrilateral / square / frame
+fo-kado	quadrilateral / square / frame / rectangle
 sa-kado	pentagon
 ku-kado	hexagon
 du-dora	2D
@@ -805,11 +805,11 @@ sone-gore	sound volume
 salo-gore	brightness / luminosity
 rela-sura	wireless network
 meka-beka	printer
-pe-telo	to undo
+pe-telo	to undo / revert
 pu-telo	to redo
 tera-sena	date and time
 bora-lobe	skin
-suma-suna	blood
+suma-suna	blood / bleeding
 bora-kefe	bone
 bora-gume	meat
 bora-mase	fat
@@ -1102,7 +1102,7 @@ lafe-reka	description
 duma-nado	path
 go-sena	title
 kume-dare	replace / substitute
-sena-dore	font
+sena-dore	font / typography
 kore-doke	address
 foma-ko	normal
 duma-dare	move
@@ -1135,7 +1135,7 @@ dure-gune	stop / interrupt
 gore-pa-dare	maximize
 gore-po-dare	minimize
 salo-lafe	color
-kore-doma	center
+kore-doma	center / middle
 seta-dore	type
 tabu-gume	flour
 nede-fame	vegetable
@@ -1164,7 +1164,7 @@ sado-dare	heal
 naro-meka	bus
 kalu-meka	bicycle
 delo-duma	drag
-delo-gune	drop / discard
+delo-gune	drop / discard / unpin
 tada-kade	press
 loke-duma	scroll
 doke-duma-bo	import
@@ -1611,7 +1611,7 @@ kasu-pu	so / therefore
 balo-ke	although
 ke-tera	when
 pu-tera	later / afterwards
-pe-tera	before / earlier
+pe-tera	before / earlier / previous
 re-pa	besides
 re-no	neither / nor
 pado-le	early
@@ -1816,7 +1816,7 @@ malo-sena	comma
 faro-sena	exclamation mark
 ka-sena	question mark
 reka-kopa	quotation marks
-selo-palo	parenthesis
+selo-palo	parenthesis / arc
 kado-palo	square bracket
 kado-selo	curly brace
 palo-loka	slash
@@ -1894,7 +1894,7 @@ fese-dure	timeout
 rela-no	disconnected
 rela-mora	connected
 nado-tare	available
-moke-tare	required
+moke-tare	required / necessary
 moke-no	optional
 fese-dare	complete
 pado-lare	basic
@@ -1966,7 +1966,7 @@ paku-mede	monitoring
 mede-doke	metric
 ka-doke	query
 fese-sena	separator
-kare-dare	adjust
+kare-dare	adjust / correct / corrector
 paku-no	ignore / skip / omission
 suma-kema	living being
 suma-no	dead
@@ -1983,7 +1983,7 @@ pa-po-se	balance
 lare-malo	wisdom
 dare-no	let be
 moke-lafe	what suits
-dese-gura	accept
+dese-gura	accept / admit
 dese-no	cancel
 te-pode	ready
 kare-mora	valid
@@ -1994,7 +1994,7 @@ kose-bosa	leak
 gade-tare-no	impersonation
 kume-tare-no	scam
 kare-lodu	audit / review
-rela-pode	compatibility
+rela-pode	compatibility / compatible
 gule-kade-no	obsolete
 kema-rela	merge / combine / combination
 loka-fena	deploy
@@ -2095,3 +2095,39 @@ daro-duma	activity
 sena-fena	mark
 beka-kare	spelling
 suna-faro	downpour
+bo-pema	enter
+lo-dese	alternative
+go-telo	raise
+gade-kema	entity
+mena-kera	remember
+gu-dase	depth
+soma-pema	recommend
+bo-kefe	contain
+paku-dare	highlight
+pade-gura	inherit
+gade-palo	attribute
+gade-doke	identifier
+fese-foma	restriction
+kema-duma	transport
+po-gore	collapse
+choma-fena	center
+tulupo-dare	release
+telo-pode	dynamic
+telo-bema	variation
+sena-sone	subtitle
+loka-palo	segment
+loka-dare	draw a line
+pa-fena	add
+taro-dore	landscape
+kado-pota	corner
+so-gune	continuous
+rela-fena	link
+dore-reka	describe
+pa-seta	general
+po-mora	missing
+go-pose	above
+gu-pose	below
+galo-pema	contribution
+pu-dare	prepare
+dare-pado	generate
+banu-palo	digit

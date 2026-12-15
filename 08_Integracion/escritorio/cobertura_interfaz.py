@@ -65,6 +65,12 @@ def lemas(w):
     for suf in ("ador", "adores", "edor", "idor"):
         if w.endswith(suf) and len(w) > len(suf) + 2:
             r = w[:-len(suf)]; c += [r + "ar", r + "er", r + "ir"]
+    # verbos con cambio de raiz (elige -> elegir, introduce -> introducir, comienza -> comenzar)
+    if len(w) > 4 and w[-1] in "ae":
+        for a, b in (("i", "e"), ("ue", "o"), ("ie", "e"), ("zc", "c")):
+            if a in w[:-1]:
+                r = w[:-1].replace(a, b); c += [r + "ar", r + "er", r + "ir"]
+    if w.endswith("uce") or w.endswith("uzca"): c += [w[:-1] + "ir", w[:-4] + "cir"]
     if w.endswith("ones"): c += [w[:-2], w[:-4] + "ón"]
     if w.endswith("ces"): c.append(w[:-3] + "z")
     if w.endswith("es"): c.append(w[:-2])
@@ -73,7 +79,7 @@ def lemas(w):
         if b.endswith("a") and len(b) > 3: c.append(b[:-1] + "o")
         if b.endswith("as") and len(b) > 4: c.append(b[:-2] + "o")
         for suf, inf in (("ado", "ar"), ("ada", "ar"), ("ido", "er"), ("ida", "ir"), ("ando", "ar"), ("iendo", "er"), ("ar", "ar"), ("er", "er"), ("ir", "ir")):
-            if b.endswith(suf) and len(b) > len(suf) + 2:
+            if b.endswith(suf) and len(b) > len(suf) + 1:
                 r = b[:-len(suf)]; c += [r + "ar", r + "er", r + "ir"]
         for suf in ("able", "ible"):
             if b.endswith(suf): c.append(b[:-4] + "ar")

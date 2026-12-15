@@ -73,7 +73,7 @@ luda	lu-da	raíz técnica	estado líquido	AUDITADO 2.0	Estados de la materia	Fí
 boga	bo-ga	raíz técnica	estado gaseoso	AUDITADO 2.0	Estados de la materia	Física	
 pura	pu-ra	raíz técnica	plasma	AUDITADO 2.0	Estados de la materia	Física	
 shola	sho-la	raíz técnica	onda	AUDITADO 2.0	Ondas y óptica	Física	
-falo	fa-lo	raíz técnica	reflexión	AUDITADO 2.0	Ondas y óptica	Física	
+falo	fa-lo	raíz técnica	reflexión / reflejo / reflejar	AUDITADO 2.0	Ondas y óptica	Física	
 kuda	ku-da	raíz técnica	refracción	AUDITADO 2.0	Ondas y óptica	Física	
 chaga	cha-ga	raíz técnica	carga eléctrica	AUDITADO 2.0	Electricidad	Física	
 eleka	e-le-ka	raíz técnica	electricidad	AUDITADO 2.0	Electricidad	Física	
@@ -324,7 +324,7 @@ tabepu	ta-be-pu	raíz técnica	violín	APROBADA	Música	Estudio, profesiones y s
 mukule	mu-ku-le	raíz técnica	nadar	APROBADA	Deporte	Estudio, profesiones y signos (lote 22)	
 mapube	ma-pu-be	raíz técnica	ajedrez	APROBADA	Deporte	Estudio, profesiones y signos (lote 22)	
 ga-kado	ga-kado	construcción	triángulo	AUDITADO 2.0	Construcciones	Matemáticas	
-fo-kado	fo-kado	construcción	cuadrilátero / cuadrado / cuadro	AUDITADO 2.0	Construcciones	Matemáticas	
+fo-kado	fo-kado	construcción	cuadrilátero / cuadrado / cuadro / rectángulo	AUDITADO 2.0	Construcciones	Matemáticas	
 sa-kado	sa-kado	construcción	pentágono	AUDITADO 2.0	Construcciones	Matemáticas	
 ku-kado	ku-kado	construcción	hexágono	AUDITADO 2.0	Construcciones	Matemáticas	
 du-dora	du-dora	construcción	2D	AUDITADO 2.0	Construcciones	Matemáticas	
@@ -572,11 +572,11 @@ sone-gore	sone-gore	construcción	volumen de sonido (tamaño del sonido)	APROBAD
 salo-gore	salo-gore	construcción	brillo / luminosidad (tamaño de la luz)	APROBADA	Equipo	Interfaz	
 rela-sura	rela-sura	construcción	red inalámbrica (conexión del aire)	APROBADA	Equipo	Interfaz	
 meka-beka	meka-beka	construcción	impresora (máquina de escritura)	APROBADA	Equipo	Interfaz	
-pe-telo	pe-telo	construcción	deshacer (cambio al pasado)	APROBADA	Acciones	Interfaz	
+pe-telo	pe-telo	construcción	deshacer / revertir (cambio al pasado)	APROBADA	Acciones	Interfaz	
 pu-telo	pu-telo	construcción	rehacer (cambio al futuro)	APROBADA	Acciones	Interfaz	
 tera-sena	tera-sena	construcción	fecha y hora (signo de tiempo)	APROBADA	Acciones	Interfaz	
 bora-lobe	bora-lobe	construcción	piel (cubierta del cuerpo)	APROBADA	Cuerpo humano y animal	Cuerpo y naturaleza	
-suma-suna	suma-suna	construcción	sangre (agua de la vida)	APROBADA	Cuerpo humano y animal	Cuerpo y naturaleza	
+suma-suna	suma-suna	construcción	sangre / sangrado (agua de la vida)	APROBADA	Cuerpo humano y animal	Cuerpo y naturaleza	
 bora-kefe	bora-kefe	construcción	hueso (soporte del cuerpo)	APROBADA	Cuerpo humano y animal	Cuerpo y naturaleza	
 bora-gume	bora-gume	construcción	carne (materia del cuerpo)	APROBADA	Cuerpo humano y animal	Cuerpo y naturaleza	
 bora-mase	bora-mase	construcción	grasa (recurso del cuerpo)	APROBADA	Cuerpo humano y animal	Cuerpo y naturaleza	
@@ -863,17 +863,17 @@ dese-seta	dese-seta	construcción	opciones / opción (conjunto de decisiones)	AP
 doke-reka	doke-reka	construcción	comentario / anotación (información comunicada)	APROBADA	Interfaz	Interfaz 3 (lote 5)	
 kare-fese	kare-fese	construcción	éxito (corrección completa)	APROBADA	Interfaz	Interfaz 3 (lote 5)	
 pa-lare	pa-lare	construcción	avanzado (más saber)	APROBADA	Interfaz	Interfaz 3 (lote 5)	
-pode-no	pode-no	construcción	desactivado / inactivo / desactivar / deshabilitar (sin posibilidad)	APROBADA	Interfaz	Interfaz 3 (lote 5)	
+pode-no	pode-no	construcción	desactivado / inactivo / desactivar / deshabilitar / inhabilitar (sin posibilidad)	APROBADA	Interfaz	Interfaz 3 (lote 5)	
 pode-tare	pode-tare	construcción	activado / activo / activar / habilitar (con posibilidad)	APROBADA	Interfaz	Interfaz 3 (lote 5)	
 lafe-reka	lafe-reka	construcción	descripción (comunicar las cualidades)	APROBADA	Interfaz	Interfaz 3 (lote 5)	
 duma-nado	duma-nado	construcción	ruta (camino de acceso)	APROBADA	Interfaz	Interfaz 3 (lote 5)	
 go-sena	go-sena	construcción	título (signo de arriba)	APROBADA	Interfaz	Interfaz 3 (lote 5)	
 kume-dare	kume-dare	construcción	reemplazar / sustituir (hacer un intercambio)	APROBADA	Interfaz	Interfaz 3 (lote 5)	
-sena-dore	sena-dore	construcción	fuente tipográfica (forma de los signos)	APROBADA	Interfaz	Interfaz 3 (lote 5)	
+sena-dore	sena-dore	construcción	fuente tipográfica / tipografía (forma de los signos)	APROBADA	Interfaz	Interfaz 3 (lote 5)	
 kore-doke	kore-doke	construcción	dirección (signo de lugar)	APROBADA	Interfaz	Interfaz 3 (lote 5)	
 foma-ko	foma-ko	construcción	normal (con la regla)	APROBADA	Interfaz	Interfaz 3 (lote 5)	
 duma-dare	duma-dare	construcción	mover (hacer movimiento)	APROBADA	Interfaz	Interfaz 3 (lote 5)	
-gore-telo	gore-telo	construcción	crecer / escalar / cambiar de tamaño (cambio de tamaño)	APROBADA	Interfaz	Interfaz 3 (lote 5)	
+gore-telo	gore-telo	construcción	crecer / escalar / cambiar de tamaño / redimensionar (cambio de tamaño)	APROBADA	Interfaz	Interfaz 3 (lote 5)	
 te-dore	te-dore	construcción	estado (forma actual)	APROBADA	Interfaz	Interfaz 3 (lote 5)	
 rela-dare	rela-dare	construcción	conectar (hacer unión)	APROBADA	Interfaz	Interfaz 3 (lote 5)	
 nume-seta	nume-seta	construcción	preferencias (conjunto de deseos)	APROBADA	Interfaz	Interfaz 3 (lote 5)	
@@ -902,7 +902,7 @@ dure-gune	dure-gune	construcción	detener / interrumpir (fin de la duración)	AP
 gore-pa-dare	gore-pa-dare	construcción	maximizar (hacer grande)	APROBADA	Interfaz	Interfaz 3 (lote 5)	
 gore-po-dare	gore-po-dare	construcción	minimizar (hacer pequeño)	APROBADA	Interfaz	Interfaz 3 (lote 5)	
 salo-lafe	salo-lafe	construcción	color (cualidad de la luz)	APROBADA	Interfaz	Interfaz 3 (lote 5)	
-kore-doma	kore-doma	construcción	centro (lugar del medio)	APROBADA	Interfaz	Interfaz 3 (lote 5)	
+kore-doma	kore-doma	construcción	centro / medio (lugar del medio)	APROBADA	Interfaz	Interfaz 3 (lote 5)	
 seta-dore	seta-dore	construcción	tipo (forma del conjunto)	APROBADA	Interfaz	Interfaz 3 (lote 5)	
 tabu-gume	tabu-gume	construcción	harina (materia del pan)	APROBADA	Alimentos	Alimentos (lote 6)	
 nede-fame	nede-fame	construcción	verdura (comida verde)	APROBADA	Alimentos	Alimentos (lote 6)	
@@ -931,7 +931,7 @@ sado-dare	sado-dare	construcción	sanar (hacer salud)	APROBADA	Vida diaria 2	Vid
 naro-meka	naro-meka	construcción	autobús (máquina de la comunidad)	APROBADA	Vida diaria 2	Vida diaria 2 (lote 7)	
 kalu-meka	kalu-meka	construcción	bicicleta (máquina de pierna)	APROBADA	Vida diaria 2	Vida diaria 2 (lote 7)	
 delo-duma	delo-duma	construcción	arrastrar (tomar y mover)	APROBADA	Vida diaria 2	Vida diaria 2 (lote 7)	
-delo-gune	delo-gune	construcción	soltar / descartar (fin de tomar)	APROBADA	Vida diaria 2	Vida diaria 2 (lote 7)	
+delo-gune	delo-gune	construcción	soltar / descartar / desfijar (fin de tomar)	APROBADA	Vida diaria 2	Vida diaria 2 (lote 7)	
 tada-kade	tada-kade	construcción	pulsar (hacer contacto)	APROBADA	Vida diaria 2	Vida diaria 2 (lote 7)	
 loke-duma	loke-duma	construcción	desplazar / desplazamiento (mover la vista)	APROBADA	Vida diaria 2	Vida diaria 2 (lote 7)	
 doke-duma-bo	doke-duma-bo	construcción	importar / importación (datos que entran)	APROBADA	Vida diaria 2	Vida diaria 2 (lote 7)	
@@ -1378,7 +1378,7 @@ kasu-pu	kasu-pu	construcción	entonces / por eso (consecuencia)	APROBADA	Palabra
 balo-ke	balo-ke	construcción	aunque (contraste y condición)	APROBADA	Palabras de enlace	Conversación, oficios y relatos (lote 21)	
 ke-tera	ke-tera	construcción	cuando (condición de tiempo)	APROBADA	Palabras de enlace	Conversación, oficios y relatos (lote 21)	
 pu-tera	pu-tera	construcción	después / más tarde (tiempo posterior)	APROBADA	Palabras de enlace	Conversación, oficios y relatos (lote 21)	
-pe-tera	pe-tera	construcción	antes / hace tiempo (tiempo anterior)	APROBADA	Palabras de enlace	Conversación, oficios y relatos (lote 21)	
+pe-tera	pe-tera	construcción	antes / hace tiempo / previo (tiempo anterior)	APROBADA	Palabras de enlace	Conversación, oficios y relatos (lote 21)	
 re-pa	re-pa	construcción	además (y más)	APROBADA	Palabras de enlace	Conversación, oficios y relatos (lote 21)	
 re-no	re-no	construcción	tampoco / ni (y no)	APROBADA	Palabras de enlace	Conversación, oficios y relatos (lote 21)	
 pado-le	pado-le	construcción	temprano (cerca del comienzo)	APROBADA	Palabras de enlace	Conversación, oficios y relatos (lote 21)	
@@ -1583,7 +1583,7 @@ malo-sena	malo-sena	construcción	coma (signo de pausa)	APROBADA	Signos	Estudio,
 faro-sena	faro-sena	construcción	signo de exclamación (signo de fuerza)	APROBADA	Signos	Estudio, profesiones y signos (lote 22)	
 ka-sena	ka-sena	construcción	signo de interrogación (signo de pregunta)	APROBADA	Signos	Estudio, profesiones y signos (lote 22)	
 reka-kopa	reka-kopa	construcción	comillas (contenedor de palabras)	APROBADA	Signos	Estudio, profesiones y signos (lote 22)	
-selo-palo	selo-palo	construcción	paréntesis (parte de círculo)	APROBADA	Signos	Estudio, profesiones y signos (lote 22)	
+selo-palo	selo-palo	construcción	paréntesis / arco (parte de círculo)	APROBADA	Signos	Estudio, profesiones y signos (lote 22)	
 kado-palo	kado-palo	construcción	corchete (parte de lado)	APROBADA	Signos	Estudio, profesiones y signos (lote 22)	
 kado-selo	kado-selo	construcción	llave tipográfica (lado curvo)	APROBADA	Signos	Estudio, profesiones y signos (lote 22)	
 palo-loka	palo-loka	construcción	barra (línea que parte)	APROBADA	Signos	Estudio, profesiones y signos (lote 22)	
@@ -1618,7 +1618,7 @@ gade-seta	gade-seta	construcción	perfil (conjunto de identidad)	APROBADA	Cuenta
 kasu-reda	kasu-reda	construcción	efecto (resultado de una causa)	APROBADA	Diseño	Informática y sistema (lote 24)	
 beka-kema	beka-kema	construcción	documento (objeto de escritura)	APROBADA	Edición	Informática y sistema (lote 24)	
 tabe-sora	tabe-sora	construcción	capa (superficies en secuencia)	APROBADA	Diseño	Informática y sistema (lote 24)	
-luma-dore	luma-dore	construcción	vista / aspecto / apariencia (forma de percibir)	APROBADA	Interfaz	Informática y sistema (lote 24)	
+luma-dore	luma-dore	construcción	vista / aspecto (forma de percibir)	APROBADA	Interfaz	Informática y sistema (lote 24)	
 lobe-dore	lobe-dore	construcción	máscara (cubierta con forma)	APROBADA	Diseño	Informática y sistema (lote 24)	
 salo-sora	salo-sora	construcción	degradado (secuencia de luz)	APROBADA	Diseño	Informática y sistema (lote 24)	
 mude-dare	mude-dare	construcción	relleno / rellenar (hacer lleno)	APROBADA	Diseño	Informática y sistema (lote 24)	
@@ -1661,7 +1661,7 @@ fese-dure	fese-dure	construcción	tiempo límite (límite de duración)	APROBADA
 rela-no	rela-no	construcción	desconectado (sin unión)	APROBADA	Estados	Informática y sistema (lote 24)	
 rela-mora	rela-mora	construcción	conectado (la unión existe)	APROBADA	Estados	Informática y sistema (lote 24)	
 nado-tare	nado-tare	construcción	disponible (acceso real)	APROBADA	Estados	Informática y sistema (lote 24)	
-moke-tare	moke-tare	construcción	obligatorio (necesidad real)	APROBADA	Estados	Informática y sistema (lote 24)	
+moke-tare	moke-tare	construcción	obligatorio / necesario (necesidad real)	APROBADA	Estados	Informática y sistema (lote 24)	
 moke-no	moke-no	construcción	opcional (sin necesidad)	APROBADA	Estados	Informática y sistema (lote 24)	
 fese-dare	fese-dare	construcción	completar (hacer completo)	APROBADA	Estados	Informática y sistema (lote 24)	
 pado-lare	pado-lare	construcción	básico (saber de comienzo)	APROBADA	Estados	Informática y sistema (lote 24)	
@@ -1733,7 +1733,7 @@ paku-mede	paku-mede	construcción	monitoreo (medir la atención)	APROBADA	Admini
 mede-doke	mede-doke	construcción	métrica (datos medidos)	APROBADA	Administración	Informática y sistema (lote 24)	
 ka-doke	ka-doke	construcción	consulta (pregunta de datos)	APROBADA	Datos	Informática y sistema (lote 24)	
 fese-sena	fese-sena	construcción	separador (signo del límite)	APROBADA	Datos	Informática y sistema (lote 24)	
-kare-dare	kare-dare	construcción	ajustar / ajuste (hacer correcto)	APROBADA	Interfaz	Informática y sistema (lote 24)	
+kare-dare	kare-dare	construcción	ajustar / ajuste / corregir / corrector (hacer correcto)	APROBADA	Interfaz	Informática y sistema (lote 24)	
 paku-no	paku-no	construcción	ignorar / omitir / omisión (sin atención)	APROBADA	Interfaz	Informática y sistema (lote 24)	
 suma-kema	suma-kema	construcción	ser vivo (objeto de vida)	APROBADA	Vida	Lote 25 narrativa	
 suma-no	suma-no	construcción	muerto / inerte (sin vida)	APROBADA	Vida	Lote 25 narrativa	
@@ -1750,7 +1750,7 @@ pa-po-se	pa-po-se	construcción	equilibrio (más y menos iguales)	APROBADA	Filos
 lare-malo	lare-malo	construcción	sabiduría (saber en calma)	APROBADA	Filosofía	Lote 25 narrativa	
 dare-no	dare-no	construcción	dejar ser / no actuar (no hacer)	APROBADA	Filosofía	Lote 25 narrativa	
 moke-lafe	moke-lafe	construcción	conveniencia (valor según la necesidad)	APROBADA	Filosofía	Lote 25 narrativa	
-dese-gura	dese-gura	construcción	aceptar (recibir la decisión)	APROBADA	Mensajes	Lote 26 programación, seguridad y mensajes	
+dese-gura	dese-gura	construcción	aceptar / admitir (recibir la decisión)	APROBADA	Mensajes	Lote 26 programación, seguridad y mensajes	
 dese-no	dese-no	construcción	cancelar (decisión negada)	APROBADA	Mensajes	Lote 26 programación, seguridad y mensajes	
 te-pode	te-pode	construcción	listo (posibilidad ahora)	APROBADA	Mensajes	Lote 26 programación, seguridad y mensajes	
 kare-mora	kare-mora	construcción	válido (la corrección existe)	APROBADA	Mensajes	Lote 26 programación, seguridad y mensajes	
@@ -1761,14 +1761,14 @@ kose-bosa	kose-bosa	construcción	fuga / filtración (cierre roto)	APROBADA	Segu
 gade-tare-no	gade-tare-no	construcción	suplantación (identidad no verdadera)	APROBADA	Seguridad	Lote 26 programación, seguridad y mensajes	
 kume-tare-no	kume-tare-no	construcción	estafa (intercambio no verdadero)	APROBADA	Seguridad	Lote 26 programación, seguridad y mensajes	
 kare-lodu	kare-lodu	construcción	auditoría / revisar / revisión (lectura de la corrección)	APROBADA	Seguridad	Lote 26 programación, seguridad y mensajes	
-rela-pode	rela-pode	construcción	compatibilidad (posibilidad de unión)	APROBADA	Programación	Lote 26 programación, seguridad y mensajes	
+rela-pode	rela-pode	construcción	compatibilidad / compatible (posibilidad de unión)	APROBADA	Programación	Lote 26 programación, seguridad y mensajes	
 gule-kade-no	gule-kade-no	construcción	obsoleto (viejo sin uso)	APROBADA	Programación	Lote 26 programación, seguridad y mensajes	
 kema-rela	kema-rela	construcción	fusión / fusionar / combinar / combinación (unir objetos)	APROBADA	Programación	Lote 26 programación, seguridad y mensajes	
 loka-fena	loka-fena	construcción	despliegue / desplegar (poner en línea)	APROBADA	Programación	Lote 26 programación, seguridad y mensajes	
 se-tera-no	se-tera-no	construcción	asíncrono (sin igual tiempo)	APROBADA	Programación	Lote 26 programación, seguridad y mensajes	
 kore-fese	kore-fese	construcción	ámbito / alcance (límite del lugar)	APROBADA	Programación	Lote 26 programación, seguridad y mensajes	
 sena-kore	sena-kore	construcción	referencia (signo de lugar)	APROBADA	Programación	Lote 26 programación, seguridad y mensajes	
-rela-duma	rela-duma	construcción	navegar / navegación / desplazar / desplazarse (moverse por la conexión)	APROBADA	Web	Lote 27 navegadores y apps del equipo	
+rela-duma	rela-duma	construcción	navegar / navegación / desplazarse (moverse por la conexión)	APROBADA	Web	Lote 27 navegadores y apps del equipo	
 kefe-fena	kefe-fena	construcción	fijar (poner soporte)	APROBADA	Interfaz	Lote 27 navegadores y apps del equipo	
 duma-ko	duma-ko	construcción	seguir (moverse con)	APROBADA	Interfaz	Lote 27 navegadores y apps del equipo	
 remu-sone	remu-sone	construcción	multimedia (imagen y sonido)	APROBADA	Multimedia	Lote 27 navegadores y apps del equipo	
@@ -1862,3 +1862,39 @@ daro-duma	daro-duma	construcción	actividad	VERIFICADA	Interfaz	L_IT
 sena-fena	sena-fena	construcción	marcar / marca	VERIFICADA	Interfaz	L_IT	
 beka-kare	beka-kare	construcción	ortografia / ortografico	VERIFICADA	Interfaz	L_IT	
 suna-faro	suna-faro	construcción	chubasco / aguacero	VERIFICADA	Interfaz	L_IT	
+bo-pema	bo-pema	construcción	introducir / ingresar	VERIFICADA	Interfaz	L_IT	
+lo-dese	lo-dese	construcción	alternativa / alternativo	VERIFICADA	Interfaz	L_IT	
+go-telo	go-telo	construcción	elevar / subir de nivel	VERIFICADA	Interfaz	L_IT	
+gade-kema	gade-kema	construcción	entidad	VERIFICADA	Interfaz	L_IT	
+mena-kera	mena-kera	construcción	recordar	VERIFICADA	Interfaz	L_IT	
+gu-dase	gu-dase	construcción	profundidad	VERIFICADA	Interfaz	L_IT	
+soma-pema	soma-pema	construcción	recomendar / sugerir	VERIFICADA	Interfaz	L_IT	
+bo-kefe	bo-kefe	construcción	contener / contiene	VERIFICADA	Interfaz	L_IT	
+paku-dare	paku-dare	construcción	resaltar / destacar	VERIFICADA	Interfaz	L_IT	
+pade-gura	pade-gura	construcción	heredar / heredado	VERIFICADA	Interfaz	L_IT	
+gade-palo	gade-palo	construcción	atributo / propiedad	VERIFICADA	Interfaz	L_IT	
+gade-doke	gade-doke	construcción	identificador	VERIFICADA	Datos	L_IT	
+fese-foma	fese-foma	construcción	restriccion	VERIFICADA	Interfaz	L_IT	
+kema-duma	kema-duma	construcción	transporte	VERIFICADA	Interfaz	L_IT	
+po-gore	po-gore	construcción	contraer / reducir tamano	VERIFICADA	Interfaz	L_IT	
+choma-fena	choma-fena	construcción	centrar	VERIFICADA	Interfaz	L_IT	
+tulupo-dare	tulupo-dare	construcción	liberar	VERIFICADA	Interfaz	L_IT	
+telo-pode	telo-pode	construcción	dinamico	VERIFICADA	Interfaz	L_IT	
+telo-bema	telo-bema	construcción	variacion	VERIFICADA	Interfaz	L_IT	
+sena-sone	sena-sone	construcción	subtitulo	VERIFICADA	Interfaz	L_IT	
+loka-palo	loka-palo	construcción	segmento	VERIFICADA	Interfaz	L_IT	
+loka-dare	loka-dare	construcción	trazar	VERIFICADA	Interfaz	L_IT	
+pa-fena	pa-fena	construcción	agregar / anadir	VERIFICADA	Interfaz	L_IT	
+taro-dore	taro-dore	construcción	paisaje	VERIFICADA	Interfaz	L_IT	
+kado-pota	kado-pota	construcción	esquina	VERIFICADA	Interfaz	L_IT	
+so-gune	so-gune	construcción	continuo	VERIFICADA	Interfaz	L_IT	
+rela-fena	rela-fena	construcción	vincular / enlazar	VERIFICADA	Interfaz	L_IT	
+dore-reka	dore-reka	construcción	describir (comunicar la forma)	VERIFICADA	Interfaz	L_IT	
+pa-seta	pa-seta	construcción	general	VERIFICADA	Interfaz	L_IT	
+po-mora	po-mora	construcción	falta / faltar	VERIFICADA	Interfaz	L_IT	
+go-pose	go-pose	construcción	encima	VERIFICADA	Interfaz	L_IT	
+gu-pose	gu-pose	construcción	debajo	VERIFICADA	Interfaz	L_IT	
+galo-pema	galo-pema	construcción	contribucion / contribuir	VERIFICADA	Interfaz	L_IT	
+pu-dare	pu-dare	construcción	preparar	VERIFICADA	Interfaz	L_IT	
+dare-pado	dare-pado	construcción	generar	VERIFICADA	Interfaz	L_IT	
+banu-palo	banu-palo	construcción	digito	VERIFICADA	Datos	L_IT	
