@@ -1043,3 +1043,61 @@ salo gura
 *un niño vio la luna en el agua / el niño deseó tomar la luna / el niño se movió en el agua / la luna se rompió / en el agua hubo partes de luna // el niño, tristeza / el pez habló: «niño, tú no puedes tomar la luna / la luna está en tus ojos / la luna está en el agua / la luna está en el cielo» // el niño miró el cielo / el niño fue a casa / el niño prometió cuidar el agua: «yo cuido el agua» // el niño durmió / la luna dio luz en la casa // la luz no se toma / la luz se recibe.*
 
 **Vocabulario que usa:** `pelo-reka` (prometer), `kefe-lore` (cuidar), `suna-duma`, `mune-palo` (pedazo de luna). Lo que se echó de menos al escribirlo: «reflejo», «ola», «orilla», «asomarse» y una forma clara para el subjuntivo del deseo (aquí `nume` + verbo).
+
+### 12.3 Pubu-nara re reka-sena — *La viajera y el mensaje* (cuento)
+
+**Idea:** primer relato de la vida diaria con tecnología: un tren, un teléfono, un mapa, un recordatorio. Lo antiguo (la casa, el pan, el abrazo) y lo nuevo conviven sin pelearse. Cierra con la misma imagen del 12.2: el cariño, como la luz, no se toma, se recibe. El nombre propio *Rosa* se escribe por el sonido (Gramática §14).
+
+```owee
+Rosa pe pubu-nara
+Rosa larope bo duma
+kuna-suna larope loke-nado bo mora
+Rosa lu kore to duma
+
+pegu sone
+reka-sena gura
+«Rosa
+kuma bo salo mora
+tabu mora
+gono mora
+me tu pu-dure»
+pade-bufu reka-sena dare
+
+Rosa reka-sena lodu
+Rosa kuma mena-kera
+Rosa kore-sena luma
+kuma lu mora
+mena-reka sone
+«pade-bufu shuse»
+
+Rosa doma-bosa
+Rosa rena
+«me lu duma
+me kuma to duma ka»
+
+Rosa dese dare
+duma-kuma bo Rosa larope tame delo
+larope pe-duma
+
+kuna-suna gune
+salo kuna bo mora
+kuma-nado bure
+pade-bufu mora
+defupe
+
+Rosa lena-dune
+tabu shome mora
+gono shome mora
+
+lu duma
+le mora
+reka-sena no bosa
+lore delo no
+lore gura
+```
+
+*una viajera / la viajera iba en el tren / la lluvia estaba en la ventana del tren / la viajera iba a un lugar lejano // el teléfono sonó / recibió un mensaje: «Rosa, en la casa hay luz / hay pan / hay té / yo te espero» / la madre había enviado el mensaje // Rosa leyó el mensaje / Rosa recordó la casa / Rosa miró el mapa / la casa estaba lejos / el recordatorio sonó: «llama a mamá» // Rosa, tristeza / Rosa pensó: «yo me voy lejos / ¿yo voy a casa?» // Rosa decidió / en la estación Rosa tomó otro tren / el tren volvió // la lluvia terminó / hubo luz en el cielo / la puerta de la casa se abrió / la madre estaba / un abrazo // Rosa, feliz / el pan, calor / el té, calor // lo lejano, lo cercano / el mensaje no se rompe / el cariño no se toma / el cariño se recibe.*
+
+**Estructura:** el único `pe` (pasado) va en el primer verso y vale para todo el relato (§9.5). Tres momentos: el viaje (lejos), el mensaje (la duda) y la vuelta (cerca); `lu duma / le mora` (lo lejano se mueve, lo cercano está) los junta al final. Los tres objetos digitales (`reka-sena`, `kore-sena`, `mena-reka`) no sustituyen lo humano: llevan a él.
+
+**Vocabulario que usa (de los lotes 28-39):** `reka-sena` mensaje, `kore-sena` mapa, `mena-reka` recordatorio, `mena-kera` recordar, `duma-kuma` estación, `lena-dune` feliz, `pu-dure` esperar, `pe-duma` volver. Lo que se echó de menos: «mirar» (se usó `luma`), «decidir» (se usó `dese dare`), «olor», «sonreír».

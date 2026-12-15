@@ -1868,3 +1868,9 @@ El sitio tiene ahora **228 textos en Owee** (`07_Sitio_Web/ui_owee*.tsv`, valida
 - Revisión global: sin duplicados ni fonología inválida; se resolvieron dos glosas repetidas (automático: meka-ko / meka-mode → «modo automático»; comprimir: doke-gore-po / po-gore). Quedan glosas compartidas preexistentes de sentido distinto por contexto.
 - Aviso abierto: `gogu` (foto) y `go-gu` (vertical) suenan igual sin guion (solo difiere el acento); pares de raíces a un fonema que conviene vigilar: sade/sado (sol/salud), sare/saro, pade/pado/bade, mede/mode, kare/kade, dare/daro/tare. No se tocan raíces estables.
 - Aprobadas las 6 palabras del lote 39. El autor decide dejar gogu / go-gu como están (el acento y la pausa las distinguen).
+
+## 128. Relato 12.3 «La viajera y el mensaje»
+
+- Tercer relato del universo Owee, primero de vida diaria con tecnología (tren, teléfono, mapa, recordatorio) con la protagonista *Rosa* (nombre por el sonido). Un solo `pe`, cierra con la imagen de 12.2 («el cariño no se toma, se recibe»). Validado con `validar_owee.py`.
+- Narración con voz femenina (66,7 s; 27 de 38 frases marcadas para oído humano) y reproductor en el sitio local.
+- Faltó vocabulario: mirar, decidir, olor, sonreír (se resolvió con `luma` y `dese dare`).
