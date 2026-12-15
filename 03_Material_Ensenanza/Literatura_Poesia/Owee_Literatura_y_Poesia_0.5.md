@@ -1138,7 +1138,7 @@ salo gura
 
 ### 12.5 Ku re nuse — *Los seis y el vacío* (epopeya)
 
-**Idea:** el mito mayor del mundo de Owee, pensado desde el Tao pero dicho en Owee. No hay un dios creador ni una guerra de bien contra mal. Del **vacío** (`nuse`) sale la luz, la luz se hace dos con la oscuridad, y de la unión sale todo. Los **seis** poderes (tierra, agua, fuego, aire, luz, oscuridad) son los «dioses» del mundo, pero ninguno manda: cada uno cree que debe mandar (`bade`) y se equivoca. El fuego, el más fuerte, se gasta a sí mismo; la montaña no responde; el agua cede, baja, y todo viene a ella. La persona vieja enseña con una vasija: lo que se usa es el vacío. Al final los seis giran en un círculo en que cada uno termina para que exista el siguiente, y todo regresa al vacío. Es un mito (`fonu`), no un dogma: se puede reescribir.
+**Idea:** el mito mayor del mundo de Owee, pensado desde el Tao pero dicho en Owee. No hay un dios creador ni una guerra de bien contra mal. Del **vacío** (`nuse`) sale la luz, la luz se hace dos con la oscuridad, y de la unión sale todo. Los **seis** poderes (tierra, agua, fuego, aire, luz, oscuridad) son las fuerzas mayores del mundo, y los dioses se parecen a ellos, pero ninguno manda: cada uno cree que debe mandar (`bade`) y se equivoca. El fuego, el más fuerte, se gasta a sí mismo hasta debilitarse (los seis no mueren: se debilitan y se fortalecen por turnos, como los dioses); la montaña no responde; el agua cede, baja, y todo viene a ella. La persona vieja enseña con una vasija: lo que se usa es el vacío. Al final los seis giran en un círculo en que cada uno se debilita para que el siguiente se fortalezca, y todo regresa al vacío. Es un mito (`fonu`), no un dogma: se puede reescribir.
 
 ```owee
 nuse mora
@@ -1192,7 +1192,7 @@ pore faro-pa
 pore kema-fese kade
 pore kema-fese delo
 pore faro no
-pore gune
+pore faro-po
 
 taro-go mora
 taro-go dure
@@ -1224,12 +1224,12 @@ ku kelo mora
 nuse ku gura
 nuse ku pema»
 
-pore gune, taro mora
-taro gune, suna mora
-suna gune, sura mora
-sura gune, salo mora
-salo gune, bore mora
-bore gune, pore mora
+pore faro-po, taro faro-pa
+taro faro-po, suna faro-pa
+suna faro-po, sura faro-pa
+sura faro-po, salo faro-pa
+salo faro-po, bore faro-pa
+bore faro-po, pore faro-pa
 
 kelo gune no
 nuse mora
@@ -1237,7 +1237,7 @@ nuse bo, ku mora
 ku bo, nuse mora
 ```
 
-*el vacío existe / no hay sonido / no hay luz / no hay cosa / el vacío no habla / no tiene comienzo / no tiene fin // el vacío respira / la luz existe / en la luz, la oscuridad existe / son dos / la luz y la oscuridad se unen / son tres / los tres dan todas las cosas // la tierra existe / el agua existe / el fuego existe / el aire existe / la luz existe / la oscuridad existe / son seis // el fuego habló: «yo soy fuerte / yo uso todo / yo mando» / el aire habló: «yo me muevo / yo voy a todo / yo mando» / la luz habló: «yo veo todo / yo mando» / la oscuridad habló: «yo cubro todo / yo mando» / la montaña, silencio / el agua no habló // el fuego quiso tomar la montaña / el fuego estaba en la montaña / el fuego era fuerte / el fuego gastó todo / el fuego tomó todo / el fuego perdió su fuerza / el fuego terminó // la montaña existe / la montaña dura // el agua baja / el agua no toma la montaña / el agua va hacia la montaña (la rodea) / el agua está en el valle / el agua no manda // todo va hacia el agua / el agua da a todo / el agua es grande // la persona vieja miró una vasija / la persona vieja habló: «de la vasija no se usa la tierra / de la vasija se usa el vacío / en la casa se usa el vacío / el vacío da todo» // una persona pensó: «los seis existen / ¿a cuál de ellos voy?» // la persona vieja habló: «a ninguno / los seis son un ciclo / el vacío recibe a los seis / el vacío da a los seis» // el fuego termina, la tierra existe / la tierra termina, el agua existe / el agua termina, el aire existe / el aire termina, la luz existe / la luz termina, la oscuridad existe / la oscuridad termina, el fuego existe // el ciclo no termina / el vacío existe / en el vacío, los seis existen / en los seis, el vacío existe.*
+*el vacío existe / no hay sonido / no hay luz / no hay cosa / el vacío no habla / no tiene comienzo / no tiene fin // el vacío respira / la luz existe / en la luz, la oscuridad existe / son dos / la luz y la oscuridad se unen / son tres / los tres dan todas las cosas // la tierra existe / el agua existe / el fuego existe / el aire existe / la luz existe / la oscuridad existe / son seis // el fuego habló: «yo soy fuerte / yo uso todo / yo mando» / el aire habló: «yo me muevo / yo voy a todo / yo mando» / la luz habló: «yo veo todo / yo mando» / la oscuridad habló: «yo cubro todo / yo mando» / la montaña, silencio / el agua no habló // el fuego quiso tomar la montaña / el fuego estaba en la montaña / el fuego era fuerte / el fuego gastó todo / el fuego tomó todo / el fuego perdió su fuerza / el fuego se debilitó // la montaña existe / la montaña dura // el agua baja / el agua no toma la montaña / el agua va hacia la montaña (la rodea) / el agua está en el valle / el agua no manda // todo va hacia el agua / el agua da a todo / el agua es grande // la persona vieja miró una vasija / la persona vieja habló: «de la vasija no se usa la tierra / de la vasija se usa el vacío / en la casa se usa el vacío / el vacío da todo» // una persona pensó: «los seis existen / ¿a cuál de ellos voy?» // la persona vieja habló: «a ninguno / los seis son un ciclo / el vacío recibe a los seis / el vacío da a los seis» // el fuego se debilita, la tierra se fortalece / la tierra se debilita, el agua se fortalece / el agua se debilita, el aire se fortalece / el aire se debilita, la luz se fortalece / la luz se debilita, la oscuridad se fortalece / la oscuridad se debilita, el fuego se fortalece // el ciclo no termina / el vacío existe / en el vacío, los seis existen / en los seis, el vacío existe.*
 
 **Estructura:** ocho cantos sin título (la separación en blanco es el canto): 1 el vacío, 2 el aliento (uno, dos, tres), 3 los seis, 4 la disputa por mandar, 5 el fuego y la montaña, 6 el agua, 7 la vasija y la persona vieja, 8 el círculo. Abre y cierra con `nuse mora`, como `12.1` abre y cierra con la vida: no hay principio. El único `pe` está en el primer verso que cuenta un hecho (el fuego habla): lo anterior es atemporal. Los números son los de la lengua: `be` 1, `du` 2, `ga` 3, `ku` 6.
 

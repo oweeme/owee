@@ -1892,3 +1892,7 @@ Cuarto texto del mundo de Owee: canción de cuna sin marcador de tiempo, con voc
 ## §132. Epopeya 12.5 «Ku re nuse» (Los seis y el vacío), 2026-12-15
 
 Mito mayor del mundo de Owee, de inspiración taoísta: del vacío (`nuse`) salen la luz y la oscuridad; los seis poderes (tierra, agua, fuego, aire, luz, oscuridad) disputan el mando, el fuego se gasta, el agua cede, la vasija enseña que se usa el vacío, y los seis forman un círculo que vuelve al vacío. Solo vocabulario existente; validado («OK: todo valido»). Audio 132,7 s en `audio_obras/12_5_*` (36 de 71 frases marcadas para oído humano). Palabras que se echaron de menos (candidatas a lote): dios/deidad, ceder/humildad, cada uno, rodear.
+
+## §133. Los dioses de Owee (canon del autor) y ajuste del 12.5, 2026-12-15
+
+El autor definió a los dioses: crean y destruyen formas pero no dan vida (la vida les da vida); nunca mueren, solo se debilitan; se alimentan de olores ofrecidos; toman forma de río, fuego, montaña o animal, nunca de humano; hablan por señales; pueden ser guardianes que avisan sin tocar; encarnan sin poderes y olvidan que fueron dioses; el humano decide antes de morir si reencarna (aleatorio, nunca misma época/región); un humano puede llegar a ser dios en casos especiales; ser dios es un castigo autoimpuesto. Recogido en `Mundo_Owee_0.1.md` §6 (con propuestas mías pendientes de aprobación). El 12.5 se ajustó para que nada «termine» (todo se debilita/fortalece) y se regeneró el audio (135,9 s; 35 de 76 frases marcadas).

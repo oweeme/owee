@@ -49,3 +49,38 @@
 - Una sola voz por texto; un solo `pe`/`pu` para fijar el tiempo.
 - Frases cortas, imágenes concretas (agua, luz, pan, camino) y cierre que repite o transforma el inicio.
 - Vocabulario de lo cotidiano primero; si falta una palabra, se anota y se resuelve en el siguiente lote (como pasó con *olor*, *ola*, *orilla*).
+
+## 6. Los dioses — canon dado por el autor (2026-12-15)
+
+*Esta sección recoge lo que el autor definió con sus palabras; lo marcado como «propuesta» lo añadí yo y espera su visto bueno.*
+
+**Qué son**
+- Un dios **crea y destruye formas, pero no da vida**: la vida misma le da vida a él. Está por debajo de la vida.
+- **Nunca muere:** solo **se debilita a sí mismo**. No se sabe si respira o come, pero **consume energía**.
+- Su alimento son los **olores** que le agradan, **siempre que se le ofrezcan** (incienso, carne tostada o barbacoa…). No puede comer alimento sólido.
+- Es **ambicioso, pero nunca será mejor que el ser humano ni que la vida**. Ser dios es **como un castigo que se imponen ellos mismos**: está **encerrado en la realidad**, puede vagar por el mundo.
+- Los dioses forman **una comunidad entre ellos**, como la humanidad.
+
+**Forma y lenguaje**
+- Puede **tener forma o tomarla**, **nunca de ser humano**: río, fuego, montaña, un animal.
+- Con las personas **habla por señales**, como un mudo; si toma forma de animal que puede pronunciar palabras humanas, **puede hablar**.
+
+**Guardianes**
+- Si una persona **da las gracias al bosque** (a un río, una montaña), un dios puede volverse su **guardián** a cambio de incienso/olor.
+- Un guardián **no puede atacar ni tocar** a un humano: **solo avisar o hacer ruido**.
+
+**Encarnar y el ciclo**
+- Cuanto **más olor/incienso recibe**, más **oportunidad** tiene el dios de **encarnar** en un ser humano.
+- Encarnado es **un humano sin poderes** y **olvida que fue dios**: solo experimenta la vida.
+- Si la vida lo permite, al **morir ese humano pasa a ser parte de la vida** (por eso los dioses se acercan a los humanos: quieren ser parte de la vida).
+- Al morir, el ser humano **decide antes de morir y es consciente de ello**; puede **reencarnar de nuevo en humano** si lo quiere, porque la vida le da la oportunidad.
+- **Nunca vuelve a nacer en su misma época ni región.** No elige sexo, color, familia ni nada: **la vida es aleatoria**, igual para un dios que para cualquier ser vivo.
+- Cuando de verdad deciden ser parte de la vida, esa elección también es suya.
+- **En casos especiales un humano puede convertirse en dios.**
+
+**Propuestas mías (pendientes de aprobación)**
+1. *Cómo un humano llega a ser dios:* al morir **se aferra** a su forma y **rechaza** ser parte de la vida; por eso ser dios es un castigo que él mismo se pone.
+2. *Los seis del 12.5* son las **fuerzas mayores**; los dioses se parecen a ellas (se debilitan y se fortalecen por turnos), sin ser ellas. Ya cambié el 12.5 para que nada «termine» (todo se debilita).
+3. *Sin ofrenda* el dios no se enoja: solo se debilita más.
+4. *Palabras (propuestas):* dios = `fonu-kema`; ofrenda = `noke-pema`; incienso = `noke-pore`.
+5. *Leyenda siguiente:* «el dios y el olor» (12.6): una persona agradece al bosque, ofrece olor y un guardián la avisa del peligro sin tocarla.

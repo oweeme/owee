@@ -41,7 +41,7 @@ pore faro-pa
 pore kema-fese kade
 pore kema-fese delo
 pore faro no
-pore gune
+pore faro-po
 taro-go mora
 taro-go dure
 suna gu duma
@@ -66,12 +66,12 @@ nara gule reka
 ku kelo mora
 nuse ku gura
 nuse ku pema»
-pore gune, taro mora
-taro gune, suna mora
-suna gune, sura mora
-sura gune, salo mora
-salo gune, bore mora
-bore gune, pore mora
+pore faro-po, taro faro-pa
+taro faro-po, suna faro-pa
+suna faro-po, sura faro-pa
+sura faro-po, salo faro-pa
+salo faro-po, bore faro-pa
+bore faro-po, pore faro-pa
 kelo gune no
 nuse mora
 nuse bo, ku mora
