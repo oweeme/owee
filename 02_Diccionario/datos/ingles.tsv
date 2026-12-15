@@ -772,7 +772,7 @@ nelo-doke	data tree
 rela-seta	graph
 doke-gura	data input
 doke-pema	data output
-nuse-dare	to delete / delete / removal
+nuse-dare	to delete / delete / removal / empty
 dare-se	to copy / duplicate
 tera-dore	version
 tera-dore-mena	version control
@@ -1229,7 +1229,7 @@ mado-tera	running process
 mado-raga	thread
 mena-sape	fast memory / cache
 mado-kore	processor
-mena-goda	disk
+mena-goda	disk / hard disk
 mena-ba	external storage
 meka-gora-doma	kernel
 rela-le	local network
@@ -1898,7 +1898,7 @@ moke-tare	required / necessary
 moke-no	optional
 fese-dare	complete
 pado-lare	basic
-dure-kose	pause
+dure-kose	pause / paused
 duma-pado	play
 mena-gura	record
 feke-seta	toolbar
@@ -1912,7 +1912,7 @@ lu-dare	zoom out
 kare-kopa	checkbox
 kera-meka	search engine
 lena-seta	favorites
-maku-tada	key (keyboard)
+maku-tada	key (keyboard) / click
 beka-gore-pa	uppercase
 beka-gore-po	lowercase
 pota-bema	resolution
@@ -2109,7 +2109,7 @@ gade-palo	attribute
 gade-doke	identifier
 fese-foma	restriction
 kema-duma	transport
-po-gore	collapse
+po-gore	collapse / to compress / compressed
 choma-fena	center
 tulupo-dare	release
 telo-pode	dynamic
@@ -2168,3 +2168,10 @@ gu-loka	underline
 reka-fese-seta	paragraph
 tora-meka	router
 tare-no-dore	virtual
+duma-dore	animation
+pado-feke	launcher
+kare-mora-no	invalid
+pe-fena	reset
+pa-daro	multitasking
+loke-tabe-fadu	screensaver
+gune-pe	completed

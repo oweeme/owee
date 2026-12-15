@@ -13,7 +13,7 @@ MARCAS = {"Google": "Gugol", "Brave": "Breiv", "Gemini": "Yemini", "Chrome": "Kr
           "Android": "Androide", "Linux": "Linuks", "Python": "Paiton", "Java": "Yaba", "GIMP": "Gimp", "Inkscape": "Inkskeip", "Audacity": "Audasiti",
           "KDE": "ka de e", "Plasma": "Plasma", "Okular": "Okular", "Etcher": "Echer", "Podman": "Podman", "PyCharm": "Paicharm", "Noto": "Noto",
           "Cookie": "Kuki", "Proxy": "Proksi", "Token": "Token", "Avatar": "Abatar", "Zoom": "Sum", "Pin": "Pin", "Store": "Estor", "Browser": "Brauser",
-          "JavaScript": "Yabaskript", "Ctrl": "Kontrol", "Alt": "Alto", "Firmware": "Fermuer", "Tor": "Toro", "Net": "Neto", "ChromeOS": "Kromo o ese", "Pay": "Pei", "Beta": "Beta", "Arial": "Arial", "Serif": "Serif", "Alice": "Alis", "Netscape": "Netskeip"}
+          "JavaScript": "Yabaskript", "Ctrl": "Kontrol", "Alt": "Alto", "Firmware": "Fermuer", "Tor": "Toro", "Net": "Neto", "ChromeOS": "Kromo o ese", "Pay": "Pei", "Beta": "Beta", "Arial": "Arial", "Serif": "Serif", "Alice": "Alis", "Netscape": "Netskeip", "Intro": "Intro", "Escape": "Eskeip", "Tab": "Tab", "Dron": "Dron", "Hash": "Yash", "Chip": "Chip", "Flash": "Flash", "Clip": "Klip", "Bot": "Bot"}
 # sigla -> cómo se dice en español
 SIGLAS = {"URL": "u erre ele", "PDF": "pe de efe", "USB": "u ese be", "DNS": "de ene ese", "HTML": "a che te eme ele", "RGB": "erre ge be",
           "SVG": "ese be ge", "RSA": "erre ese a", "TLS": "te ele ese", "SHA": "ese a che a", "VPN": "be pe ene", "IP": "i pe", "CPU": "se pe u",

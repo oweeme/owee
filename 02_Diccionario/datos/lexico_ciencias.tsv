@@ -539,7 +539,7 @@ nelo-doke	nelo-doke	construcción	árbol de datos (planta de datos)	APROBADA	Dat
 rela-seta	rela-seta	construcción	grafo (conjunto de conexiones)	APROBADA	Datos	Informática	
 doke-gura	doke-gura	construcción	entrada de datos (datos que entran)	APROBADA	Datos	Informática	
 doke-pema	doke-pema	construcción	salida de datos (datos que salen)	APROBADA	Datos	Informática	
-nuse-dare	nuse-dare	construcción	borrar / eliminar / eliminación (hacer vacío)	APROBADA	Datos	Informática	
+nuse-dare	nuse-dare	construcción	borrar / eliminar / eliminación / vaciar (hacer vacío)	APROBADA	Datos	Informática	
 dare-se	dare-se	construcción	copiar / duplicar (hacer igual)	APROBADA	Datos	Informática	
 tera-dore	tera-dore	construcción	versión (forma en el tiempo)	APROBADA	Datos	Informática	
 tera-dore-mena	tera-dore-mena	construcción	control de versiones (memoria de versiones)	APROBADA	Datos	Informática	
@@ -996,7 +996,7 @@ mado-tera	mado-tera	construcción	proceso de programa (cálculo en el tiempo)	AP
 mado-raga	mado-raga	construcción	hilo de ejecución (cálculo en fila)	APROBADA	Sistema operativo y programas	Informática y sistema (lote 10)	
 mena-sape	mena-sape	construcción	memoria rápida / caché (memoria veloz)	APROBADA	Sistema operativo y programas	Informática y sistema (lote 10)	
 mado-kore	mado-kore	construcción	procesador (lugar del cálculo)	APROBADA	Sistema operativo y programas	Informática y sistema (lote 10)	
-mena-goda	mena-goda	construcción	disco (memoria sólida)	APROBADA	Sistema operativo y programas	Informática y sistema (lote 10)	
+mena-goda	mena-goda	construcción	disco / disco duro (memoria sólida)	APROBADA	Sistema operativo y programas	Informática y sistema (lote 10)	
 mena-ba	mena-ba	construcción	memoria externa (memoria exterior)	APROBADA	Sistema operativo y programas	Informática y sistema (lote 10)	
 meka-gora-doma	meka-gora-doma	construcción	núcleo del sistema (centro del sistema operativo)	APROBADA	Sistema operativo y programas	Informática y sistema (lote 10)	
 rela-le	rela-le	construcción	red local (unión cercana)	APROBADA	Sistema operativo y programas	Informática y sistema (lote 10)	
@@ -1665,7 +1665,7 @@ moke-tare	moke-tare	construcción	obligatorio / necesario (necesidad real)	APROB
 moke-no	moke-no	construcción	opcional (sin necesidad)	APROBADA	Estados	Informática y sistema (lote 24)	
 fese-dare	fese-dare	construcción	completar (hacer completo)	APROBADA	Estados	Informática y sistema (lote 24)	
 pado-lare	pado-lare	construcción	básico (saber de comienzo)	APROBADA	Estados	Informática y sistema (lote 24)	
-dure-kose	dure-kose	construcción	pausar / pausa (cerrar la duración)	APROBADA	Multimedia	Informática y sistema (lote 24)	
+dure-kose	dure-kose	construcción	pausar / pausa / pausado (cerrar la duración)	APROBADA	Multimedia	Informática y sistema (lote 24)	
 duma-pado	duma-pado	construcción	reproducir (iniciar el movimiento)	APROBADA	Multimedia	Informática y sistema (lote 24)	
 mena-gura	mena-gura	construcción	grabar (recibir en la memoria)	APROBADA	Multimedia	Informática y sistema (lote 24)	
 feke-seta	feke-seta	construcción	barra de herramientas (conjunto de herramientas)	APROBADA	Interfaz	Informática y sistema (lote 24)	
@@ -1679,7 +1679,7 @@ lu-dare	lu-dare	construcción	alejar (hacer lejos)	APROBADA	Interfaz	Informátic
 kare-kopa	kare-kopa	construcción	casilla de verificación (contenedor de lo correcto)	APROBADA	Interfaz	Informática y sistema (lote 24)	
 kera-meka	kera-meka	construcción	buscador (máquina de buscar)	APROBADA	Interfaz	Informática y sistema (lote 24)	
 lena-seta	lena-seta	construcción	favoritos (conjunto de lo agradable)	APROBADA	Interfaz	Informática y sistema (lote 24)	
-maku-tada	maku-tada	construcción	tecla (contacto de mano)	APROBADA	Interfaz	Informática y sistema (lote 24)	
+maku-tada	maku-tada	construcción	tecla / clic (contacto de mano)	APROBADA	Interfaz	Informática y sistema (lote 24)	
 beka-gore-pa	beka-gore-pa	construcción	mayúscula (escritura grande)	APROBADA	Interfaz	Informática y sistema (lote 24)	
 beka-gore-po	beka-gore-po	construcción	minúscula (escritura pequeña)	APROBADA	Interfaz	Informática y sistema (lote 24)	
 pota-bema	pota-bema	construcción	resolución (cantidad de puntos)	APROBADA	Interfaz	Informática y sistema (lote 24)	
@@ -1876,7 +1876,7 @@ gade-palo	gade-palo	construcción	atributo / propiedad	APROBADA	Interfaz	L_IT
 gade-doke	gade-doke	construcción	identificador	APROBADA	Datos	L_IT	
 fese-foma	fese-foma	construcción	restriccion	APROBADA	Interfaz	L_IT	
 kema-duma	kema-duma	construcción	transporte	APROBADA	Interfaz	L_IT	
-po-gore	po-gore	construcción	contraer / reducir tamano	APROBADA	Interfaz	L_IT	
+po-gore	po-gore	construcción	contraer / reducir tamano / comprimir / comprimido	APROBADA	Interfaz	L_IT	
 choma-fena	choma-fena	construcción	centrar	APROBADA	Interfaz	L_IT	
 tulupo-dare	tulupo-dare	construcción	liberar	APROBADA	Interfaz	L_IT	
 telo-pode	telo-pode	construcción	dinamico	APROBADA	Interfaz	L_IT	
@@ -1935,3 +1935,10 @@ gu-loka	gu-loka	construcción	subrayado / subrayar	VERIFICADA	Edición	L_IT
 reka-fese-seta	reka-fese-seta	construcción	parrafo	VERIFICADA	Edición	L_IT	
 tora-meka	tora-meka	construcción	enrutador	VERIFICADA	Red	L_IT	
 tare-no-dore	tare-no-dore	construcción	virtual	VERIFICADA	Red	L_IT	
+duma-dore	duma-dore	construcción	animacion	VERIFICADA	Interfaz	L_IT	
+pado-feke	pado-feke	construcción	lanzador	VERIFICADA	Interfaz	L_IT	
+kare-mora-no	kare-mora-no	construcción	invalido	VERIFICADA	Mensajes	L_IT	
+pe-fena	pe-fena	construcción	restablecer / reponer	VERIFICADA	Mensajes	L_IT	
+pa-daro	pa-daro	construcción	multitarea	VERIFICADA	Interfaz	L_IT	
+loke-tabe-fadu	loke-tabe-fadu	construcción	salvapantallas	VERIFICADA	Interfaz	L_IT	
+gune-pe	gune-pe	construcción	completado / terminado	VERIFICADA	Mensajes	L_IT	

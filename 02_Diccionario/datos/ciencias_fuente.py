@@ -131,7 +131,7 @@ COMPUESTOS += [
  ("doke-kopa","archivo (contenedor de datos)",INF,DA),("doke-mena","base de datos (memoria de datos)",INF,DA),("mena-fena","guardar (poner en la memoria)",INF,DA),
  ("sena-rela","cadena de texto (signos unidos)",INF,DA),("doke-raga","lista / listar (datos en fila)",INF,DA),("doke-mata","arreglo / array (datos en matriz)",INF,DA),("nelo-doke","árbol de datos (planta de datos)",INF,DA),
  ("rela-seta","grafo (conjunto de conexiones)",INF,DA),("doke-gura","entrada de datos (datos que entran)",INF,DA),("doke-pema","salida de datos (datos que salen)",INF,DA),
- ("nuse-dare","borrar / eliminar / eliminación (hacer vacío)",INF,DA),("dare-se","copiar / duplicar (hacer igual)",INF,DA),("tera-dore","versión (forma en el tiempo)",INF,DA),("tera-dore-mena","control de versiones (memoria de versiones)",INF,DA),
+ ("nuse-dare","borrar / eliminar / eliminación / vaciar (hacer vacío)",INF,DA),("dare-se","copiar / duplicar (hacer igual)",INF,DA),("tera-dore","versión (forma en el tiempo)",INF,DA),("tera-dore-mena","control de versiones (memoria de versiones)",INF,DA),
  # redes y web
  ("rela-kuma","sitio web (hogar de conexión)",INF,RE),("rela-foma","protocolo (reglas de conexión)",INF,RE),
  ("nado-foma","API (acceso con reglas)",INF,RE),("meka-pema","servidor (máquina que da)",INF,RE),("meka-gura","cliente (máquina que recibe)",INF,RE),
@@ -551,7 +551,7 @@ COMPUESTOS += [
  ("mado-raga","hilo de ejecución (cálculo en fila)",L10,"Sistema operativo y programas"),
  ("mena-sape","memoria rápida / caché (memoria veloz)",L10,"Sistema operativo y programas"),
  ("mado-kore","procesador (lugar del cálculo)",L10,"Sistema operativo y programas"),
- ("mena-goda","disco (memoria sólida)",L10,"Sistema operativo y programas"),
+ ("mena-goda","disco / disco duro (memoria sólida)",L10,"Sistema operativo y programas"),
  ("mena-ba","memoria externa (memoria exterior)",L10,"Sistema operativo y programas"),
  ("meka-gora-doma","núcleo del sistema (centro del sistema operativo)",L10,"Sistema operativo y programas"),
  ("rela-le","red local (unión cercana)",L10,"Sistema operativo y programas"),
@@ -1550,7 +1550,7 @@ COMPUESTOS += [
  ("moke-no","opcional (sin necesidad)",L_IT,"Estados"),
  ("fese-dare","completar (hacer completo)",L_IT,"Estados"),
  ("pado-lare","básico (saber de comienzo)",L_IT,"Estados"),
- ("dure-kose","pausar / pausa (cerrar la duración)",L_IT,"Multimedia"),
+ ("dure-kose","pausar / pausa / pausado (cerrar la duración)",L_IT,"Multimedia"),
  ("duma-pado","reproducir (iniciar el movimiento)",L_IT,"Multimedia"),
  ("mena-gura","grabar (recibir en la memoria)",L_IT,"Multimedia"),
  ("feke-seta","barra de herramientas (conjunto de herramientas)",L_IT,"Interfaz"),
@@ -1564,7 +1564,7 @@ COMPUESTOS += [
  ("kare-kopa","casilla de verificación (contenedor de lo correcto)",L_IT,"Interfaz"),
  ("kera-meka","buscador (máquina de buscar)",L_IT,"Interfaz"),
  ("lena-seta","favoritos (conjunto de lo agradable)",L_IT,"Interfaz"),
- ("maku-tada","tecla (contacto de mano)",L_IT,"Interfaz"),
+ ("maku-tada","tecla / clic (contacto de mano)",L_IT,"Interfaz"),
  ("beka-gore-pa","mayúscula (escritura grande)",L_IT,"Interfaz"),
  ("beka-gore-po","minúscula (escritura pequeña)",L_IT,"Interfaz"),
  ("pota-bema","resolución (cantidad de puntos)",L_IT,"Interfaz"),
@@ -1796,7 +1796,7 @@ COMPUESTOS += [
  ("gade-doke","identificador",L_IT,"Datos"),
  ("fese-foma","restriccion",L_IT,"Interfaz"),
  ("kema-duma","transporte",L_IT,"Interfaz"),
- ("po-gore","contraer / reducir tamano",L_IT,"Interfaz"),
+ ("po-gore","contraer / reducir tamano / comprimir / comprimido",L_IT,"Interfaz"),
  ("choma-fena","centrar",L_IT,"Interfaz"),
  ("tulupo-dare","liberar",L_IT,"Interfaz"),
  ("telo-pode","dinamico",L_IT,"Interfaz"),
@@ -1880,4 +1880,16 @@ COMPUESTOS += [
  ("reka-fese-seta","parrafo",L_IT,"Edición"),
  ("tora-meka","enrutador",L_IT,"Red"),
  ("tare-no-dore","virtual",L_IT,"Red"),
+]
+
+# L_IT: generado con analizar_it.py desde propuestas (contexto = dominio en que se usa). Compuestos de 2-3 elementos con raíces existentes.
+L_IT = "L_IT"
+COMPUESTOS += [
+ ("duma-dore","animacion",L_IT,"Interfaz"),
+ ("pado-feke","lanzador",L_IT,"Interfaz"),
+ ("kare-mora-no","invalido",L_IT,"Mensajes"),
+ ("pe-fena","restablecer / reponer",L_IT,"Mensajes"),
+ ("pa-daro","multitarea",L_IT,"Interfaz"),
+ ("loke-tabe-fadu","salvapantallas",L_IT,"Interfaz"),
+ ("gune-pe","completado / terminado",L_IT,"Mensajes"),
 ]

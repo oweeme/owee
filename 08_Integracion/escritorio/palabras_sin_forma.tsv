@@ -45,7 +45,6 @@ fractal	34	4
 titular	34	12
 search	34	7
 apertura	33	21
-tab	33	13
 git	33	6
 módem	33	9
 gamma	33	9
@@ -102,7 +101,6 @@ canary	26	7
 devtools	26	8
 find	26	9
 settings	26	6
-negrita	25	18
 principio	25	14
 mayús	25	11
 empaquetador	25	1
@@ -126,11 +124,9 @@ prefijo	24	16
 guinea	24	4
 arranque	24	5
 retraso	24	2
-retroceder	24	17
 nacional	24	12
 noruego	24	7
 gmail	24	16
-hash	24	11
 tres	24	7
 miniaturas	24	15
 espiral	24	5
@@ -143,7 +139,6 @@ fill	24	8
 solucionar	24	9
 all	24	9
 canela	24	8
-cursiva	23	19
 inglés	23	10
 interrupción	23	5
 recargar	23	11
@@ -172,7 +167,6 @@ debes	23	9
 opiar	23	7
 tablet	23	7
 saldo	23	3
-subrayado	22	14
 cosas	22	12
 regular	22	17
 cero	22	12
@@ -202,7 +196,6 @@ imposible	21	5
 útil	21	11
 inteligentes	21	11
 china	21	14
-flash	21	11
 pid	21	8
 griego	21	11
 pide	21	9
@@ -303,7 +296,6 @@ mín	18	6
 notificar	18	8
 podcast	18	1
 proyección	18	13
-vaciar	18	8
 compacta	18	10
 kwin	18	13
 empresarial	18	10
@@ -381,7 +373,6 @@ oriental	16	10
 independiente	16	15
 spectacle	16	1
 extracción	16	6
-intro	16	15
 mpeg	16	1
 gaussiano	16	5
 instancia	16	12
@@ -429,7 +420,6 @@ lanzar	15	12
 extrayendo	15	14
 webp	15	5
 fabricante	15	13
-lanzador	15	9
 aaaa	15	10
 analógico	15	2
 dañado	15	14
@@ -581,7 +571,6 @@ plus	13	8
 histograma	13	5
 intersección	13	3
 reordenar	13	3
-inválido	13	8
 ocho	13	2
 aparecerá	13	8
 conectores	13	9
@@ -817,7 +806,6 @@ ios	10	9
 ido	10	8
 vlm	10	1
 emitir	10	2
-adelantado	10	10
 sap	10	2
 blu	10	2
 búlgaro	10	10
@@ -942,8 +930,6 @@ mainnet	10	2
 vigésima	10	2
 compacto	9	8
 múltiples	9	7
-párrafo	9	7
-sintaxis	9	7
 waldo	9	9
 bastian	9	9
 expansión	9	6
@@ -996,7 +982,6 @@ restringir	9	6
 organizativa	9	9
 donativo	9	8
 subconjunto	9	4
-inválida	9	7
 saturacio	9	3
 lab	9	5
 pudieron	9	7
@@ -1088,7 +1073,6 @@ abras	9	9
 webrtc	9	7
 planifica	9	5
 iceweasel	9	9
-tabs	9	6
 reviewing	9	6
 times	9	9
 monospace	9	9
@@ -1310,7 +1294,6 @@ qccompliance	8	8
 qctype	8	8
 qct	8	8
 details	8	8
-subrayador	8	8
 extrafino	8	8
 extragrueso	8	8
 accounts	8	8
@@ -1344,7 +1327,6 @@ unix	7	3
 especial	7	6
 indicadores	7	3
 recarga	7	6
-escape	7	7
 inteligente	7	5
 adaptación	7	5
 markdown	7	7
@@ -1395,7 +1377,6 @@ estonio	7	7
 sdp	7	1
 fifo	7	3
 gradiente	7	2
-duro	7	6
 islandés	7	7
 max	7	6
 indonesio	7	7
@@ -1455,7 +1436,6 @@ latitud	7	6
 parcial	7	6
 destellos	7	2
 burbuja	7	5
-celda	7	4
 viñeta	7	3
 realzar	7	4
 basados	7	5
@@ -1994,7 +1974,6 @@ don	6	6
 footer	6	6
 fíjala	6	6
 facilita	6	6
-multitarea	6	6
 recuérdamelo	6	6
 jamás	6	6
 shared	6	6
@@ -2176,7 +2155,6 @@ checheno	5	5
 demux	5	1
 chuvash	5	5
 corso	5	5
-salvapantallas	5	2
 dance	5	3
 telnet	5	3
 óptico	5	4
@@ -2295,7 +2273,6 @@ declaración	5	4
 raid	5	3
 cinta	5	2
 reproductores	5	4
-robótica	5	5
 capitalización	5	4
 pgp	5	3
 disparado	5	2
@@ -2304,7 +2281,6 @@ chaparrón	5	1
 neutral	5	3
 staikos	5	4
 antialias	5	3
-celdas	5	1
 descomposición	5	1
 encapsulado	5	2
 exp	5	3
@@ -2590,7 +2566,6 @@ rotulador	4	3
 pixelar	4	3
 redondeadas	4	4
 passkey	4	4
-consentimiento	4	2
 ausente	4	3
 pase	4	3
 alsa	4	1
@@ -2667,7 +2642,6 @@ temporada	4	4
 numeración	4	4
 sigma	4	4
 clarear	4	2
-clip	4	3
 strength	4	1
 speex	4	1
 directamente	4	4
@@ -2955,7 +2929,6 @@ adhesión	4	2
 renovar	4	3
 charla	4	3
 geología	4	4
-lanzadores	4	4
 inicialización	4	4
 níquel	4	2
 xpm	4	2
@@ -3820,7 +3793,6 @@ reconocido	3	3
 excluido	3	3
 sshfs	3	1
 semi	3	1
-subrayar	3	2
 empotrado	3	2
 expira	3	3
 crl	3	2
@@ -4281,7 +4253,6 @@ futuna	2	2
 sahara	2	2
 land	2	2
 clang	2	1
-chip	2	2
 smartcard	2	2
 inalámbrico	2	1
 scsi	2	2
@@ -4442,7 +4413,6 @@ libdsm	2	1
 mdns	2	1
 ponderación	2	2
 afinado	2	2
-inválidas	2	2
 sustituciones	2	2
 solidez	2	2
 estén	2	2
@@ -5554,7 +5524,6 @@ histórica	2	2
 ligaduras	2	2
 revestimiento	2	2
 tabular	2	2
-fórmula	2	2
 figuras	2	1
 dorada	2	1
 grantha	2	2
@@ -5740,7 +5709,6 @@ amplio	2	2
 cant	2	1
 amd	2	1
 salga	2	2
-retrocede	2	2
 nombrearchivo	2	2
 cet	2	1
 alcanzable	2	2
@@ -5778,7 +5746,6 @@ reajustar	2	1
 figura	2	2
 sanear	2	1
 extender	2	1
-duros	2	1
 hinting	2	1
 borrosidad	2	1
 usabilidad	2	2
@@ -6232,7 +6199,6 @@ teñir	2	1
 transversal	2	1
 concede	2	1
 cve	2	1
-vaciando	2	2
 confiable	2	2
 subórdenes	2	2
 aceptó	2	1
@@ -7489,8 +7455,6 @@ trüg	1	1
 principios	1	1
 expansibles	1	1
 kdiskfree	1	1
-vaciado	1	1
-vaciada	1	1
 drwxr	1	1
 ambiguo	1	1
 meteorológico	1	1
@@ -8393,7 +8357,6 @@ acolchado	1	1
 autom	1	1
 sombreadores	1	1
 numerar	1	1
-párrafos	1	1
 significativos	1	1
 marea	1	1
 itálica	1	1

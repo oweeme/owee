@@ -1847,3 +1847,7 @@ El sitio tiene ahora **228 textos en Owee** (`07_Sitio_Web/ui_owee*.tsv`, valida
 
 - Aprobadas las 19 palabras del lote 35 (APROBADA: 1785).
 - 9 compuestos (sintaxis, generador, celda, negrita, cursiva, subrayado, párrafo, enrutador, virtual) y glosas ampliadas (invitado, consentimiento, fórmula, retroceder, adelantar, robótica, recomendación, compilador).
+
+## 124. Lote 37: mensajes de estado, escritorio y archivos
+
+- 7 compuestos (animación, lanzador, inválido, restablecer, multitarea, salvapantallas, completado) y glosas ampliadas (pausado, disco duro, comprimido, dañado, vaciar, clic); 9 préstamos más (Intro, Escape, Dron, Hash, Chip…). Las 9 palabras del lote 36 siguen pendientes de revisión del autor.
