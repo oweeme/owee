@@ -1,0 +1,39 @@
+owee	espanol	ingles	contexto	seccion
+# Lote 29 (propuesta): medidas, direcciones, edicion y acciones frecuentes de interfaz. Solo compuestos de raices existentes.
+sufa-bema	area (cantidad de superficie)	area	Interfaz	Interfaz
+telo-beka	edicion / editar	edit	Interfaz	Interfaz
+pado-gade	original	original	Interfaz	Interfaz
+kado-fese	marco / borde de ventana	frame	Interfaz	Interfaz
+dase-nuse	espaciado / espacio entre	spacing	Interfaz	Interfaz
+po-sata	suave / liso	smooth	Interfaz	Interfaz
+po-gama	ligero / liviano	light	Interfaz	Interfaz
+foma-se	estandar / norma comun	standard	Interfaz	Interfaz
+banu-mode	digital	digital	Interfaz	Datos
+telo-dore	transformacion / transformar	transformation	Interfaz	Interfaz
+geru-tora	conducir / manejar un vehiculo	drive	Interfaz	Interfaz
+sena-telo	codificacion / codificar	encoding	Interfaz	Datos
+mora-pado	aparecer / emerger	appear	Interfaz	Interfaz
+mude-fese	saturacion / saturado	saturation	Interfaz	Interfaz
+sone-beka	grabacion / grabar sonido	recording	Interfaz	Interfaz
+kulo-nede	cian / turquesa	cyan	Interfaz	Interfaz
+rale-kulo	morado / magenta	magenta	Interfaz	Interfaz
+fese-fena	definir	define	Interfaz	Interfaz
+fena-pase	asignar	assign	Interfaz	Interfaz
+suna-go	flotar / flotante	float	Interfaz	Interfaz
+so-rela	aislado / aislar	isolated	Interfaz	Interfaz
+pelo-nara	encargado / responsable	person in charge	Interfaz	Interfaz
+gade-sena	logotipo / emblema	logo	Interfaz	Interfaz
+pema-palo	distribucion / repartir	distribution	Interfaz	Interfaz
+gade-fena	especificar / detallar	specify	Interfaz	Interfaz
+dase-kedo	pulgada / unidad de longitud	inch	Interfaz	Interfaz
+fure-kedo	grado (temperatura)	degree	Interfaz	Interfaz
+loda-kedo	grado (angulo)	degree (angle)	Interfaz	Interfaz
+pa-fese	maximo	maximum	Interfaz	Interfaz
+po-fese	minimo	minimum	Interfaz	Interfaz
+gura-bado	recompensa	reward	Interfaz	Interfaz
+pode-lare	habilidad / destreza	skill	Interfaz	Interfaz
+luma-feke	visor	viewer	Interfaz	Interfaz
+tora-bosa	desvio / desviar	detour	Interfaz	Interfaz
+kopa-tera	bufer / memoria temporal	buffer	Interfaz	Datos
+mase-gune	agotado / agotarse	exhausted	Interfaz	Interfaz
+se-tada	coincidir / coincidencia	match	Interfaz	Interfaz

@@ -242,7 +242,7 @@ raku	root
 seka	equation
 rebo	mathematical expression
 teda	term
-kofa	coefficient
+kofa	coefficient / factor
 daku	unknown
 funa	function
 duno	domain
@@ -261,7 +261,7 @@ shenu	sine
 kosu	cosine
 taga	tangent
 nufa	infinity
-rata	ratio / rate
+rata	ratio / rate / proportion
 dera	derivative
 koma	accumulation
 tega	integral
@@ -293,7 +293,7 @@ gadu	gravity
 kapa	physical field
 sata	friction
 lema	elasticity
-loda	rotation / rotate
+loda	rotation / rotate / turn
 choma	center / central region
 dena	density
 pesa	pressure
@@ -557,7 +557,7 @@ tabepu	violin
 mukule	to swim
 mapube	chess
 ga-kado	triangle
-fo-kado	quadrilateral
+fo-kado	quadrilateral / square / frame
 sa-kado	pentagon
 ku-kado	hexagon
 du-dora	2D
@@ -567,7 +567,7 @@ gabu-palo	percentage
 pa-lo-se	greater than or equal to
 po-lo-se	less than or equal to
 pose-mede	coordinate
-duma-loka	trajectory
+duma-loka	trajectory / route
 gadu-fasa	weight / gravitational force
 gadu-kapa	gravitational field
 fasa-dure	impulse
@@ -966,7 +966,7 @@ ruma-daro	working animal
 ruma-fame	livestock
 ruma-taro	land animal
 doma-kado	left
-doma-kado-no	right
+doma-kado-no	right / law (field)
 duma-kuma	station / terminal
 lodu-beka	editor / word processor
 foma-lodu-beka	code editor
@@ -1026,7 +1026,7 @@ lare-dare	experiment
 foma-bade	law
 pase-pode	right to something
 kare-foma	justice
-bade-saro	government
+bade-saro	government / republic
 dese-saro	election
 dese-pema	vote / to vote
 foma-bosa	crime
@@ -1118,10 +1118,10 @@ delo-nuse	cut / trim / crop
 pado-kore	source
 gade-kare	authentication
 rela-nado	port
-pu-duma	continue / resume / advance
+pu-duma	continue / resume / advance / forward
 pode-beka	license
 beka-dare	print / printing
-luma-duma	browse
+luma-duma	browse / inspect / inspection
 palo-doke	details
 dare-reka	command
 beka-nara	author
@@ -1800,7 +1800,7 @@ bora-daro	sport
 du-naro	match
 kalu-selo	football
 lena-selo	ball
-go-kalu	to jump
+go-kalu	to jump / jump
 sape-lena	race
 faro-kuma	gym
 faro-fela	coach
@@ -1851,7 +1851,7 @@ gade-seta	profile
 kasu-reda	effect
 beka-kema	document
 tabe-sora	layer
-luma-dore	view
+luma-dore	view / appearance
 lobe-dore	mask
 salo-sora	gradient
 mude-dare	fill
@@ -1957,7 +1957,7 @@ lare-pu	prediction
 fena-seta	classify / classification
 reka-galo	suggestion / advice
 maku-reka	gesture
-tada-duma	swipe
+tada-duma	swipe / sliding
 kelo-duma	vibration
 shuse-sone	ringtone
 shuse-gura	answer (a call)
@@ -1996,7 +1996,7 @@ kume-tare-no	scam
 kare-lodu	audit / review
 rela-pode	compatibility
 gule-kade-no	obsolete
-kema-rela	merge
+kema-rela	merge / combine / combination
 loka-fena	deploy
 se-tera-no	asynchronous
 kore-fese	scope
@@ -2016,7 +2016,7 @@ to-kore	destination
 duma-sena	arrow
 kola-raga	grid / tile
 fadu-bure	unlock
-go-gu-telo	invert
+go-gu-telo	invert / flip
 bure-kose	toggle
 bo-fena	include / insert
 po-dare	reduce
@@ -2051,3 +2051,40 @@ seta-dare	group
 palo-dare	divide
 remu-delo	capture
 kuna-suna-po	drizzle
+sufa-bema	area
+telo-beka	edit
+pado-gade	original
+kado-fese	frame
+dase-nuse	spacing
+po-sata	smooth
+po-gama	light
+foma-se	standard
+banu-mode	digital
+telo-dore	transformation
+geru-tora	drive
+sena-telo	encoding
+mora-pado	appear
+mude-fese	saturation
+sone-beka	recording
+kulo-nede	cyan
+rale-kulo	magenta
+fese-fena	define
+fena-pase	assign
+suna-go	float
+so-rela	isolated
+pelo-nara	person in charge
+gade-sena	logo
+pema-palo	distribution
+gade-fena	specify
+dase-kedo	inch
+fure-kedo	degree of temperature / degrees
+loda-kedo	angular degree
+pa-fese	maximum
+po-fese	minimum
+gura-bado	reward
+pode-lare	skill
+luma-feke	viewer
+tora-bosa	detour
+kopa-tera	buffer
+mase-gune	exhausted
+se-tada	match

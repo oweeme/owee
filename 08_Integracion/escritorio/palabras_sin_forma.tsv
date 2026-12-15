@@ -1,11 +1,7 @@
 palabra	apariciones	programas
-pulgadas	355	11
-república	273	6
 directo	185	13
 leer	176	40
-lateral	175	22
 selector	166	24
-trayecto	166	1
 elige	166	9
 medio	148	31
 previa	145	40
@@ -17,84 +13,48 @@ usando	123	24
 alfa	110	15
 escribir	110	30
 sans	110	10
-área	108	37
-máximo	101	32
 directos	98	7
-aspecto	97	45
-edición	96	28
 crea	95	13
 jis	94	9
 escribe	92	10
 usa	91	9
 introducir	91	19
 pkcs	91	10
-original	90	26
 introduzca	88	44
-cuadro	87	19
-izquierdo	87	31
 eloy	85	85
-cuadra	85	85
 actividades	84	34
 net	82	82
 ecuadra	81	81
 eloihr	81	81
 necesita	80	23
-espaciado	78	10
-recompensas	77	7
 javascript	75	14
-suave	73	12
 existe	73	30
-grados	72	16
 marcar	72	18
-habilidades	70	6
 pay	70	7
 alt	68	29
-estándar	67	23
-mínimo	67	27
-máxima	67	21
 info	66	16
-marca	66	19
-digital	66	17
 comprueba	66	10
 transacción	66	7
-habilidad	66	6
-transformación	65	5
-conducir	65	8
 ampliación	64	14
 decodificador	63	1
 filtrar	62	30
 redress	62	8
 ctrl	61	25
 emergente	61	24
-saturación	61	19
-combinación	59	14
 serif	59	10
 árabe	58	9
 chino	58	17
-ligera	58	6
-factor	57	12
 chromeos	57	9
 cvc	56	9
-grabación	55	15
 dvd	55	12
-marco	55	26
 abre	53	15
 lens	53	9
 comprobación	52	17
-visor	52	24
-deslizante	52	10
-cian	52	17
 desarrolladores	52	22
-escoger	51	28
 intercambiar	51	16
-desvío	51	1
-codificación	50	15
-definir	50	26
-búfer	50	16
 hid	50	9
 depuración	49	23
 incorrecto	49	18
-agotado	49	9
 firmware	49	12
 cjk	49	8
 desplazarse	49	9
@@ -102,49 +62,29 @@ kaku	49	7
 falta	48	21
 visualización	48	18
 tor	48	2
-asignar	47	20
 presentación	47	15
-girar	47	15
 ssl	46	14
 omisión	45	28
 ipv	45	6
-coincide	45	22
 chubascos	45	1
 alice	45	1
-adelante	44	18
 pasar	44	13
 admite	44	12
 ortográfica	43	13
 resaltado	43	13
-proporción	43	7
-combinar	43	7
 vuelve	43	8
 funciona	43	10
 ordenador	43	9
-solicitar	42	22
-marcas	42	20
 usado	42	25
-voltear	42	7
 beta	42	11
-trayectos	42	1
 contribución	42	2
-flotante	41	14
 encima	41	20
 informar	41	26
 hsv	41	6
 etsi	41	9
-aislada	41	5
-inspeccionar	41	7
 arial	41	9
-encargado	40	20
-coincidencia	40	21
 midi	40	12
-transformar	40	7
-logotipo	40	10
 preparando	39	15
-salto	39	16
-distribución	39	18
-especificar	39	15
 gélida	39	1
 inhabilitar	39	9
 netscape	39	10
@@ -190,7 +130,6 @@ chaparrones	35	1
 aguanieve	35	1
 heredado	35	8
 dólar	35	2
-coincidencias	34	19
 atributo	34	7
 necesario	34	21
 corrector	34	8
@@ -224,7 +163,6 @@ liberar	31	17
 requiere	31	13
 dinámica	31	6
 use	31	12
-magenta	31	15
 delta	31	9
 variaciones	31	9
 compatibles	31	7
@@ -239,7 +177,6 @@ segmento	30	3
 sim	30	3
 trazar	30	5
 confidencial	30	11
-cuadrados	30	5
 agregar	30	4
 recogida	30	10
 zip	30	9
@@ -285,11 +222,9 @@ resaltar	27	17
 vincular	27	11
 redimensionar	27	7
 algunos	27	11
-turquesa	27	8
 describe	27	7
 conversión	26	10
 enlazar	26	10
-cuadrado	26	12
 administración	26	12
 compatible	26	14
 códec	26	5
@@ -304,7 +239,6 @@ devtools	26	8
 find	26	9
 settings	26	6
 negrita	25	18
-mínima	25	12
 principio	25	14
 mayús	25	11
 empaquetador	25	1
@@ -317,7 +251,6 @@ diferencia	25	10
 anulación	25	9
 listado	25	7
 calculando	25	17
-coinciden	25	15
 ocurrido	25	19
 dev	25	9
 repujado	25	4
@@ -325,7 +258,6 @@ instrucciones	25	10
 caducado	25	11
 dsa	25	9
 update	25	8
-logotipos	25	7
 vencimiento	25	7
 password	25	9
 creación	24	16
@@ -344,7 +276,6 @@ espiral	24	5
 reseñas	24	8
 veinte	24	1
 veinticinco	24	1
-digitales	24	10
 sector	24	4
 dejaste	24	6
 fill	24	8
@@ -395,7 +326,6 @@ leído	22	8
 socket	22	10
 wpa	22	2
 hello	22	9
-común	22	16
 resolviendo	22	10
 emitido	22	10
 difuminar	22	5
@@ -458,7 +388,6 @@ sepia	20	13
 luma	20	6
 varias	20	12
 uid	20	17
-especificado	20	9
 validez	20	11
 enter	20	10
 indicador	20	18
@@ -491,7 +420,6 @@ rtsp	19	1
 mitad	19	11
 guid	19	11
 indica	19	12
-solicitada	19	17
 bazaar	19	1
 fichero	19	6
 nevada	19	3
@@ -545,7 +473,6 @@ kwin	18	13
 empresarial	18	10
 secundaria	18	11
 discover	18	15
-cuadrada	18	14
 gpg	18	5
 arquitectura	18	5
 polígono	18	5
@@ -557,7 +484,6 @@ empaquetar	18	11
 device	18	8
 encuentra	18	9
 siguiendo	18	8
-aislado	18	6
 sign	18	7
 denunciar	18	6
 fix	18	7
@@ -595,7 +521,6 @@ dado	17	13
 david	17	15
 favor	17	10
 service	17	10
-solicitado	17	10
 hsl	17	6
 esquinas	17	8
 compilación	17	10
@@ -628,7 +553,6 @@ independiente	16	15
 spectacle	16	1
 extracción	16	6
 intro	16	15
-suaves	16	5
 mpeg	16	1
 gaussiano	16	5
 instancia	16	12
@@ -645,7 +569,6 @@ puk	16	2
 faltan	16	14
 radial	16	4
 bisel	16	5
-ligero	16	6
 excluir	16	14
 proximidades	16	1
 soleado	16	7
@@ -659,7 +582,6 @@ fino	16	10
 inclinar	16	5
 aerógrafo	16	3
 elíptica	16	12
-solicitando	16	8
 recomendaciones	16	8
 ten	16	9
 mensual	16	8
@@ -687,7 +609,6 @@ lanzador	15	9
 aaaa	15	10
 analógico	15	2
 dañado	15	14
-detallada	15	8
 genérico	15	10
 alemán	15	9
 hebreo	15	12
@@ -718,7 +639,6 @@ unicode	15	4
 ventisca	15	2
 relieve	15	5
 creador	15	5
-pulgada	15	5
 alrededor	15	5
 categorías	15	10
 nueve	15	3
@@ -742,7 +662,6 @@ unirme	15	5
 actualizador	15	5
 filled	15	6
 summary	15	6
-cuadros	14	6
 positivo	14	7
 integrada	14	12
 obtención	14	8
@@ -805,7 +724,6 @@ justo	14	7
 nearby	14	7
 compromiso	14	9
 comprobador	14	7
-aparece	14	7
 doodle	14	7
 leída	14	7
 inténtalo	14	6
@@ -857,7 +775,6 @@ reordenar	13	3
 inválido	13	8
 ocho	13	2
 aparecerá	13	8
-deslizamiento	13	5
 conectores	13	9
 tinta	13	3
 óleo	13	9
@@ -919,7 +836,6 @@ sftp	12	4
 generado	12	5
 order	12	8
 encontró	12	8
-laterales	12	11
 desprender	12	5
 medieval	12	4
 usados	12	8
@@ -985,7 +901,6 @@ show	12	7
 interesa	12	6
 desfijado	12	6
 desplazarte	12	6
-aisladas	12	4
 something	12	7
 went	12	7
 wrong	12	7
@@ -1019,7 +934,6 @@ geometría	11	8
 georgiano	11	9
 inseguro	11	6
 ruso	11	10
-grado	11	4
 core	11	9
 tree	11	11
 medidor	11	11
@@ -1045,7 +959,6 @@ tablero	11	5
 matthias	11	8
 emparejar	11	10
 desfase	11	3
-áreas	11	4
 cubo	11	4
 taman	11	3
 iluminación	11	6
@@ -1167,7 +1080,6 @@ credenciales	10	10
 pasivo	10	4
 especificó	10	6
 emisor	10	10
-especificada	10	6
 flatpak	10	6
 recorrido	10	9
 cie	10	3
@@ -1182,13 +1094,10 @@ srgb	10	5
 ifs	10	1
 revelación	10	10
 pro	10	9
-combinada	10	3
 document	10	7
-transformaciones	10	2
 gib	10	5
 matar	10	8
 estaba	10	8
-solicita	10	8
 sup	10	1
 apaisado	10	3
 interletraje	10	1
@@ -1205,7 +1114,6 @@ sustraer	10	2
 reinstalar	10	9
 off	10	7
 importador	10	9
-asignada	10	8
 énfasis	10	10
 particular	10	1
 insuficientes	10	8
@@ -1295,7 +1203,6 @@ universal	9	4
 urdu	9	9
 org	9	8
 vietnamita	9	8
-coincidir	9	6
 decoración	9	8
 córdoba	9	9
 cree	9	8
@@ -1318,7 +1225,6 @@ lab	9	5
 pudieron	9	7
 estructuras	9	8
 haya	9	8
-marcos	9	6
 cirílico	9	5
 medición	9	4
 dom	9	9
@@ -1328,7 +1234,6 @@ helado	9	9
 aumento	9	3
 fractales	9	3
 convolución	9	4
-mínimos	9	9
 magnitud	9	4
 adobe	9	5
 renderizar	9	5
@@ -1447,9 +1352,7 @@ ocsp	9	9
 rechazo	9	9
 facturación	9	7
 websites	9	9
-agotadas	9	9
 serialización	9	9
-combinados	9	9
 ash	9	9
 atrasado	9	9
 dañino	9	9
@@ -1569,7 +1472,6 @@ permanecer	8	8
 emparejamiento	8	8
 trasera	8	8
 gps	8	6
-ligeros	8	1
 nuboso	8	1
 escasos	8	2
 bpc	8	1
@@ -1601,7 +1503,6 @@ existentes	8	2
 granulado	8	2
 language	8	7
 opentype	8	1
-combinaciones	8	3
 melón	8	8
 acortar	8	7
 modificadoras	8	5
@@ -1609,15 +1510,12 @@ divisas	8	6
 alojamiento	8	5
 simetría	8	2
 activate	8	7
-detalladas	8	8
 gegl	8	2
 supernova	8	2
 sugerido	8	8
 retirado	8	8
 dbx	8	1
-proporciones	8	4
 parásito	8	1
-combinado	8	8
 appstream	8	3
 pág	8	2
 onzas	8	1
@@ -1690,7 +1588,6 @@ gwei	8	2
 nonce	8	2
 gastos	8	2
 metamask	8	2
-responsable	7	7
 implementación	7	5
 preparado	7	7
 plegado	7	2
@@ -1703,7 +1600,6 @@ inteligente	7	5
 adaptación	7	5
 markdown	7	7
 asociaciones	7	3
-distribuciones	7	4
 representación	7	5
 argentina	7	5
 venezuela	7	3
@@ -1724,7 +1620,6 @@ molestar	7	3
 ocr	7	2
 anotar	7	7
 inicializando	7	6
-definida	7	6
 ethernet	7	2
 bloq	7	5
 horizonte	7	3
@@ -1746,14 +1641,12 @@ seg	7	4
 skip	7	7
 eastern	7	3
 last	7	4
-codificado	7	2
 complejidad	7	3
 estonio	7	7
 sdp	7	1
 fifo	7	3
 gradiente	7	2
 duro	7	6
-giro	7	4
 islandés	7	7
 max	7	6
 indonesio	7	7
@@ -1776,7 +1669,6 @@ analógica	7	4
 azulado	7	7
 confiar	7	6
 vdpau	7	1
-detalle	7	3
 shell	7	4
 hex	7	5
 sugerida	7	7
@@ -1848,7 +1740,6 @@ tradicional	7	7
 inglete	7	1
 imperial	7	4
 aclarar	7	4
-desviar	7	2
 selectores	7	2
 orgánico	7	7
 preparar	7	6
@@ -2091,14 +1982,12 @@ kinyarwanda	6	6
 trozo	6	2
 malayo	6	6
 maltés	6	6
-máximos	6	4
 púrpura	6	3
 trasero	6	3
 sánscrito	6	6
 descubrimiento	6	2
 indicar	6	3
 nitidez	6	5
-definido	6	5
 diapositivas	6	4
 somalí	6	6
 granularidad	6	4
@@ -2169,7 +2058,6 @@ barnsley	6	2
 cilindro	6	2
 destello	6	1
 doblar	6	3
-cián	6	2
 dde	6	2
 hiperbólico	6	2
 wmf	6	2
@@ -2784,7 +2672,6 @@ fichas	5	4
 calibrar	5	3
 encuentre	5	3
 led	5	3
-búferes	5	1
 recoge	5	1
 indexados	5	2
 encontraron	5	4
@@ -3026,7 +2913,6 @@ codec	4	1
 comedia	4	4
 compensar	4	3
 compresor	4	2
-coincidan	4	3
 country	4	4
 culto	4	4
 direct	4	1
@@ -3040,7 +2926,6 @@ picos	4	2
 librería	4	2
 megagraves	4	1
 reverberación	4	1
-codificando	4	1
 productor	4	3
 agudos	4	2
 gop	4	1
@@ -3076,7 +2961,6 @@ srt	4	1
 xcb	4	1
 temporada	4	4
 numeración	4	4
-defina	4	3
 sigma	4	4
 clarear	4	2
 clip	4	3
@@ -3365,7 +3249,6 @@ resuelto	4	4
 subsistema	4	4
 cmy	4	3
 prototipo	4	2
-especifica	4	3
 frontal	4	2
 adhesión	4	2
 renovar	4	3
@@ -3386,7 +3269,6 @@ ventoso	4	1
 tornado	4	1
 espesa	4	2
 nevadas	4	2
-ligeras	4	1
 kwalletd	4	3
 tmño	4	1
 direccio	4	2
@@ -3520,10 +3402,8 @@ webdav	4	2
 nate	4	4
 graham	4	4
 almacenado	4	1
-detallado	4	3
 quemar	4	1
 anclas	4	1
-voltea	4	1
 edmundson	4	4
 impr	4	2
 pant	4	2
@@ -3576,7 +3456,6 @@ anclaje	4	3
 muestran	4	3
 keep	4	2
 set	4	4
-aparecen	4	3
 compruebe	4	3
 gost	4	2
 exponer	4	1
@@ -3654,7 +3533,6 @@ erc	4	2
 ingresa	4	2
 propuesto	4	2
 eth	4	2
-solicitados	4	2
 portafolio	4	2
 firmantes	4	2
 sysvar	4	2
@@ -3714,7 +3592,6 @@ gigantesco	3	2
 rectas	3	2
 milisegundo	3	2
 videocaptura	3	3
-específica	3	1
 xbox	3	2
 atm	3	2
 subclase	3	1
@@ -3949,7 +3826,6 @@ extendidos	3	3
 enumeración	3	3
 geert	3	2
 jansen	3	2
-emblemas	3	3
 hddvd	3	1
 pda	3	3
 udi	3	3
@@ -4068,13 +3944,11 @@ aborigen	3	2
 coloreada	3	3
 yeso	3	1
 crema	3	1
-comunes	3	3
 cónico	3	1
 draw	3	1
 lava	3	2
 poisson	3	1
 cuneiforme	3	3
-define	3	3
 deseret	3	3
 diagonales	3	2
 dingbats	3	1
@@ -4643,7 +4517,6 @@ roland	2	2
 pabel	2	2
 scott	2	2
 manson	2	2
-codificar	2	2
 sebastian	2	2
 imprimibles	2	2
 hausmann	2	2
@@ -4785,7 +4658,6 @@ anime	2	2
 transponer	2	1
 remote	2	1
 arabic	2	1
-asigna	2	1
 back	2	1
 autocorregir	2	2
 representador	2	1
@@ -4818,7 +4690,6 @@ omx	2	1
 encapsulamiento	2	1
 esencial	2	2
 exhaustiva	2	1
-flotar	2	2
 fluidsynth	2	1
 emitible	2	1
 frame	2	1
@@ -4831,7 +4702,6 @@ hierba	2	2
 greek	2	1
 hal	2	2
 hlsl	2	1
-manejar	2	2
 hebrew	2	1
 anfitrión	2	2
 isdb	2	1
@@ -4875,7 +4745,6 @@ pseudo	2	1
 rms	2	1
 atom	2	2
 rtcp	2	1
-grabaciones	2	1
 retro	2	2
 finder	2	1
 srtp	2	1
@@ -5780,7 +5649,6 @@ renovación	2	1
 eula	2	1
 alpine	2	1
 autoedición	2	2
-visores	2	2
 gpl	2	2
 packageid	2	2
 restringida	2	2
@@ -5791,7 +5659,6 @@ polímero	2	2
 cadmio	2	2
 bktr	2	1
 bálticos	2	2
-agotada	2	1
 probablemente	2	1
 entrará	2	1
 kwinscript	2	2
@@ -5799,7 +5666,6 @@ thompson	2	1
 excluyente	2	2
 richard	2	2
 moore	2	2
-volteada	2	1
 confidenciales	2	2
 lun	2	2
 sáb	2	2
@@ -5978,11 +5844,9 @@ digimemo	2	1
 dhw	2	1
 arg	2	1
 colorimetría	2	1
-izquierdos	2	1
 acople	2	1
 monocromático	2	2
 alfabética	2	2
-aparecer	2	2
 diámetro	2	1
 atracción	2	1
 repulsión	2	1
@@ -6018,7 +5882,6 @@ discreto	2	1
 convirtiendo	2	2
 convolucionado	2	1
 vonkoch	2	1
-desvió	2	1
 arcos	2	1
 continuos	2	1
 plástico	2	1
@@ -6087,7 +5950,6 @@ beamer	2	1
 pstricks	2	1
 remapeado	2	1
 extended	2	1
-flotada	2	1
 lepcha	2	2
 lino	2	1
 lisu	2	2
@@ -6098,7 +5960,6 @@ mandeo	2	2
 maniqueo	2	2
 mni	2	1
 plastilina	2	1
-máximas	2	2
 meitei	2	2
 mayek	2	2
 derretido	2	1
@@ -6120,7 +5981,6 @@ posicionada	2	1
 realistas	2	1
 octaedro	2	1
 alternas	2	1
-desvíos	2	2
 ogham	2	2
 chiki	2	2
 redundantes	2	2
@@ -6276,7 +6136,6 @@ autorizando	2	1
 aprox	2	2
 recreativa	2	2
 dualshock	2	1
-liso	2	2
 toque	2	2
 apellido	2	2
 perceptiva	2	1
@@ -6594,7 +6453,6 @@ rods	2	1
 perches	2	1
 poles	2	1
 rydbergs	2	1
-cuadradas	2	1
 estatvoltios	2	1
 stone	2	1
 cucharada	2	1
@@ -6772,8 +6630,6 @@ garabato	2	1
 favorita	2	2
 garabateado	2	1
 asc	2	2
-saltos	2	2
-factores	2	1
 abril	2	2
 agosto	2	2
 convencional	2	1
@@ -6912,7 +6768,6 @@ alsaciano	2	2
 tailandeses	2	2
 tlingit	2	2
 tupi	2	2
-codificados	2	2
 volapük	2	2
 wakashas	2	2
 wolaita	2	2
@@ -6931,7 +6786,6 @@ initramfs	2	1
 imgur	2	1
 desechar	2	1
 críticas	2	2
-asignados	2	1
 cifrador	2	1
 evaluación	2	1
 freebsd	2	2
@@ -6985,7 +6839,6 @@ rebotantes	2	1
 rectificar	2	1
 completación	2	1
 incrustadas	2	1
-ediciones	2	2
 arj	2	1
 corporation	2	1
 rastreador	2	2
@@ -7747,7 +7600,6 @@ etapa	1	1
 malagaso	1	1
 trasminisiones	1	1
 matroska	1	1
-maxima	1	1
 sobresalto	1	1
 foundation	1	1
 transform	1	1
@@ -7842,7 +7694,6 @@ raeto	1	1
 romance	1	1
 rave	1	1
 intermedia	1	1
-grabacion	1	1
 fluctuaciones	1	1
 referido	1	1
 release	1	1
@@ -8060,7 +7911,6 @@ nno	1	1
 sso	1	1
 ono	1	1
 temporizadores	1	1
-agotarse	1	1
 deslice	1	1
 gnr	1	1
 sae	1	1
@@ -8130,7 +7980,6 @@ dselect	1	1
 ingresando	1	1
 retenidos	1	1
 purga	1	1
-normas	1	1
 admitidos	1	1
 actualizarán	1	1
 provisiones	1	1
@@ -8192,7 +8041,6 @@ kdeconnectd	1	1
 peticiones	1	1
 title	1	1
 ansi	1	1
-cían	1	1
 posiblemente	1	1
 driver	1	1
 sobreimpresión	1	1
@@ -8214,7 +8062,6 @@ winid	1	1
 pasiva	1	1
 arreglista	1	1
 letrista	1	1
-originales	1	1
 traducibles	1	1
 traspuesta	1	1
 transversada	1	1
@@ -8297,7 +8144,6 @@ handkerchief	1	1
 herradura	1	1
 hacen	1	1
 arrojadas	1	1
-aislar	1	1
 tapas	1	1
 interaccio	1	1
 mcu	1	1
@@ -8364,7 +8210,6 @@ reordenando	1	1
 reflectividad	1	1
 colorizado	1	1
 reemplazo	1	1
-definidos	1	1
 releer	1	1
 arcosegundo	1	1
 arcosegundos	1	1
@@ -8694,7 +8539,6 @@ salvajes	1	1
 políedro	1	1
 europe	1	1
 sobrescrito	1	1
-definidas	1	1
 dublin	1	1
 pmm	1	1
 rastrear	1	1
@@ -8786,7 +8630,6 @@ cuantificación	1	1
 coloreadas	1	1
 cols	1	1
 diacríticas	1	1
-combinando	1	1
 ppt	1	1
 condicional	1	1
 contrastado	1	1
@@ -9118,7 +8961,6 @@ saurashtra	1	1
 guines	1	1
 redondeados	1	1
 limpiador	1	1
-desviados	1	1
 polilíneas	1	1
 llenar	1	1
 secuencialmente	1	1
@@ -9339,7 +9181,6 @@ ponderar	1	1
 anisotrópico	1	1
 explosión	1	1
 disipador	1	1
-transformada	1	1
 cartesiano	1	1
 chebyshev	1	1
 abrazadera	1	1
@@ -9366,7 +9207,6 @@ gaussiana	1	1
 bayern	1	1
 sinusoidales	1	1
 complejas	1	1
-manejan	1	1
 multigrade	1	1
 deluxe	1	1
 juntas	1	1
@@ -9546,7 +9386,6 @@ ima	1	1
 jitter	1	1
 abscisa	1	1
 elevarse	1	1
-volteado	1	1
 incongruencia	1	1
 remapear	1	1
 deserializar	1	1
@@ -9554,7 +9393,6 @@ feather	1	1
 parecer	1	1
 volteo	1	1
 martiz	1	1
-volteando	1	1
 realizado	1	1
 ilustración	1	1
 manipulación	1	1
@@ -9602,7 +9440,6 @@ borronear	1	1
 enderezado	1	1
 alineacio	1	1
 circundante	1	1
-transformando	1	1
 sessionrc	1	1
 pulidos	1	1
 igu	1	1
@@ -9614,7 +9451,6 @@ xyy	1	1
 míninmo	1	1
 spikes	1	1
 posicionado	1	1
-espaciados	1	1
 punteados	1	1
 acumulados	1	1
 asínc	1	1
@@ -10251,7 +10087,6 @@ reinstalados	1	1
 reempaquetado	1	1
 actuadores	1	1
 enumerando	1	1
-definiendo	1	1
 pkgcli	1	1
 comenzando	1	1
 insertó	1	1
@@ -10294,7 +10129,6 @@ camboyanos	1	1
 semejantes	1	1
 enlaza	1	1
 entonación	1	1
-espaciada	1	1
 oblicua	1	1
 subrogar	1	1
 singalés	1	1
@@ -10315,7 +10149,6 @@ astals	1	1
 tachar	1	1
 dvipng	1	1
 cades	1	1
-digitalmente	1	1
 enrico	1	1
 ros	1	1
 eugene	1	1
@@ -10369,7 +10202,6 @@ denominadores	1	1
 autoconversión	1	1
 biyectiva	1	1
 circunflejo	1	1
-combinadas	1	1
 actial	1	1
 denominador	1	1
 exacto	1	1
@@ -10556,12 +10388,9 @@ xfree	1	1
 distrobox	1	1
 kitty	1	1
 sabe	1	1
-suavemente	1	1
 wcwidth	1	1
-lisos	1	1
 solarizado	1	1
 solarizada	1	1
-area	1	1
 toolbox	1	1
 xmlcheck	1	1
 isaac	1	1
@@ -10693,7 +10522,6 @@ fossil	1	1
 rectificando	1	1
 gitignore	1	1
 head	1	1
-transforma	1	1
 dispone	1	1
 corporación	1	1
 piso	1	1
@@ -11067,7 +10895,6 @@ comunicarse	1	1
 chateando	1	1
 perpetuar	1	1
 mensajero	1	1
-conduciendo	1	1
 conveniente	1	1
 ntarjeta	1	1
 regístrese	1	1
@@ -11104,7 +10931,6 @@ decorar	1	1
 complicar	1	1
 formalidad	1	1
 coloquial	1	1
-solicite	1	1
 numerada	1	1
 alcanzadas	1	1
 reformule	1	1
