@@ -123,7 +123,7 @@ COMPUESTOS += [
  ("cho-be","bit (0-1)",INF,HW),("du-banu","binario (número dos)",INF,HW),
  # programacion
  ("mado-foma","programa / software (reglas de cálculo)",INF,PR),("mode-mado","algoritmo (método de cálculo)",INF,PR),("foma-beka","código (regla escrita)",INF,PR),
- ("foma-reka","lenguaje de programación (comunicación de reglas)",INF,PR),("mado-nara","programador (persona del cálculo)",INF,PR),("nara-kade","usuario (persona que usa)",INF,PR),
+ ("foma-reka","lenguaje de programación (comunicación de reglas)",INF,PR),("mado-nara","programador / desarrollador (persona del cálculo)",INF,PR),("nara-kade","usuario (persona que usa)",INF,PR),
  ("kema-dore","clase (forma de objeto)",INF,PR),("funa-kema","método de objeto (función de objeto)",INF,PR),("doke-dore","tipo de dato (forma de datos)",INF,PR),
  ("mado-seta","biblioteca de código (conjunto de código)",INF,PR),("mado-dare","ejecutar (hacer el cálculo)",INF,PR),("beka-telo","compilar (cambiar la escritura)",INF,PR),
  ("ke-no","si no (else)",INF,PR),("tare-no","falso / mentira (no verdad)",INF,PR),("telo-tera","evento (cambio en el tiempo)",INF,PR),("sape-mado","rendimiento (velocidad de cálculo)",INF,PR),
@@ -139,7 +139,7 @@ COMPUESTOS += [
  # seguridad
  ("sena-fadu","contraseña (signo de seguridad)",INF,SE),("doke-kose","cifrar (datos cerrados)",INF,SE),("doke-bure","descifrar (datos abiertos)",INF,SE),
  # calidad y depuracion
- ("kare-no","error / fallo / fallar (no corrección)",INF,DE),("bomo-kera","depurar (obtener el bug)",INF,DE),("kare-mede","prueba / test / comprobar / verificar (medir la corrección)",INF,DE),
+ ("kare-no","error / fallo / fallar / incorrecto (no corrección)",INF,DE),("bomo-kera","depurar (obtener el bug)",INF,DE),("kare-mede","prueba / test / comprobar / verificar (medir la corrección)",INF,DE),
  # inteligencia artificial
  ("meka-rena","inteligencia artificial (máquina que piensa)",INF,IA),("meka-tase","aprendizaje automático (máquina que aprende)",INF,IA),("doke-fela","datos de entrenamiento (datos que enseñan)",INF,IA),
 ]
@@ -407,7 +407,7 @@ COMPUESTOS += [
  ("rela-dare","conectar (hacer unión)",L5,"Interfaz"),
  ("nume-seta","preferencias (conjunto de deseos)",L5,"Interfaz"),
  ("go-bado","prioridad (valor alto)",L5,"Interfaz"),
- ("delo-mado","filtro (proceso de selección)",L5,"Interfaz"),
+ ("delo-mado","filtro / filtrar (proceso de selección)",L5,"Interfaz"),
  ("sena-gore-po","icono (signo pequeño)",L5,"Interfaz"),
  ("meka-ko","automático / automáticamente (hecho por la máquina)",L5,"Interfaz"),
  ("delo-nuse","cortar / recortar (tomar y dejar vacío)",L5,"Interfaz"),
@@ -483,7 +483,7 @@ COMPUESTOS += [
  ("saro-pema","compartir (dar a la comunidad)",L7,"Vida diaria 2"),
  ("rela-bosa","desconectar (romper la unión)",L7,"Vida diaria 2"),
  ("sena-nara-telo","renombrar (cambiar el nombre)",L7,"Vida diaria 2"),
- ("loke-pema","mostrar (dar al ojo)",L7,"Vida diaria 2"),
+ ("loke-pema","mostrar / visualizar / visualización (dar al ojo)",L7,"Vida diaria 2"),
  ("loke-kose","ocultar (cerrar al ojo)",L7,"Vida diaria 2"),
 ]
 
@@ -1619,7 +1619,7 @@ COMPUESTOS += [
  ("ka-doke","consulta (pregunta de datos)",L_IT,"Datos"),
  ("fese-sena","separador (signo del límite)",L_IT,"Datos"),
  ("kare-dare","ajustar / ajuste (hacer correcto)",L_IT,"Interfaz"),
- ("paku-no","ignorar / omitir (sin atención)",L_IT,"Interfaz"),
+ ("paku-no","ignorar / omitir / omisión (sin atención)",L_IT,"Interfaz"),
 ]
 
 # Lote 25 narrativa: generado con analizar_it.py desde propuestas (contexto = dominio en que se usa). Compuestos de 2-3 elementos con raíces existentes.
@@ -1668,7 +1668,7 @@ COMPUESTOS += [
 # Lote 27 navegadores y apps del equipo: generado con analizar_it.py desde propuestas (contexto = dominio en que se usa). Compuestos de 2-3 elementos con raíces existentes.
 L_IT = "Lote 27 navegadores y apps del equipo"
 COMPUESTOS += [
- ("rela-duma","navegar / navegación (moverse por la conexión)",L_IT,"Web"),
+ ("rela-duma","navegar / navegación / desplazar / desplazarse (moverse por la conexión)",L_IT,"Web"),
  ("kefe-fena","fijar (poner soporte)",L_IT,"Interfaz"),
  ("duma-ko","seguir (moverse con)",L_IT,"Interfaz"),
  ("remu-sone","multimedia (imagen y sonido)",L_IT,"Multimedia"),
@@ -1740,7 +1740,7 @@ COMPUESTOS += [
  ("telo-dore","transformacion / transformar",L_IT,"Interfaz"),
  ("geru-tora","conducir / manejar un vehiculo",L_IT,"Interfaz"),
  ("sena-telo","codificacion / codificar",L_IT,"Datos"),
- ("mora-pado","aparecer / emerger",L_IT,"Interfaz"),
+ ("mora-pado","aparecer / emerger / emergente",L_IT,"Interfaz"),
  ("mude-fese","saturacion / saturado",L_IT,"Interfaz"),
  ("sone-beka","grabacion / grabar sonido",L_IT,"Interfaz"),
  ("kulo-nede","cian / turquesa",L_IT,"Interfaz"),
@@ -1765,4 +1765,16 @@ COMPUESTOS += [
  ("kopa-tera","bufer / memoria temporal",L_IT,"Datos"),
  ("mase-gune","agotado / agotarse",L_IT,"Interfaz"),
  ("se-tada","coincidir / coincidencia",L_IT,"Interfaz"),
+]
+
+# L_IT: generado con analizar_it.py desde propuestas (contexto = dominio en que se usa). Compuestos de 2-3 elementos con raíces existentes.
+L_IT = "L_IT"
+COMPUESTOS += [
+ ("tora-kare","directo / recto",L_IT,"Interfaz"),
+ ("dese-feke","selector",L_IT,"Interfaz"),
+ ("pa-bade","principal",L_IT,"Interfaz"),
+ ("daro-duma","actividad",L_IT,"Interfaz"),
+ ("sena-fena","marcar / marca",L_IT,"Interfaz"),
+ ("beka-kare","ortografia / ortografico",L_IT,"Interfaz"),
+ ("suna-faro","chubasco / aguacero",L_IT,"Interfaz"),
 ]

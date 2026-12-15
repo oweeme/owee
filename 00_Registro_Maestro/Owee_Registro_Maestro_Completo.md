@@ -1809,3 +1809,10 @@ El sitio tiene ahora **228 textos en Owee** (`07_Sitio_Web/ui_owee*.tsv`, valida
 - Cobertura de interfaz real: 73,0 % → 75,4 % (faltan ≈182 palabras para el 80 %).
 - Pendientes de aprobación del autor: alias de raíces lodu (leer), beka (escribir), dare (crear), moke (necesitar), daro (funcionar), kume (intercambiar) y kume-fedo (transacción).
 - Aplicados con aprobación del autor: lodu «leer», beka «escribir», dare «crear», moke «necesitar», daro «funcionar», kume «intercambiar», kume-fedo «transacción». Cobertura de interfaz 75,8 %.
+
+## 118. Lote 30: formas conjugadas, préstamos y palabras frecuentes de interfaz
+
+- `cobertura_interfaz.py`: las formas conjugadas cortas (crea, usa) y los sustantivos en -ción/-ador remiten ahora a su verbo (ampliación → ampliar).
+- 7 compuestos nuevos (directo, selector, principal, actividad, marcar, ortografía, chubasco), 8 glosas ampliadas (programador/desarrollador, filtrar, emergente, desplazarse, incorrecto, visualizar, omisión) y 22 préstamos más (JavaScript, Ctrl, DVD, SSL, Firmware, Tor…).
+- Cobertura de interfaz 75,8 % → 77,7 % (faltan ≈95 palabras para el 80 %).
+- Pendiente de aprobación: `mora` «existir» (raíz base; no aplicada).

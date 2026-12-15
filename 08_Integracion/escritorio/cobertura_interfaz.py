@@ -56,8 +56,15 @@ if (DATOS / "prestamos_tecnicos.tsv").exists():
 def lemas(w):
     """Formas candidatas de una palabra española: ella misma y su probable forma de diccionario."""
     c = [sa(w)]; w = c[0]
-    if len(w) > 4 and w[-1] in "ae": c += [w[:-1] + x for x in ("ar", "er", "ir")]      # imperativo / 3.ª persona: elige, activa
+    if len(w) > 3 and w[-1] in "ae": c += [w[:-1] + x for x in ("ar", "er", "ir")]      # imperativo / 3.ª persona: elige, activa
     if len(w) > 5 and w.endswith(("an", "en")): c += [w[:-2] + x for x in ("ar", "er", "ir")]
+    for suf in ("acion", "ucion", "icion"):
+        if w.endswith(suf) or w.endswith(suf + "es"):
+            r = w[:w.index(suf)] if w.endswith(suf) else w[:-len(suf) - 2]
+            c += [r + "ar", r + "er", r + "ir"] if len(r) > 2 else []
+    for suf in ("ador", "adores", "edor", "idor"):
+        if w.endswith(suf) and len(w) > len(suf) + 2:
+            r = w[:-len(suf)]; c += [r + "ar", r + "er", r + "ir"]
     if w.endswith("ones"): c += [w[:-2], w[:-4] + "ón"]
     if w.endswith("ces"): c.append(w[:-3] + "z")
     if w.endswith("es"): c.append(w[:-2])

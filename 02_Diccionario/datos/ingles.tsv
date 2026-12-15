@@ -750,7 +750,7 @@ mado-foma	program / software
 mode-mado	algorithm
 foma-beka	code
 foma-reka	programming language
-mado-nara	programmer
+mado-nara	programmer / developer
 nara-kade	user
 kema-dore	class
 funa-kema	object method
@@ -785,7 +785,7 @@ reka-rela	email / mail
 sena-fadu	password
 doke-kose	to encrypt
 doke-bure	to decrypt
-kare-no	error / failure / fail
+kare-no	error / failure / fail / incorrect
 bomo-kera	to debug
 kare-mede	test / check / verify
 meka-rena	artificial intelligence
@@ -1173,7 +1173,7 @@ tare-dare	confirm
 saro-pema	share
 rela-bosa	disconnect
 sena-nara-telo	rename
-loke-pema	show
+loke-pema	show / display
 loke-kose	hide
 pume-kore	dining room
 suna-gase	wash
@@ -1967,7 +1967,7 @@ mede-doke	metric
 ka-doke	query
 fese-sena	separator
 kare-dare	adjust
-paku-no	ignore / skip
+paku-no	ignore / skip / omission
 suma-kema	living being
 suma-no	dead
 salo-lobe	shadow
@@ -2001,7 +2001,7 @@ loka-fena	deploy
 se-tera-no	asynchronous
 kore-fese	scope
 sena-kore	reference
-rela-duma	navigate
+rela-duma	navigate / scroll
 kefe-fena	pin
 duma-ko	follow
 remu-sone	multimedia
@@ -2063,7 +2063,7 @@ banu-mode	digital
 telo-dore	transformation
 geru-tora	drive
 sena-telo	encoding
-mora-pado	appear
+mora-pado	appear / pop-up
 mude-fese	saturation
 sone-beka	recording
 kulo-nede	cyan
@@ -2088,3 +2088,10 @@ tora-bosa	detour
 kopa-tera	buffer
 mase-gune	exhausted
 se-tada	match
+tora-kare	direct
+dese-feke	selector
+pa-bade	main
+daro-duma	activity
+sena-fena	mark
+beka-kare	spelling
+suna-faro	downpour

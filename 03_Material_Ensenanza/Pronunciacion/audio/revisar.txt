@@ -50,3 +50,6 @@ pema-palo
 gade-fena
 gura-bado
 pode-lare
+pa-bade
+daro-duma
+beka-kare
