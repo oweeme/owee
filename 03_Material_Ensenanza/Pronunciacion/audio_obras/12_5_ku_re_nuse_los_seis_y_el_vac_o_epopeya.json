@@ -1,0 +1,397 @@
+{
+ "titulo": "12.5 Ku re nuse — *Los seis y el vacío* (epopeya)",
+ "voz": "es_MX-claude-high",
+ "duracion": 132.7,
+ "versos": [
+  {
+   "verso": "nuse mora",
+   "inicio": 0.0,
+   "fin": 0.81
+  },
+  {
+   "verso": "sone no",
+   "inicio": 1.26,
+   "fin": 1.92
+  },
+  {
+   "verso": "salo no",
+   "inicio": 2.37,
+   "fin": 3.0
+  },
+  {
+   "verso": "kema no",
+   "inicio": 3.45,
+   "fin": 4.13
+  },
+  {
+   "verso": "nuse reka no",
+   "inicio": 4.58,
+   "fin": 5.58
+  },
+  {
+   "verso": "nuse pado no",
+   "inicio": 6.03,
+   "fin": 7.03
+  },
+  {
+   "verso": "nuse gune no",
+   "inicio": 7.48,
+   "fin": 8.52
+  },
+  {
+   "verso": "nuse sura-gura",
+   "inicio": 9.52,
+   "fin": 10.63
+  },
+  {
+   "verso": "salo mora",
+   "inicio": 11.08,
+   "fin": 11.87
+  },
+  {
+   "verso": "salo bo, bore mora",
+   "inicio": 12.32,
+   "fin": 14.0
+  },
+  {
+   "verso": "du mora",
+   "inicio": 14.45,
+   "fin": 15.11
+  },
+  {
+   "verso": "salo ko bore rela",
+   "inicio": 15.56,
+   "fin": 16.98
+  },
+  {
+   "verso": "ga mora",
+   "inicio": 17.43,
+   "fin": 18.1
+  },
+  {
+   "verso": "ga kema-fese pema",
+   "inicio": 18.55,
+   "fin": 19.85
+  },
+  {
+   "verso": "taro mora",
+   "inicio": 20.85,
+   "fin": 21.56
+  },
+  {
+   "verso": "suna mora",
+   "inicio": 22.01,
+   "fin": 22.81
+  },
+  {
+   "verso": "pore mora",
+   "inicio": 23.26,
+   "fin": 24.03
+  },
+  {
+   "verso": "sura mora",
+   "inicio": 24.48,
+   "fin": 25.25
+  },
+  {
+   "verso": "salo mora",
+   "inicio": 25.7,
+   "fin": 26.49
+  },
+  {
+   "verso": "bore mora",
+   "inicio": 26.94,
+   "fin": 27.71
+  },
+  {
+   "verso": "ku mora",
+   "inicio": 28.16,
+   "fin": 28.84
+  },
+  {
+   "verso": "pore pe reka",
+   "inicio": 29.84,
+   "fin": 30.79
+  },
+  {
+   "verso": "«me faro-pa",
+   "inicio": 31.24,
+   "fin": 32.18
+  },
+  {
+   "verso": "me kema-fese kade",
+   "inicio": 32.63,
+   "fin": 34.03
+  },
+  {
+   "verso": "me bade»",
+   "inicio": 34.48,
+   "fin": 35.15
+  },
+  {
+   "verso": "sura reka",
+   "inicio": 36.15,
+   "fin": 36.92
+  },
+  {
+   "verso": "«me duma",
+   "inicio": 37.37,
+   "fin": 38.05
+  },
+  {
+   "verso": "me kema-fese to duma",
+   "inicio": 38.5,
+   "fin": 40.17
+  },
+  {
+   "verso": "me bade»",
+   "inicio": 40.62,
+   "fin": 41.29
+  },
+  {
+   "verso": "salo reka",
+   "inicio": 42.29,
+   "fin": 43.02
+  },
+  {
+   "verso": "«me kema-fese luma",
+   "inicio": 43.47,
+   "fin": 44.74
+  },
+  {
+   "verso": "me bade»",
+   "inicio": 45.19,
+   "fin": 45.85
+  },
+  {
+   "verso": "bore reka",
+   "inicio": 46.85,
+   "fin": 47.63
+  },
+  {
+   "verso": "«me kema-fese lobe",
+   "inicio": 48.08,
+   "fin": 49.33
+  },
+  {
+   "verso": "me bade»",
+   "inicio": 49.78,
+   "fin": 50.44
+  },
+  {
+   "verso": "taro-go sone-nuse",
+   "inicio": 51.44,
+   "fin": 52.64
+  },
+  {
+   "verso": "suna reka no",
+   "inicio": 53.09,
+   "fin": 54.06
+  },
+  {
+   "verso": "pore taro-go delo nume",
+   "inicio": 55.06,
+   "fin": 56.58
+  },
+  {
+   "verso": "pore taro-go bo mora",
+   "inicio": 57.03,
+   "fin": 58.45
+  },
+  {
+   "verso": "pore faro-pa",
+   "inicio": 58.9,
+   "fin": 59.91
+  },
+  {
+   "verso": "pore kema-fese kade",
+   "inicio": 60.36,
+   "fin": 61.82
+  },
+  {
+   "verso": "pore kema-fese delo",
+   "inicio": 62.27,
+   "fin": 63.6
+  },
+  {
+   "verso": "pore faro no",
+   "inicio": 64.05,
+   "fin": 64.91
+  },
+  {
+   "verso": "pore gune",
+   "inicio": 65.36,
+   "fin": 66.19
+  },
+  {
+   "verso": "taro-go mora",
+   "inicio": 67.19,
+   "fin": 68.1
+  },
+  {
+   "verso": "taro-go dure",
+   "inicio": 68.55,
+   "fin": 69.49
+  },
+  {
+   "verso": "suna gu duma",
+   "inicio": 70.49,
+   "fin": 71.58
+  },
+  {
+   "verso": "suna taro-go delo no",
+   "inicio": 72.03,
+   "fin": 73.49
+  },
+  {
+   "verso": "suna taro-go to duma",
+   "inicio": 73.94,
+   "fin": 75.38
+  },
+  {
+   "verso": "suna taro-gu bo mora",
+   "inicio": 75.83,
+   "fin": 77.36
+  },
+  {
+   "verso": "suna bade no",
+   "inicio": 77.81,
+   "fin": 78.72
+  },
+  {
+   "verso": "kema-fese suna to duma",
+   "inicio": 79.72,
+   "fin": 81.32
+  },
+  {
+   "verso": "suna kema-fese pema",
+   "inicio": 81.77,
+   "fin": 83.32
+  },
+  {
+   "verso": "suna lafe-pa",
+   "inicio": 83.77,
+   "fin": 84.76
+  },
+  {
+   "verso": "nara gule kopa luma",
+   "inicio": 85.76,
+   "fin": 87.25
+  },
+  {
+   "verso": "nara gule reka",
+   "inicio": 87.7,
+   "fin": 88.91
+  },
+  {
+   "verso": "«kopa taro kade no",
+   "inicio": 89.36,
+   "fin": 90.76
+  },
+  {
+   "verso": "kopa nuse kade",
+   "inicio": 91.21,
+   "fin": 92.3
+  },
+  {
+   "verso": "kuma bo, nuse kade",
+   "inicio": 92.75,
+   "fin": 94.57
+  },
+  {
+   "verso": "nuse kema-fese pema»",
+   "inicio": 95.02,
+   "fin": 96.67
+  },
+  {
+   "verso": "nara rena",
+   "inicio": 97.67,
+   "fin": 98.5
+  },
+  {
+   "verso": "«ku mora",
+   "inicio": 98.95,
+   "fin": 99.62
+  },
+  {
+   "verso": "me ku bo be to duma ka»",
+   "inicio": 100.07,
+   "fin": 101.82
+  },
+  {
+   "verso": "nara gule reka",
+   "inicio": 102.82,
+   "fin": 104.03
+  },
+  {
+   "verso": "«be to no",
+   "inicio": 104.48,
+   "fin": 105.13
+  },
+  {
+   "verso": "ku kelo mora",
+   "inicio": 105.58,
+   "fin": 106.58
+  },
+  {
+   "verso": "nuse ku gura",
+   "inicio": 107.03,
+   "fin": 108.04
+  },
+  {
+   "verso": "nuse ku pema»",
+   "inicio": 108.49,
+   "fin": 109.51
+  },
+  {
+   "verso": "pore gune, taro mora",
+   "inicio": 110.51,
+   "fin": 112.32
+  },
+  {
+   "verso": "taro gune, suna mora",
+   "inicio": 112.77,
+   "fin": 114.6
+  },
+  {
+   "verso": "suna gune, sura mora",
+   "inicio": 115.05,
+   "fin": 116.97
+  },
+  {
+   "verso": "sura gune, salo mora",
+   "inicio": 117.42,
+   "fin": 119.36
+  },
+  {
+   "verso": "salo gune, bore mora",
+   "inicio": 119.81,
+   "fin": 121.7
+  },
+  {
+   "verso": "bore gune, pore mora",
+   "inicio": 122.15,
+   "fin": 123.99
+  },
+  {
+   "verso": "kelo gune no",
+   "inicio": 124.99,
+   "fin": 125.99
+  },
+  {
+   "verso": "nuse mora",
+   "inicio": 126.44,
+   "fin": 127.26
+  },
+  {
+   "verso": "nuse bo, ku mora",
+   "inicio": 127.71,
+   "fin": 129.26
+  },
+  {
+   "verso": "ku bo, nuse mora",
+   "inicio": 129.71,
+   "fin": 131.39
+  }
+ ]
+}

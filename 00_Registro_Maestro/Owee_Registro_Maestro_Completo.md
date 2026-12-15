@@ -1888,3 +1888,7 @@ El sitio tiene ahora **228 textos en Owee** (`07_Sitio_Web/ui_owee*.tsv`, valida
 ## §131. Texto 12.4 «Naku sule» (canción de cuna), 2026-12-15
 
 Cuarto texto del mundo de Owee: canción de cuna sin marcador de tiempo, con vocabulario ya existente (no se añadieron palabras). Validado con `validar_owee.py` («OK: todo valido»). Audio en `audio_obras/12_4_*` (31,7 s; 6 de 16 frases marcadas para oído humano). El autor aprobó los nombres propios de su lista (archivo local no publicado `Nombres_Owee_privado.md`); los relatos públicos usan solo personajes inventados.
+
+## §132. Epopeya 12.5 «Ku re nuse» (Los seis y el vacío), 2026-12-15
+
+Mito mayor del mundo de Owee, de inspiración taoísta: del vacío (`nuse`) salen la luz y la oscuridad; los seis poderes (tierra, agua, fuego, aire, luz, oscuridad) disputan el mando, el fuego se gasta, el agua cede, la vasija enseña que se usa el vacío, y los seis forman un círculo que vuelve al vacío. Solo vocabulario existente; validado («OK: todo valido»). Audio 132,7 s en `audio_obras/12_5_*` (36 de 71 frases marcadas para oído humano). Palabras que se echaron de menos (candidatas a lote): dios/deidad, ceder/humildad, cada uno, rodear.
