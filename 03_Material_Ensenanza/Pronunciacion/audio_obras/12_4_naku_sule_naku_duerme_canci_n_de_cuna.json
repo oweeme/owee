@@ -1,0 +1,87 @@
+{
+ "titulo": "12.4 Naku sule — *Naku duerme* (canción de cuna)",
+ "voz": "es_MX-claude-high",
+ "duracion": 31.7,
+ "versos": [
+  {
+   "verso": "kuna-bore mora",
+   "inicio": 0.0,
+   "fin": 1.08
+  },
+  {
+   "verso": "mune kuna bo mora",
+   "inicio": 1.53,
+   "fin": 2.9
+  },
+  {
+   "verso": "mune-salo naku kuma bo pema",
+   "inicio": 3.35,
+   "fin": 5.36
+  },
+  {
+   "verso": "suna sone lena",
+   "inicio": 6.36,
+   "fin": 7.47
+  },
+  {
+   "verso": "sade-lu kuna bo mora",
+   "inicio": 7.92,
+   "fin": 9.45
+  },
+  {
+   "verso": "sade-lu naku luma",
+   "inicio": 9.9,
+   "fin": 11.22
+  },
+  {
+   "verso": "pade-bufu naku defupe",
+   "inicio": 12.22,
+   "fin": 13.84
+  },
+  {
+   "verso": "pade-bufu naku kefe-lore",
+   "inicio": 14.29,
+   "fin": 15.95
+  },
+  {
+   "verso": "pade-bufu sabe-sone",
+   "inicio": 16.4,
+   "fin": 17.79
+  },
+  {
+   "verso": "naku loke kose",
+   "inicio": 18.79,
+   "fin": 20.0
+  },
+  {
+   "verso": "naku sule",
+   "inicio": 20.45,
+   "fin": 21.3
+  },
+  {
+   "verso": "naku faro-gura",
+   "inicio": 21.75,
+   "fin": 22.94
+  },
+  {
+   "verso": "fusu-pado sade mora",
+   "inicio": 23.94,
+   "fin": 25.32
+  },
+  {
+   "verso": "fusu-pado naku mora",
+   "inicio": 25.77,
+   "fin": 27.18
+  },
+  {
+   "verso": "salo delo no",
+   "inicio": 28.18,
+   "fin": 29.11
+  },
+  {
+   "verso": "salo gura",
+   "inicio": 29.56,
+   "fin": 30.38
+  }
+ ]
+}

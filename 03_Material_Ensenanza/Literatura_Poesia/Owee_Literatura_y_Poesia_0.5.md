@@ -1101,3 +1101,37 @@ lore gura
 **Estructura:** el único `pe` (pasado) va en el primer verso y vale para todo el relato (§9.5). Tres momentos: el viaje (lejos), el mensaje (la duda) y la vuelta (cerca); `lu duma / le mora` (lo lejano se mueve, lo cercano está) los junta al final. Los tres objetos digitales (`reka-sena`, `kore-sena`, `mena-reka`) no sustituyen lo humano: llevan a él.
 
 **Vocabulario que usa (de los lotes 28-39):** `reka-sena` mensaje, `kore-sena` mapa, `mena-reka` recordatorio, `mena-kera` recordar, `duma-kuma` estación, `lena-dune` feliz, `pu-dure` esperar, `pe-duma` volver. Lo que se echó de menos: «mirar» (se usó `luma`), «decidir» (se usó `dese dare`), «olor», «sonreír».
+
+### 12.4 Naku sule — *Naku duerme* (canción de cuna)
+
+**Idea:** cuarto texto del mundo, ahora canción. Continúa el final del 12.2 (el niño duerme y la luna da luz en la casa) pero desde la casa y de noche: la madre canta, el agua suena suave y todo se queda cerca. No lleva marcador de tiempo: una canción siempre es ahora. Cierra con la imagen que ya conocemos: la luz no se toma, se recibe.
+
+```owee
+kuna-bore mora
+mune kuna bo mora
+mune-salo naku kuma bo pema
+
+suna sone lena
+sade-lu kuna bo mora
+sade-lu naku luma
+
+pade-bufu naku defupe
+pade-bufu naku kefe-lore
+pade-bufu sabe-sone
+
+naku loke kose
+naku sule
+naku faro-gura
+
+fusu-pado sade mora
+fusu-pado naku mora
+
+salo delo no
+salo gura
+```
+
+*es de noche / la luna está en el cielo / la luz de luna da a la casa de Naku // el agua suena agradable / las estrellas están en el cielo / las estrellas miran a Naku // la madre abraza a Naku / la madre cuida a Naku / la madre canta // Naku cierra los ojos / Naku duerme / Naku descansa // al amanecer el sol está / al amanecer Naku está // la luz no se toma / la luz se recibe.*
+
+**Estructura:** cuatro estrofas de tres versos, más un dístico final. Cada estrofa sube un escalón: el mundo (noche, luna), el cuidado (abrazo, canto), el sueño (ojos, descanso) y la promesa del amanecer. `mora` repite como un latido; el cierre repite el 12.2.
+
+**Vocabulario que usa:** todo existente (`kuna-bore` noche, `mune-salo` luz de luna, `sade-lu` estrella, `defupe` abrazar, `kefe-lore` cuidar, `sabe-sone` cantar, `faro-gura` descansar, `fusu-pado` amanecer). No se echó de menos ninguna palabra.

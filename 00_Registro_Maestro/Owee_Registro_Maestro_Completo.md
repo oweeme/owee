@@ -1883,3 +1883,8 @@ El sitio tiene ahora **228 textos en Owee** (`07_Sitio_Web/ui_owee*.tsv`, valida
 ## 130. Aprobaciones y primer esbozo del mundo de Owee
 
 - Aprobadas las 8 palabras del lote 40 y `luma-salo` «mirar» (APROBADA: 1818). Primer esbozo del mundo en `03_Material_Ensenanza/Literatura_Poesia/Mundo_Owee_0.1.md` (principios, 6 lugares, 6 personajes, plan de textos 12.4–12.8).
+
+
+## §131. Texto 12.4 «Naku sule» (canción de cuna), 2026-12-15
+
+Cuarto texto del mundo de Owee: canción de cuna sin marcador de tiempo, con vocabulario ya existente (no se añadieron palabras). Validado con `validar_owee.py` («OK: todo valido»). Audio en `audio_obras/12_4_*` (31,7 s; 6 de 16 frases marcadas para oído humano). El autor aprobó los nombres propios de su lista (archivo local no publicado `Nombres_Owee_privado.md`); los relatos públicos usan solo personajes inventados.

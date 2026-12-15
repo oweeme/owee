@@ -38,7 +38,7 @@
 | N.º | Tipo | Idea |
 |---|---|---|
 | 12.1–12.3 | relatos | ya escritos |
-| 12.4 | canción de cuna | Naku duerme y la luna da luz (versos cortos, rima por vocal) |
+| 12.4 | canción de cuna | Naku duerme y la luna da luz (versos cortos, rima por vocal)  (escrito) |
 | 12.5 | cuento | el Río y la Montaña: dos formas de responder |
 | 12.6 | crónica | cómo se cuenta un día en Duma-kuma (la Estación) |
 | 12.7 | poema | las cuatro estaciones del Valle (sade-kelo-palo) |
