@@ -23,12 +23,12 @@ ko	with
 so	without
 pa	more / increase
 po	less / reduction
-se	equality / similarity
+se	equality / similarity / equal / same
 mene	we
 tune	you
 rane	they
 nara	person / individual
-suma	life
+suma	life / live
 gora	world / environment
 kore	place / location
 duma	movement
@@ -44,17 +44,17 @@ bema	quantity
 lare	to know
 rena	to think
 sone	sound
-reka	communication
+reka	communication / say
 luma	perception
-nume	desire
+nume	desire / wish
 kuma	home / house
 mora	existence / presence / exist
 gade	identity
 kema	object
 palo	part / fraction
 dore	shape
-pode	possibility / ability
-tare	reality / truth
+pode	possibility / ability / possible
+tare	reality / truth / true
 taro	earth
 kuna	sky
 pore	fire
@@ -72,7 +72,7 @@ kalu	leg
 doma	heart / body center
 pume	to eat
 sule	to sleep
-sado	health
+sado	health / healthy
 mena	memory
 karo	to understand
 dune	to feel / inner state
@@ -87,8 +87,8 @@ kade	to use / use
 pema	to give
 gura	to receive
 telo	to change / modify / convert
-bure	to open
-kose	to close
+bure	to open / open
+kose	to close / closed
 delo	to take
 fena	to put / set
 kera	to get
@@ -108,7 +108,7 @@ pelo	responsibility / duty
 galo	help / to help
 tera	time
 pado	beginning
-gune	end
+gune	end / final
 dure	duration
 kelo	cycle
 fame	food
@@ -128,7 +128,7 @@ gore	size
 lafe	quality / assessment
 sape	velocity
 dema	difficulty
-kare	correctness
+kare	correctness / correct
 mude	full
 nuse	empty
 tame	new
@@ -159,7 +159,7 @@ kefe	to hold / support / maintain
 mede	to measure
 dase	distance
 balo	contrast / but
-kasu	cause / ratio
+kasu	cause / ratio / because
 mode	manner / method / mode
 pase	possession / belonging
 bema-pa	more quantity
@@ -1254,7 +1254,7 @@ reka-paku	notification
 sone-saku	alarm
 sone-gura-meka	microphone
 doke-sone	audio
-doke-gore-po	to compress / compression
+doke-gore-po	to compress / compressed / compression
 doke-gore-pa	to decompress
 mado-foma-bosa	computer virus / malware
 mado-foma-fadu	antivirus
@@ -2109,7 +2109,7 @@ gade-palo	attribute
 gade-doke	identifier
 fese-foma	restriction
 kema-duma	transport
-po-gore	collapse / to compress / compressed
+po-gore	collapse
 choma-fena	center
 tulupo-dare	release
 telo-pode	dynamic
@@ -2139,7 +2139,7 @@ kore-seta	region
 saro-bure	public
 tera-gune	expired
 lu-kore	remote
-meka-mode	automatic
+meka-mode	automatic mode
 kuma-fena	hosting
 tera-beka	blog
 lafe-beka	review

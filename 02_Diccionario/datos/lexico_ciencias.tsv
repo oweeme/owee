@@ -1021,7 +1021,7 @@ reka-paku	reka-paku	construcción	notificación (comunicación que llama la aten
 sone-saku	sone-saku	construcción	alarma (sonido de alerta)	APROBADA	Sistema operativo y programas	Informática y sistema (lote 10)	
 sone-gura-meka	sone-gura-meka	construcción	micrófono (máquina que recibe sonido)	APROBADA	Sistema operativo y programas	Informática y sistema (lote 10)	
 doke-sone	doke-sone	construcción	audio (datos de sonido)	APROBADA	Sistema operativo y programas	Informática y sistema (lote 10)	
-doke-gore-po	doke-gore-po	construcción	comprimir / compresión (datos pequeños)	APROBADA	Sistema operativo y programas	Informática y sistema (lote 10)	
+doke-gore-po	doke-gore-po	construcción	comprimir / comprimido / compresión (datos pequeños)	APROBADA	Sistema operativo y programas	Informática y sistema (lote 10)	
 doke-gore-pa	doke-gore-pa	construcción	descomprimir (datos grandes)	APROBADA	Sistema operativo y programas	Informática y sistema (lote 10)	
 mado-foma-bosa	mado-foma-bosa	construcción	virus informático / malware (programa de rotura)	APROBADA	Sistema operativo y programas	Informática y sistema (lote 10)	
 mado-foma-fadu	mado-foma-fadu	construcción	antivirus (programa de seguridad)	APROBADA	Sistema operativo y programas	Informática y sistema (lote 10)	
@@ -1876,7 +1876,7 @@ gade-palo	gade-palo	construcción	atributo / propiedad	APROBADA	Interfaz	L_IT
 gade-doke	gade-doke	construcción	identificador	APROBADA	Datos	L_IT	
 fese-foma	fese-foma	construcción	restriccion	APROBADA	Interfaz	L_IT	
 kema-duma	kema-duma	construcción	transporte	APROBADA	Interfaz	L_IT	
-po-gore	po-gore	construcción	contraer / reducir tamano / comprimir / comprimido	APROBADA	Interfaz	L_IT	
+po-gore	po-gore	construcción	contraer / reducir tamano	APROBADA	Interfaz	L_IT	
 choma-fena	choma-fena	construcción	centrar	APROBADA	Interfaz	L_IT	
 tulupo-dare	tulupo-dare	construcción	liberar	APROBADA	Interfaz	L_IT	
 telo-pode	telo-pode	construcción	dinamico	APROBADA	Interfaz	L_IT	
@@ -1906,7 +1906,7 @@ kore-seta	kore-seta	construcción	region / regional	APROBADA	Procesos	L_IT
 saro-bure	saro-bure	construcción	publico	APROBADA	Seguridad	L_IT	
 tera-gune	tera-gune	construcción	caducar / caducado	APROBADA	Seguridad	L_IT	
 lu-kore	lu-kore	construcción	remoto	APROBADA	Seguridad	L_IT	
-meka-mode	meka-mode	construcción	automatico	APROBADA	Paquetes	L_IT	
+meka-mode	meka-mode	construcción	modo automático	APROBADA	Paquetes	L_IT	
 kuma-fena	kuma-fena	construcción	alojar / alojamiento	APROBADA	Web	L_IT	
 tera-beka	tera-beka	construcción	blog / diario	APROBADA	Web	L_IT	
 lafe-beka	lafe-beka	construcción	resena / critica escrita	APROBADA	Web	L_IT	

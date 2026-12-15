@@ -576,7 +576,7 @@ COMPUESTOS += [
  ("sone-saku","alarma (sonido de alerta)",L10,"Sistema operativo y programas"),
  ("sone-gura-meka","micrófono (máquina que recibe sonido)",L10,"Sistema operativo y programas"),
  ("doke-sone","audio (datos de sonido)",L10,"Sistema operativo y programas"),
- ("doke-gore-po","comprimir / compresión (datos pequeños)",L10,"Sistema operativo y programas"),
+ ("doke-gore-po","comprimir / comprimido / compresión (datos pequeños)",L10,"Sistema operativo y programas"),
  ("doke-gore-pa","descomprimir (datos grandes)",L10,"Sistema operativo y programas"),
  ("mado-foma-bosa","virus informático / malware (programa de rotura)",L10,"Sistema operativo y programas"),
  ("mado-foma-fadu","antivirus (programa de seguridad)",L10,"Sistema operativo y programas"),
@@ -1796,7 +1796,7 @@ COMPUESTOS += [
  ("gade-doke","identificador",L_IT,"Datos"),
  ("fese-foma","restriccion",L_IT,"Interfaz"),
  ("kema-duma","transporte",L_IT,"Interfaz"),
- ("po-gore","contraer / reducir tamano / comprimir / comprimido",L_IT,"Interfaz"),
+ ("po-gore","contraer / reducir tamano",L_IT,"Interfaz"),
  ("choma-fena","centrar",L_IT,"Interfaz"),
  ("tulupo-dare","liberar",L_IT,"Interfaz"),
  ("telo-pode","dinamico",L_IT,"Interfaz"),
@@ -1836,7 +1836,7 @@ COMPUESTOS += [
  ("saro-bure","publico",L_IT,"Seguridad"),
  ("tera-gune","caducar / caducado",L_IT,"Seguridad"),
  ("lu-kore","remoto",L_IT,"Seguridad"),
- ("meka-mode","automatico",L_IT,"Paquetes"),
+ ("meka-mode","modo automático",L_IT,"Paquetes"),
 ]
 
 # L_IT: generado con analizar_it.py desde propuestas (contexto = dominio en que se usa). Compuestos de 2-3 elementos con raíces existentes.

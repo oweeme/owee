@@ -23,12 +23,12 @@ ko	ko	relación	con	ESTABLE	Gramática y operadores
 so	so	relación	sin	ESTABLE	Gramática y operadores
 pa	pa	operador escalar	más / incremento	ESTABLE	Gramática y operadores
 po	po	operador escalar	menos / reducción	ESTABLE	Gramática y operadores
-se	se	operador lógico	igualdad / similitud	ESTABLE	Gramática y operadores
+se	se	operador lógico	igualdad / similitud / igual / mismo	ESTABLE	Gramática y operadores
 mene	me-ne	pronombre	nosotros	ESTABLE	Gramática y operadores
 tune	tu-ne	pronombre	ustedes	ESTABLE	Gramática y operadores
 rane	ra-ne	pronombre	ellos / ellas	ESTABLE	Gramática y operadores
 nara	na-ra	sustantivo conceptual	persona / individuo	ESTABLE	Conceptos fundamentales
-suma	su-ma	sustantivo conceptual	vida	ESTABLE	Conceptos fundamentales
+suma	su-ma	sustantivo conceptual	vida / vivir	ESTABLE	Conceptos fundamentales
 gora	go-ra	sustantivo conceptual	mundo / entorno	ESTABLE	Conceptos fundamentales
 kore	ko-re	sustantivo conceptual	lugar / ubicación	ESTABLE	Conceptos fundamentales
 duma	du-ma	concepto	movimiento	ESTABLE	Conceptos fundamentales
@@ -44,17 +44,17 @@ bema	be-ma	concepto	cantidad	ESTABLE	Conceptos fundamentales
 lare	la-re	acción mental	saber / conocer	ESTABLE	Conceptos fundamentales
 rena	re-na	acción mental	pensar	ESTABLE	Conceptos fundamentales
 sone	so-ne	concepto	sonido	ESTABLE	Conceptos fundamentales
-reka	re-ka	concepto	comunicación	ESTABLE	Conceptos fundamentales
+reka	re-ka	concepto	comunicación / decir	ESTABLE	Conceptos fundamentales
 luma	lu-ma	concepto	percepción	ESTABLE	Conceptos fundamentales
-nume	nu-me	modalidad	deseo	ESTABLE	Conceptos fundamentales
+nume	nu-me	modalidad	deseo / desear	ESTABLE	Conceptos fundamentales
 kuma	ku-ma	concepto	hogar / casa	ESTABLE	Conceptos fundamentales
 mora	mo-ra	concepto	existencia / presencia / existir	ESTABLE	Ontología y abstracción
 gade	ga-de	concepto	identidad	ESTABLE	Ontología y abstracción
 kema	ke-ma	concepto	objeto	ESTABLE	Ontología y abstracción
 palo	pa-lo	concepto	parte / fracción	ESTABLE	Ontología y abstracción
 dore	do-re	concepto	forma	ESTABLE	Ontología y abstracción
-pode	po-de	modalidad	posibilidad / capacidad	ESTABLE	Ontología y abstracción
-tare	ta-re	concepto	realidad / verdad	ESTABLE	Ontología y abstracción
+pode	po-de	modalidad	posibilidad / capacidad / posible	ESTABLE	Ontología y abstracción
+tare	ta-re	concepto	realidad / verdad / verdadero	ESTABLE	Ontología y abstracción
 taro	ta-ro	concepto	tierra	ESTABLE	Naturaleza
 kuna	ku-na	concepto	cielo	ESTABLE	Naturaleza
 pore	po-re	concepto	fuego	ESTABLE	Naturaleza
@@ -72,7 +72,7 @@ kalu	ka-lu	concepto	pierna	ESTABLE	Cuerpo y funciones
 doma	do-ma	concepto	corazón / centro corporal	ESTABLE	Cuerpo y funciones
 pume	pu-me	acción	comer	ESTABLE	Cuerpo y funciones
 sule	su-le	acción	dormir	ESTABLE	Cuerpo y funciones
-sado	sa-do	concepto	salud	ESTABLE	Cuerpo y funciones
+sado	sa-do	concepto	salud / sano	ESTABLE	Cuerpo y funciones
 mena	me-na	concepto	memoria	ESTABLE	Mente y emociones
 karo	ka-ro	acción mental	entender	ESTABLE	Mente y emociones
 dune	du-ne	concepto	sentir / estado interno	ESTABLE	Mente y emociones
@@ -82,13 +82,13 @@ lena	le-na	emoción	agrado / sensación agradable	ESTABLE	Mente y emociones
 saku	sa-ku	emoción	alerta / miedo	ESTABLE	Mente y emociones
 malo	ma-lo	emoción	calma	ESTABLE	Mente y emociones
 fada	fa-da	emoción	enojo	ESTABLE	Mente y emociones
-lore	lo-re	emoción / relación	afecto	ESTABLE	Mente y emociones
+lore	lo-re	emoción / relación	afecto / cariño	ESTABLE	Mente y emociones
 kade	ka-de	acción	usar / uso / utilizar	ESTABLE	Acciones y cambio
 pema	pe-ma	acción	dar	ESTABLE	Acciones y cambio
 gura	gu-ra	acción	recibir	ESTABLE	Acciones y cambio
 telo	te-lo	acción	cambiar / modificar / convertir	ESTABLE	Acciones y cambio
-bure	bu-re	acción	abrir	ESTABLE	Acciones y cambio
-kose	ko-se	acción	cerrar	ESTABLE	Acciones y cambio
+bure	bu-re	acción	abrir / abierto	ESTABLE	Acciones y cambio
+kose	ko-se	acción	cerrar / cerrado	ESTABLE	Acciones y cambio
 delo	de-lo	acción	tomar	ESTABLE	Acciones y cambio
 fena	fe-na	acción	poner / establecer	ESTABLE	Acciones y cambio
 kera	ke-ra	acción	obtener	ESTABLE	Acciones y cambio
@@ -107,8 +107,8 @@ dese	de-se	concepto	decisión	ESTABLE	Personas, familia y sociedad
 pelo	pe-lo	modalidad	responsabilidad / deber	ESTABLE	Personas, familia y sociedad
 galo	ga-lo	acción / relación	ayuda / ayudar	ESTABLE	Personas, familia y sociedad
 tera	te-ra	concepto	tiempo	ESTABLE	Tiempo
-pado	pa-do	concepto	comienzo	ESTABLE	Tiempo
-gune	gu-ne	concepto	fin	ESTABLE	Tiempo
+pado	pa-do	concepto	comienzo / principio	ESTABLE	Tiempo
+gune	gu-ne	concepto	fin / final	ESTABLE	Tiempo
 dure	du-re	concepto	duración	ESTABLE	Tiempo
 kelo	ke-lo	concepto	ciclo	ESTABLE	Tiempo
 fame	fa-me	concepto	comida	ESTABLE	Hogar y necesidades
@@ -128,7 +128,7 @@ gore	go-re	escala	tamaño	ESTABLE	Cualidades y escalas
 lafe	la-fe	escala	calidad / valoración	ESTABLE	Cualidades y escalas
 sape	sa-pe	escala	velocidad	ESTABLE	Cualidades y escalas
 dema	de-ma	escala	dificultad	ESTABLE	Cualidades y escalas
-kare	ka-re	escala	corrección	ESTABLE	Cualidades y escalas
+kare	ka-re	escala	corrección / correcto	ESTABLE	Cualidades y escalas
 mude	mu-de	estado	lleno	ESTABLE	Cualidades y escalas
 nuse	nu-se	estado	vacío	ESTABLE	Cualidades y escalas
 tame	ta-me	cualidad	nuevo	ESTABLE	Cualidades y escalas
@@ -159,7 +159,7 @@ kefe	ke-fe	acción / concepto	sostener / soporte / mantener	ESTABLE	Estado físi
 mede	me-de	acción	medir	ESTABLE	Estado físico y medición
 dase	da-se	concepto	distancia	ESTABLE	Estado físico y medición
 balo	ba-lo	conector	contraste / pero	ESTABLE	Lógica ampliada
-kasu	ka-su	concepto	causa / razón	ESTABLE	Lógica ampliada
+kasu	ka-su	concepto	causa / razón / porque	ESTABLE	Lógica ampliada
 mode	mo-de	concepto	manera / método / modo	ESTABLE	Lógica ampliada
 pase	pa-se	concepto	posesión / pertenencia	ESTABLE	Lógica ampliada
 bema-pa	bema-pa	derivado (bema + pa)	más cantidad	ESTABLE	Derivaciones y formas compuestas

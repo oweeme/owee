@@ -1861,3 +1861,9 @@ El sitio tiene ahora **228 textos en Owee** (`07_Sitio_Web/ui_owee*.tsv`, valida
 - Aprobadas las 18 palabras de los lotes 37-38 (APROBADA: 1803).
 - Revisión de 1489 conceptos de uso diario en 44 áreas: 1436 cubiertos (96 %); faltan 53, casi todos huecos de glosa (la palabra existe con otra forma). 6 compuestos nuevos (feliz, peinar, belleza, obra, plantar, encuentro) y 9 glosas ampliadas (desayunar, estudiante, roca, guantes, gemelos, creencia, herido, sueldo).
 - Pendiente de aprobación del autor (glosas en palabras base): tare «verdadero», kare «correcto», pode «posible», sado «sano», bure «abierto», kose «cerrado», se «igual / mismo», reka «decir», suma «vivir», kasu «porque», nume «desear», lore «cariño», gune «final», pado «principio».
+
+## 127. Catorce glosas de palabras base aprobadas y revisión de conflictos
+
+- Aprobado por el autor: tare «verdadero», kare «correcto», pode «posible», sado «sano», bure «abierto», kose «cerrado», se «igual / mismo», reka «decir», suma «vivir», kasu «porque», nume «desear», lore «cariño», gune «final», pado «principio». Se comprobó antes que ninguna de las alternativas estuviera en otra palabra.
+- Revisión global: sin duplicados ni fonología inválida; se resolvieron dos glosas repetidas (automático: meka-ko / meka-mode → «modo automático»; comprimir: doke-gore-po / po-gore). Quedan glosas compartidas preexistentes de sentido distinto por contexto.
+- Aviso abierto: `gogu` (foto) y `go-gu` (vertical) suenan igual sin guion (solo difiere el acento); pares de raíces a un fonema que conviene vigilar: sade/sado (sol/salud), sare/saro, pade/pado/bade, mede/mode, kare/kade, dare/daro/tare. No se tocan raíces estables.
