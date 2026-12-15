@@ -1108,7 +1108,7 @@ foma-ko	normal
 duma-dare	move
 gore-telo	to grow / scale / resize
 te-dore	status
-rela-dare	connect
+rela-dare	connect / join
 nume-seta	preferences
 go-bado	priority
 delo-mado	filter
@@ -1501,7 +1501,7 @@ rela-sena	hyphen
 nuse-sena	space
 sone-faro	stress
 faro-bema	intensity
-se-mede	comparison
+se-mede	comparison / compare
 ka-reka-palo	interrogative
 ra-rela	relative pronoun
 reka-fese-rela	subordination
@@ -1996,7 +1996,7 @@ kume-tare-no	scam
 kare-lodu	audit / review
 rela-pode	compatibility / compatible
 gule-kade-no	obsolete
-kema-rela	merge / combine / combination
+kema-rela	merge / combine / combination / concatenate
 loka-fena	deploy
 se-tera-no	asynchronous
 kore-fese	scope
@@ -2131,3 +2131,12 @@ galo-pema	contribution
 pu-dare	prepare
 dare-pado	generate
 banu-palo	digit
+bema-dare	count
+tare-fese	absolute
+daku-sena	wildcard
+karo-meka	interpreter
+kore-seta	region
+saro-bure	public
+tera-gune	expired
+lu-kore	remote
+meka-mode	automatic

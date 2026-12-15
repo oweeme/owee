@@ -533,7 +533,7 @@ doke-kopa	doke-kopa	construcción	archivo (contenedor de datos)	APROBADA	Datos	I
 doke-mena	doke-mena	construcción	base de datos (memoria de datos)	APROBADA	Datos	Informática	
 mena-fena	mena-fena	construcción	guardar (poner en la memoria)	APROBADA	Datos	Informática	
 sena-rela	sena-rela	construcción	cadena de texto (signos unidos)	APROBADA	Datos	Informática	
-doke-raga	doke-raga	construcción	lista (datos en fila)	APROBADA	Datos	Informática	
+doke-raga	doke-raga	construcción	lista / listar (datos en fila)	APROBADA	Datos	Informática	
 doke-mata	doke-mata	construcción	arreglo / array (datos en matriz)	APROBADA	Datos	Informática	
 nelo-doke	nelo-doke	construcción	árbol de datos (planta de datos)	APROBADA	Datos	Informática	
 rela-seta	rela-seta	construcción	grafo (conjunto de conexiones)	APROBADA	Datos	Informática	
@@ -875,14 +875,14 @@ foma-ko	foma-ko	construcción	normal (con la regla)	APROBADA	Interfaz	Interfaz 3
 duma-dare	duma-dare	construcción	mover (hacer movimiento)	APROBADA	Interfaz	Interfaz 3 (lote 5)	
 gore-telo	gore-telo	construcción	crecer / escalar / cambiar de tamaño / redimensionar (cambio de tamaño)	APROBADA	Interfaz	Interfaz 3 (lote 5)	
 te-dore	te-dore	construcción	estado (forma actual)	APROBADA	Interfaz	Interfaz 3 (lote 5)	
-rela-dare	rela-dare	construcción	conectar (hacer unión)	APROBADA	Interfaz	Interfaz 3 (lote 5)	
+rela-dare	rela-dare	construcción	conectar / unir (hacer unión)	APROBADA	Interfaz	Interfaz 3 (lote 5)	
 nume-seta	nume-seta	construcción	preferencias (conjunto de deseos)	APROBADA	Interfaz	Interfaz 3 (lote 5)	
 go-bado	go-bado	construcción	prioridad (valor alto)	APROBADA	Interfaz	Interfaz 3 (lote 5)	
 delo-mado	delo-mado	construcción	filtro / filtrar (proceso de selección)	APROBADA	Interfaz	Interfaz 3 (lote 5)	
 sena-gore-po	sena-gore-po	construcción	icono (signo pequeño)	APROBADA	Interfaz	Interfaz 3 (lote 5)	
 meka-ko	meka-ko	construcción	automático / automáticamente (hecho por la máquina)	APROBADA	Interfaz	Interfaz 3 (lote 5)	
 delo-nuse	delo-nuse	construcción	cortar / recortar (tomar y dejar vacío)	APROBADA	Interfaz	Interfaz 3 (lote 5)	
-pado-kore	pado-kore	construcción	origen (lugar de comienzo)	APROBADA	Interfaz	Interfaz 3 (lote 5)	
+pado-kore	pado-kore	construcción	origen / fuente (lugar de comienzo)	APROBADA	Interfaz	Interfaz 3 (lote 5)	
 gade-kare	gade-kare	construcción	autenticación (identidad correcta)	APROBADA	Interfaz	Interfaz 3 (lote 5)	
 rela-nado	rela-nado	construcción	puerto de red (acceso de la red)	APROBADA	Interfaz	Interfaz 3 (lote 5)	
 pu-duma	pu-duma	construcción	continuar / reanudar / avanzar / adelante (hacer duración)	APROBADA	Interfaz	Interfaz 3 (lote 5)	
@@ -1268,7 +1268,7 @@ rela-sena	rela-sena	construcción	guion (signo de unión)	APROBADA	Términos de 
 nuse-sena	nuse-sena	construcción	espacio (signo vacío)	APROBADA	Términos de gramática	Gramática del idioma (lote 17)	
 sone-faro	sone-faro	construcción	acento (fuerza del sonido)	APROBADA	Términos de gramática	Gramática del idioma (lote 17)	
 faro-bema	faro-bema	construcción	intensidad (cantidad de fuerza)	APROBADA	Términos de gramática	Gramática del idioma (lote 17)	
-se-mede	se-mede	construcción	comparación (medir la igualdad)	APROBADA	Términos de gramática	Gramática del idioma (lote 17)	
+se-mede	se-mede	construcción	comparación / comparar (medir la igualdad)	APROBADA	Términos de gramática	Gramática del idioma (lote 17)	
 ka-reka-palo	ka-reka-palo	construcción	interrogativo (palabra de pregunta)	APROBADA	Términos de gramática	Gramática del idioma (lote 17)	
 ra-rela	ra-rela	construcción	relativo (unión con ra)	APROBADA	Términos de gramática	Gramática del idioma (lote 17)	
 reka-fese-rela	reka-fese-rela	construcción	subordinación (oración unida)	APROBADA	Términos de gramática	Gramática del idioma (lote 17)	
@@ -1763,7 +1763,7 @@ kume-tare-no	kume-tare-no	construcción	estafa (intercambio no verdadero)	APROBA
 kare-lodu	kare-lodu	construcción	auditoría / revisar / revisión (lectura de la corrección)	APROBADA	Seguridad	Lote 26 programación, seguridad y mensajes	
 rela-pode	rela-pode	construcción	compatibilidad / compatible (posibilidad de unión)	APROBADA	Programación	Lote 26 programación, seguridad y mensajes	
 gule-kade-no	gule-kade-no	construcción	obsoleto (viejo sin uso)	APROBADA	Programación	Lote 26 programación, seguridad y mensajes	
-kema-rela	kema-rela	construcción	fusión / fusionar / combinar / combinación (unir objetos)	APROBADA	Programación	Lote 26 programación, seguridad y mensajes	
+kema-rela	kema-rela	construcción	fusión / fusionar / combinar / combinación / concatenar (unir objetos)	APROBADA	Programación	Lote 26 programación, seguridad y mensajes	
 loka-fena	loka-fena	construcción	despliegue / desplegar (poner en línea)	APROBADA	Programación	Lote 26 programación, seguridad y mensajes	
 se-tera-no	se-tera-no	construcción	asíncrono (sin igual tiempo)	APROBADA	Programación	Lote 26 programación, seguridad y mensajes	
 kore-fese	kore-fese	construcción	ámbito / alcance (límite del lugar)	APROBADA	Programación	Lote 26 programación, seguridad y mensajes	
@@ -1818,83 +1818,92 @@ seta-dare	seta-dare	construcción	agrupar (hacer conjunto)	APROBADA	Interfaz	Lot
 palo-dare	palo-dare	construcción	dividir (hacer partes)	APROBADA	Interfaz	Lote 28 edición, formularios y ajustes	
 remu-delo	remu-delo	construcción	capturar / captura (tomar imagen)	APROBADA	Multimedia	Lote 28 edición, formularios y ajustes	
 kuna-suna-po	kuna-suna-po	construcción	llovizna (menos lluvia)	APROBADA	Clima	Lote 28 edición, formularios y ajustes	
-sufa-bema	sufa-bema	construcción	area (cantidad de superficie)	VERIFICADA	Interfaz	L_IT	
-telo-beka	telo-beka	construcción	edicion / editar	VERIFICADA	Interfaz	L_IT	
-pado-gade	pado-gade	construcción	original	VERIFICADA	Interfaz	L_IT	
-kado-fese	kado-fese	construcción	marco / borde de ventana	VERIFICADA	Interfaz	L_IT	
-dase-nuse	dase-nuse	construcción	espaciado / espacio entre	VERIFICADA	Interfaz	L_IT	
-po-sata	po-sata	construcción	suave / liso	VERIFICADA	Interfaz	L_IT	
-po-gama	po-gama	construcción	ligero / liviano	VERIFICADA	Interfaz	L_IT	
-foma-se	foma-se	construcción	estandar / norma comun	VERIFICADA	Interfaz	L_IT	
-banu-mode	banu-mode	construcción	digital	VERIFICADA	Datos	L_IT	
-telo-dore	telo-dore	construcción	transformacion / transformar	VERIFICADA	Interfaz	L_IT	
-geru-tora	geru-tora	construcción	conducir / manejar un vehiculo	VERIFICADA	Interfaz	L_IT	
-sena-telo	sena-telo	construcción	codificacion / codificar	VERIFICADA	Datos	L_IT	
-mora-pado	mora-pado	construcción	aparecer / emerger / emergente	VERIFICADA	Interfaz	L_IT	
-mude-fese	mude-fese	construcción	saturacion / saturado	VERIFICADA	Interfaz	L_IT	
-sone-beka	sone-beka	construcción	grabacion / grabar sonido	VERIFICADA	Interfaz	L_IT	
-kulo-nede	kulo-nede	construcción	cian / turquesa	VERIFICADA	Interfaz	L_IT	
-rale-kulo	rale-kulo	construcción	morado / magenta	VERIFICADA	Interfaz	L_IT	
-fese-fena	fese-fena	construcción	definir	VERIFICADA	Interfaz	L_IT	
-fena-pase	fena-pase	construcción	asignar	VERIFICADA	Interfaz	L_IT	
-suna-go	suna-go	construcción	flotar / flotante	VERIFICADA	Interfaz	L_IT	
-so-rela	so-rela	construcción	aislado / aislar	VERIFICADA	Interfaz	L_IT	
-pelo-nara	pelo-nara	construcción	encargado / responsable	VERIFICADA	Interfaz	L_IT	
-gade-sena	gade-sena	construcción	logotipo / emblema	VERIFICADA	Interfaz	L_IT	
-pema-palo	pema-palo	construcción	distribucion / repartir	VERIFICADA	Interfaz	L_IT	
-gade-fena	gade-fena	construcción	especificar / detallar	VERIFICADA	Interfaz	L_IT	
-dase-kedo	dase-kedo	construcción	pulgada / unidad de longitud	VERIFICADA	Interfaz	L_IT	
-fure-kedo	fure-kedo	construcción	grado de temperatura / grados	VERIFICADA	Interfaz	L_IT	
-loda-kedo	loda-kedo	construcción	grado angular	VERIFICADA	Interfaz	L_IT	
-pa-fese	pa-fese	construcción	maximo	VERIFICADA	Interfaz	L_IT	
-po-fese	po-fese	construcción	minimo	VERIFICADA	Interfaz	L_IT	
-gura-bado	gura-bado	construcción	recompensa	VERIFICADA	Interfaz	L_IT	
-pode-lare	pode-lare	construcción	habilidad / destreza	VERIFICADA	Interfaz	L_IT	
-luma-feke	luma-feke	construcción	visor	VERIFICADA	Interfaz	L_IT	
-tora-bosa	tora-bosa	construcción	desvio / desviar	VERIFICADA	Interfaz	L_IT	
-kopa-tera	kopa-tera	construcción	bufer / memoria temporal	VERIFICADA	Datos	L_IT	
-mase-gune	mase-gune	construcción	agotado / agotarse	VERIFICADA	Interfaz	L_IT	
-se-tada	se-tada	construcción	coincidir / coincidencia	VERIFICADA	Interfaz	L_IT	
-tora-kare	tora-kare	construcción	directo / recto	VERIFICADA	Interfaz	L_IT	
-dese-feke	dese-feke	construcción	selector	VERIFICADA	Interfaz	L_IT	
-pa-bade	pa-bade	construcción	principal	VERIFICADA	Interfaz	L_IT	
-daro-duma	daro-duma	construcción	actividad	VERIFICADA	Interfaz	L_IT	
-sena-fena	sena-fena	construcción	marcar / marca	VERIFICADA	Interfaz	L_IT	
-beka-kare	beka-kare	construcción	ortografia / ortografico	VERIFICADA	Interfaz	L_IT	
-suna-faro	suna-faro	construcción	chubasco / aguacero	VERIFICADA	Interfaz	L_IT	
-bo-pema	bo-pema	construcción	introducir / ingresar	VERIFICADA	Interfaz	L_IT	
-lo-dese	lo-dese	construcción	alternativa / alternativo	VERIFICADA	Interfaz	L_IT	
-go-telo	go-telo	construcción	elevar / subir de nivel	VERIFICADA	Interfaz	L_IT	
-gade-kema	gade-kema	construcción	entidad	VERIFICADA	Interfaz	L_IT	
-mena-kera	mena-kera	construcción	recordar	VERIFICADA	Interfaz	L_IT	
-gu-dase	gu-dase	construcción	profundidad	VERIFICADA	Interfaz	L_IT	
-soma-pema	soma-pema	construcción	recomendar / sugerir	VERIFICADA	Interfaz	L_IT	
-bo-kefe	bo-kefe	construcción	contener / contiene	VERIFICADA	Interfaz	L_IT	
-paku-dare	paku-dare	construcción	resaltar / destacar	VERIFICADA	Interfaz	L_IT	
-pade-gura	pade-gura	construcción	heredar / heredado	VERIFICADA	Interfaz	L_IT	
-gade-palo	gade-palo	construcción	atributo / propiedad	VERIFICADA	Interfaz	L_IT	
-gade-doke	gade-doke	construcción	identificador	VERIFICADA	Datos	L_IT	
-fese-foma	fese-foma	construcción	restriccion	VERIFICADA	Interfaz	L_IT	
-kema-duma	kema-duma	construcción	transporte	VERIFICADA	Interfaz	L_IT	
-po-gore	po-gore	construcción	contraer / reducir tamano	VERIFICADA	Interfaz	L_IT	
-choma-fena	choma-fena	construcción	centrar	VERIFICADA	Interfaz	L_IT	
-tulupo-dare	tulupo-dare	construcción	liberar	VERIFICADA	Interfaz	L_IT	
-telo-pode	telo-pode	construcción	dinamico	VERIFICADA	Interfaz	L_IT	
-telo-bema	telo-bema	construcción	variacion	VERIFICADA	Interfaz	L_IT	
-sena-sone	sena-sone	construcción	subtitulo	VERIFICADA	Interfaz	L_IT	
-loka-palo	loka-palo	construcción	segmento	VERIFICADA	Interfaz	L_IT	
-loka-dare	loka-dare	construcción	trazar	VERIFICADA	Interfaz	L_IT	
-pa-fena	pa-fena	construcción	agregar / anadir	VERIFICADA	Interfaz	L_IT	
-taro-dore	taro-dore	construcción	paisaje	VERIFICADA	Interfaz	L_IT	
-kado-pota	kado-pota	construcción	esquina	VERIFICADA	Interfaz	L_IT	
-so-gune	so-gune	construcción	continuo	VERIFICADA	Interfaz	L_IT	
-rela-fena	rela-fena	construcción	vincular / enlazar	VERIFICADA	Interfaz	L_IT	
-dore-reka	dore-reka	construcción	describir (comunicar la forma)	VERIFICADA	Interfaz	L_IT	
-pa-seta	pa-seta	construcción	general	VERIFICADA	Interfaz	L_IT	
-po-mora	po-mora	construcción	falta / faltar	VERIFICADA	Interfaz	L_IT	
-go-pose	go-pose	construcción	encima	VERIFICADA	Interfaz	L_IT	
-gu-pose	gu-pose	construcción	debajo	VERIFICADA	Interfaz	L_IT	
-galo-pema	galo-pema	construcción	contribucion / contribuir	VERIFICADA	Interfaz	L_IT	
-pu-dare	pu-dare	construcción	preparar	VERIFICADA	Interfaz	L_IT	
-dare-pado	dare-pado	construcción	generar	VERIFICADA	Interfaz	L_IT	
-banu-palo	banu-palo	construcción	digito	VERIFICADA	Datos	L_IT	
+sufa-bema	sufa-bema	construcción	area (cantidad de superficie)	APROBADA	Interfaz	L_IT	
+telo-beka	telo-beka	construcción	edicion / editar	APROBADA	Interfaz	L_IT	
+pado-gade	pado-gade	construcción	original	APROBADA	Interfaz	L_IT	
+kado-fese	kado-fese	construcción	marco / borde de ventana	APROBADA	Interfaz	L_IT	
+dase-nuse	dase-nuse	construcción	espaciado / espacio entre	APROBADA	Interfaz	L_IT	
+po-sata	po-sata	construcción	suave / liso	APROBADA	Interfaz	L_IT	
+po-gama	po-gama	construcción	ligero / liviano	APROBADA	Interfaz	L_IT	
+foma-se	foma-se	construcción	estandar / norma comun	APROBADA	Interfaz	L_IT	
+banu-mode	banu-mode	construcción	digital	APROBADA	Datos	L_IT	
+telo-dore	telo-dore	construcción	transformacion / transformar	APROBADA	Interfaz	L_IT	
+geru-tora	geru-tora	construcción	conducir / manejar un vehiculo	APROBADA	Interfaz	L_IT	
+sena-telo	sena-telo	construcción	codificacion / codificar	APROBADA	Datos	L_IT	
+mora-pado	mora-pado	construcción	aparecer / emerger / emergente	APROBADA	Interfaz	L_IT	
+mude-fese	mude-fese	construcción	saturacion / saturado	APROBADA	Interfaz	L_IT	
+sone-beka	sone-beka	construcción	grabacion / grabar sonido	APROBADA	Interfaz	L_IT	
+kulo-nede	kulo-nede	construcción	cian / turquesa	APROBADA	Interfaz	L_IT	
+rale-kulo	rale-kulo	construcción	morado / magenta	APROBADA	Interfaz	L_IT	
+fese-fena	fese-fena	construcción	definir	APROBADA	Interfaz	L_IT	
+fena-pase	fena-pase	construcción	asignar	APROBADA	Interfaz	L_IT	
+suna-go	suna-go	construcción	flotar / flotante	APROBADA	Interfaz	L_IT	
+so-rela	so-rela	construcción	aislado / aislar	APROBADA	Interfaz	L_IT	
+pelo-nara	pelo-nara	construcción	encargado / responsable	APROBADA	Interfaz	L_IT	
+gade-sena	gade-sena	construcción	logotipo / emblema	APROBADA	Interfaz	L_IT	
+pema-palo	pema-palo	construcción	distribucion / repartir	APROBADA	Interfaz	L_IT	
+gade-fena	gade-fena	construcción	especificar / detallar	APROBADA	Interfaz	L_IT	
+dase-kedo	dase-kedo	construcción	pulgada / unidad de longitud	APROBADA	Interfaz	L_IT	
+fure-kedo	fure-kedo	construcción	grado de temperatura / grados	APROBADA	Interfaz	L_IT	
+loda-kedo	loda-kedo	construcción	grado angular	APROBADA	Interfaz	L_IT	
+pa-fese	pa-fese	construcción	maximo	APROBADA	Interfaz	L_IT	
+po-fese	po-fese	construcción	minimo	APROBADA	Interfaz	L_IT	
+gura-bado	gura-bado	construcción	recompensa	APROBADA	Interfaz	L_IT	
+pode-lare	pode-lare	construcción	habilidad / destreza	APROBADA	Interfaz	L_IT	
+luma-feke	luma-feke	construcción	visor	APROBADA	Interfaz	L_IT	
+tora-bosa	tora-bosa	construcción	desvio / desviar	APROBADA	Interfaz	L_IT	
+kopa-tera	kopa-tera	construcción	bufer / memoria temporal	APROBADA	Datos	L_IT	
+mase-gune	mase-gune	construcción	agotado / agotarse	APROBADA	Interfaz	L_IT	
+se-tada	se-tada	construcción	coincidir / coincidencia	APROBADA	Interfaz	L_IT	
+tora-kare	tora-kare	construcción	directo / recto	APROBADA	Interfaz	L_IT	
+dese-feke	dese-feke	construcción	selector	APROBADA	Interfaz	L_IT	
+pa-bade	pa-bade	construcción	principal	APROBADA	Interfaz	L_IT	
+daro-duma	daro-duma	construcción	actividad	APROBADA	Interfaz	L_IT	
+sena-fena	sena-fena	construcción	marcar / marca	APROBADA	Interfaz	L_IT	
+beka-kare	beka-kare	construcción	ortografia / ortografico	APROBADA	Interfaz	L_IT	
+suna-faro	suna-faro	construcción	chubasco / aguacero	APROBADA	Interfaz	L_IT	
+bo-pema	bo-pema	construcción	introducir / ingresar	APROBADA	Interfaz	L_IT	
+lo-dese	lo-dese	construcción	alternativa / alternativo	APROBADA	Interfaz	L_IT	
+go-telo	go-telo	construcción	elevar / subir de nivel	APROBADA	Interfaz	L_IT	
+gade-kema	gade-kema	construcción	entidad	APROBADA	Interfaz	L_IT	
+mena-kera	mena-kera	construcción	recordar	APROBADA	Interfaz	L_IT	
+gu-dase	gu-dase	construcción	profundidad	APROBADA	Interfaz	L_IT	
+soma-pema	soma-pema	construcción	recomendar / sugerir	APROBADA	Interfaz	L_IT	
+bo-kefe	bo-kefe	construcción	contener / contiene	APROBADA	Interfaz	L_IT	
+paku-dare	paku-dare	construcción	resaltar / destacar	APROBADA	Interfaz	L_IT	
+pade-gura	pade-gura	construcción	heredar / heredado	APROBADA	Interfaz	L_IT	
+gade-palo	gade-palo	construcción	atributo / propiedad	APROBADA	Interfaz	L_IT	
+gade-doke	gade-doke	construcción	identificador	APROBADA	Datos	L_IT	
+fese-foma	fese-foma	construcción	restriccion	APROBADA	Interfaz	L_IT	
+kema-duma	kema-duma	construcción	transporte	APROBADA	Interfaz	L_IT	
+po-gore	po-gore	construcción	contraer / reducir tamano	APROBADA	Interfaz	L_IT	
+choma-fena	choma-fena	construcción	centrar	APROBADA	Interfaz	L_IT	
+tulupo-dare	tulupo-dare	construcción	liberar	APROBADA	Interfaz	L_IT	
+telo-pode	telo-pode	construcción	dinamico	APROBADA	Interfaz	L_IT	
+telo-bema	telo-bema	construcción	variacion	APROBADA	Interfaz	L_IT	
+sena-sone	sena-sone	construcción	subtitulo	APROBADA	Interfaz	L_IT	
+loka-palo	loka-palo	construcción	segmento	APROBADA	Interfaz	L_IT	
+loka-dare	loka-dare	construcción	trazar	APROBADA	Interfaz	L_IT	
+pa-fena	pa-fena	construcción	agregar / anadir	APROBADA	Interfaz	L_IT	
+taro-dore	taro-dore	construcción	paisaje	APROBADA	Interfaz	L_IT	
+kado-pota	kado-pota	construcción	esquina	APROBADA	Interfaz	L_IT	
+so-gune	so-gune	construcción	continuo	APROBADA	Interfaz	L_IT	
+rela-fena	rela-fena	construcción	vincular / enlazar	APROBADA	Interfaz	L_IT	
+dore-reka	dore-reka	construcción	describir (comunicar la forma)	APROBADA	Interfaz	L_IT	
+pa-seta	pa-seta	construcción	general	APROBADA	Interfaz	L_IT	
+po-mora	po-mora	construcción	falta / faltar	APROBADA	Interfaz	L_IT	
+go-pose	go-pose	construcción	encima	APROBADA	Interfaz	L_IT	
+gu-pose	gu-pose	construcción	debajo	APROBADA	Interfaz	L_IT	
+galo-pema	galo-pema	construcción	contribucion / contribuir	APROBADA	Interfaz	L_IT	
+pu-dare	pu-dare	construcción	preparar	APROBADA	Interfaz	L_IT	
+dare-pado	dare-pado	construcción	generar	APROBADA	Interfaz	L_IT	
+banu-palo	banu-palo	construcción	digito	APROBADA	Datos	L_IT	
+bema-dare	bema-dare	construcción	contar	VERIFICADA	Consola y comandos	L_IT	
+tare-fese	tare-fese	construcción	absoluto	VERIFICADA	Consola y comandos	L_IT	
+daku-sena	daku-sena	construcción	comodin (signo incognita)	VERIFICADA	Consola y comandos	L_IT	
+karo-meka	karo-meka	construcción	interprete	VERIFICADA	Consola y comandos	L_IT	
+kore-seta	kore-seta	construcción	region / regional	VERIFICADA	Procesos	L_IT	
+saro-bure	saro-bure	construcción	publico	VERIFICADA	Seguridad	L_IT	
+tera-gune	tera-gune	construcción	caducar / caducado	VERIFICADA	Seguridad	L_IT	
+lu-kore	lu-kore	construcción	remoto	VERIFICADA	Seguridad	L_IT	
+meka-mode	meka-mode	construcción	automatico	VERIFICADA	Paquetes	L_IT	

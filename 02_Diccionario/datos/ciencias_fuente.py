@@ -129,7 +129,7 @@ COMPUESTOS += [
  ("ke-no","si no (else)",INF,PR),("tare-no","falso / mentira (no verdad)",INF,PR),("telo-tera","evento (cambio en el tiempo)",INF,PR),("sape-mado","rendimiento (velocidad de cálculo)",INF,PR),
  # datos
  ("doke-kopa","archivo (contenedor de datos)",INF,DA),("doke-mena","base de datos (memoria de datos)",INF,DA),("mena-fena","guardar (poner en la memoria)",INF,DA),
- ("sena-rela","cadena de texto (signos unidos)",INF,DA),("doke-raga","lista (datos en fila)",INF,DA),("doke-mata","arreglo / array (datos en matriz)",INF,DA),("nelo-doke","árbol de datos (planta de datos)",INF,DA),
+ ("sena-rela","cadena de texto (signos unidos)",INF,DA),("doke-raga","lista / listar (datos en fila)",INF,DA),("doke-mata","arreglo / array (datos en matriz)",INF,DA),("nelo-doke","árbol de datos (planta de datos)",INF,DA),
  ("rela-seta","grafo (conjunto de conexiones)",INF,DA),("doke-gura","entrada de datos (datos que entran)",INF,DA),("doke-pema","salida de datos (datos que salen)",INF,DA),
  ("nuse-dare","borrar / eliminar / eliminación (hacer vacío)",INF,DA),("dare-se","copiar / duplicar (hacer igual)",INF,DA),("tera-dore","versión (forma en el tiempo)",INF,DA),("tera-dore-mena","control de versiones (memoria de versiones)",INF,DA),
  # redes y web
@@ -404,14 +404,14 @@ COMPUESTOS += [
  ("duma-dare","mover (hacer movimiento)",L5,"Interfaz"),
  ("gore-telo","crecer / escalar / cambiar de tamaño / redimensionar (cambio de tamaño)",L5,"Interfaz"),
  ("te-dore","estado (forma actual)",L5,"Interfaz"),
- ("rela-dare","conectar (hacer unión)",L5,"Interfaz"),
+ ("rela-dare","conectar / unir (hacer unión)",L5,"Interfaz"),
  ("nume-seta","preferencias (conjunto de deseos)",L5,"Interfaz"),
  ("go-bado","prioridad (valor alto)",L5,"Interfaz"),
  ("delo-mado","filtro / filtrar (proceso de selección)",L5,"Interfaz"),
  ("sena-gore-po","icono (signo pequeño)",L5,"Interfaz"),
  ("meka-ko","automático / automáticamente (hecho por la máquina)",L5,"Interfaz"),
  ("delo-nuse","cortar / recortar (tomar y dejar vacío)",L5,"Interfaz"),
- ("pado-kore","origen (lugar de comienzo)",L5,"Interfaz"),
+ ("pado-kore","origen / fuente (lugar de comienzo)",L5,"Interfaz"),
  ("gade-kare","autenticación (identidad correcta)",L5,"Interfaz"),
  ("rela-nado","puerto de red (acceso de la red)",L5,"Interfaz"),
  ("pu-duma","continuar / reanudar / avanzar / adelante (hacer duración)",L5,"Interfaz"),
@@ -874,7 +874,7 @@ COMPUESTOS += [
  ("nuse-sena","espacio (signo vacío)",L17,"Términos de gramática"),
  ("sone-faro","acento (fuerza del sonido)",L17,"Términos de gramática"),
  ("faro-bema","intensidad (cantidad de fuerza)",L17,"Términos de gramática"),
- ("se-mede","comparación (medir la igualdad)",L17,"Términos de gramática"),
+ ("se-mede","comparación / comparar (medir la igualdad)",L17,"Términos de gramática"),
  ("ka-reka-palo","interrogativo (palabra de pregunta)",L17,"Términos de gramática"),
  ("ra-rela","relativo (unión con ra)",L17,"Términos de gramática"),
  ("reka-fese-rela","subordinación (oración unida)",L17,"Términos de gramática"),
@@ -1658,7 +1658,7 @@ COMPUESTOS += [
  ("kare-lodu","auditoría / revisar / revisión (lectura de la corrección)",L_IT,"Seguridad"),
  ("rela-pode","compatibilidad / compatible (posibilidad de unión)",L_IT,"Programación"),
  ("gule-kade-no","obsoleto (viejo sin uso)",L_IT,"Programación"),
- ("kema-rela","fusión / fusionar / combinar / combinación (unir objetos)",L_IT,"Programación"),
+ ("kema-rela","fusión / fusionar / combinar / combinación / concatenar (unir objetos)",L_IT,"Programación"),
  ("loka-fena","despliegue / desplegar (poner en línea)",L_IT,"Programación"),
  ("se-tera-no","asíncrono (sin igual tiempo)",L_IT,"Programación"),
  ("kore-fese","ámbito / alcance (límite del lugar)",L_IT,"Programación"),
@@ -1823,4 +1823,18 @@ COMPUESTOS += [
  ("pu-dare","preparar",L_IT,"Interfaz"),
  ("dare-pado","generar",L_IT,"Interfaz"),
  ("banu-palo","digito",L_IT,"Datos"),
+]
+
+# L_IT: generado con analizar_it.py desde propuestas (contexto = dominio en que se usa). Compuestos de 2-3 elementos con raíces existentes.
+L_IT = "L_IT"
+COMPUESTOS += [
+ ("bema-dare","contar",L_IT,"Consola y comandos"),
+ ("tare-fese","absoluto",L_IT,"Consola y comandos"),
+ ("daku-sena","comodin (signo incognita)",L_IT,"Consola y comandos"),
+ ("karo-meka","interprete",L_IT,"Consola y comandos"),
+ ("kore-seta","region / regional",L_IT,"Procesos"),
+ ("saro-bure","publico",L_IT,"Seguridad"),
+ ("tera-gune","caducar / caducado",L_IT,"Seguridad"),
+ ("lu-kore","remoto",L_IT,"Seguridad"),
+ ("meka-mode","automatico",L_IT,"Paquetes"),
 ]

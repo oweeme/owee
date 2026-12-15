@@ -1823,3 +1823,10 @@ El sitio tiene ahora **228 textos en Owee** (`07_Sitio_Web/ui_owee*.tsv`, valida
 - Lote 31: 28 compuestos (recordar, profundidad, recomendar, contener, resaltar, heredar, atributo, identificador, restricción, transporte, contraer, centrar, liberar, dinámico, variación, subtítulo, segmento, trazar, agregar, paisaje, esquina, continuo, vincular…) y glosas ampliadas (previo, necesario, tipografía, deshacer/revertir, rectángulo, reflejo, compatible, redimensionar). Lote 32: 8 compuestos (general, falta, encima, debajo, contribución, preparar, generar, dígito) y glosas (medio, corregir, admitir, deshabilitar).
 - Cobertura de interfaz 77,7 % → 79,8 % (faltan ≈5 palabras para el 80 %).
 - Auditoría: 2132 formas; sin duplicados, sin fonología inválida, sin compuestos de más de 3 elementos, todas las partes existen, 100 % con audio e inglés. Se corrigieron 3 glosas repetidas (apariencia, desplazar, descripción). Quedan 24 glosas compartidas entre dos formas, casi todas preexistentes y de sentido distinto según contexto (ratón, clase, ruta…).
+
+## 120. Lote 33: consola, sistema y seguridad
+
+- El autor aprobó las 80 palabras nuevas de la página de revisión (APROBADA: 1757).
+- 9 compuestos (contar, absoluto, comodín, intérprete, región, público, caducar, remoto, automático) y glosas ampliadas (comparar, unir, concatenar, fuente, listar, paquete, permitir). Muchas propuestas ya existían con otra forma y se resolvieron ampliando glosa.
+- Conceptos de informática: 41 % → 42 % (438 hay, 237 componibles, 360 faltan de 1035). Interfaz real: 79,9 %.
+- Áreas más débiles: servidores (17 %), web y nube (20 %), móviles (23 %), aplicaciones cotidianas (35 %), bases de datos (33 %).

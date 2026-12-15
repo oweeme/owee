@@ -115,13 +115,11 @@ extendido	25	6
 grosor	25	5
 diferencia	25	10
 anulación	25	9
-listado	25	7
 calculando	25	17
 ocurrido	25	19
 dev	25	9
 repujado	25	4
 instrucciones	25	10
-caducado	25	11
 dsa	25	9
 update	25	8
 vencimiento	25	7
@@ -271,7 +269,6 @@ bazaar	19	1
 fichero	19	6
 nevada	19	3
 opaco	19	13
-listar	19	15
 smart	19	11
 utilidades	19	13
 crítica	19	11
@@ -298,7 +295,6 @@ inverso	18	9
 recorrer	18	8
 disposición	18	14
 sobrescribir	18	8
-contador	18	9
 tonga	18	7
 enorme	18	15
 mac	18	10
@@ -458,7 +454,6 @@ espacial	15	9
 teletexto	15	1
 brisa	15	4
 erróneo	15	13
-comparar	15	11
 descendente	15	12
 mediano	15	13
 pares	15	10
@@ -975,7 +970,6 @@ desentrelazado	9	1
 sintonizador	9	1
 arm	9	6
 rgba	9	3
-absoluto	9	5
 códecs	9	2
 reconectar	9	6
 clon	9	2
@@ -1064,7 +1058,6 @@ lvm	9	2
 varía	9	9
 reconocida	9	8
 widget	9	5
-regionales	9	7
 destaque	9	1
 finanzas	9	5
 license	9	4
@@ -1104,7 +1097,6 @@ webrtc	9	7
 planifica	9	5
 iceweasel	9	9
 tabs	9	6
-regional	9	7
 reviewing	9	6
 times	9	9
 monospace	9	9
@@ -1311,7 +1303,6 @@ ninja	8	6
 baloncesto	8	8
 ibans	8	5
 backend	8	8
-caducada	8	7
 qevcp	8	8
 qncp	8	8
 investiga	8	6
@@ -1535,7 +1526,6 @@ ssd	7	1
 inmovilidad	7	2
 enriquecido	7	7
 considerado	7	7
-compare	7	7
 remove	7	7
 indicada	7	7
 atardecer	7	7
@@ -1863,7 +1853,6 @@ golf	6	4
 reorganizar	6	4
 box	6	2
 aleatoriamente	6	4
-compara	6	6
 monitoriza	6	6
 spi	6	1
 quota	6	4
@@ -2303,7 +2292,6 @@ técnica	5	4
 extraíbles	5	3
 cruzado	5	2
 separada	5	4
-caduca	5	5
 lotes	5	4
 tirar	5	4
 lanzamientos	5	2
@@ -2428,7 +2416,6 @@ ettrich	5	5
 lba	5	1
 ecc	5	1
 instrucción	5	1
-listados	5	4
 inesperado	5	4
 iec	5	1
 insuficiente	5	3
@@ -3512,7 +3499,6 @@ asimétrica	3	2
 procedimiento	3	2
 truncar	3	3
 anulado	3	3
-listando	3	3
 realiza	3	3
 autenticar	3	3
 apt	3	1
@@ -4163,7 +4149,6 @@ ross	2	2
 gebauer	2	2
 christoph	2	2
 cullmann	2	2
-contadores	2	2
 cristi	2	2
 dumitrescu	2	2
 naber	2	2
@@ -5015,7 +5000,6 @@ kibibyte	2	2
 mebibyte	2	2
 hubo	2	2
 colorimétrica	2	1
-absoluta	2	2
 hsi	2	2
 sinuosidal	2	2
 inc	2	2
@@ -7084,8 +7068,6 @@ indefinidamente	1	1
 multiplexores	1	1
 supresor	1	1
 command	1	1
-concatenadas	1	1
-concatenación	1	1
 contemporania	1	1
 cristiana	1	1
 dejó	1	1
@@ -7517,7 +7499,6 @@ brauch	1	1
 tyson	1	1
 waqar	1	1
 ahmed	1	1
-comodines	1	1
 emmanuel	1	1
 pescosta	1	1
 felix	1	1
@@ -9837,7 +9818,6 @@ desnormalizada	1	1
 qalc	1	1
 sabía	1	1
 jpe	1	1
-contando	1	1
 inútil	1	1
 embargo	1	1
 pipe	1	1
