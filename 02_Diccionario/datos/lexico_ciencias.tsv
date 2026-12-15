@@ -603,7 +603,7 @@ tume-faro	tume-faro	construcción	cuerno (fuerza de la cabeza)	APROBADA	Cuerpo h
 pado-kopa	pado-kopa	construcción	huevo (contenedor del comienzo)	APROBADA	Cuerpo humano y animal	Cuerpo y naturaleza	
 naku-nobe	naku-nobe	construcción	leche (bebida del hijo)	APROBADA	Cuerpo humano y animal	Cuerpo y naturaleza	
 ruma-lore	ruma-lore	construcción	mascota (animal de afecto)	APROBADA	Cuerpo humano y animal	Cuerpo y naturaleza	
-taro-goda	taro-goda	construcción	piedra (tierra sólida)	APROBADA	Naturaleza concreta	Cuerpo y naturaleza	
+taro-goda	taro-goda	construcción	piedra / roca (tierra sólida)	APROBADA	Naturaleza concreta	Cuerpo y naturaleza	
 taro-gore-po	taro-gore-po	construcción	arena (tierra pequeña)	APROBADA	Naturaleza concreta	Cuerpo y naturaleza	
 taro-suna	taro-suna	construcción	barro (tierra y agua)	APROBADA	Naturaleza concreta	Cuerpo y naturaleza	
 taro-sura	taro-sura	construcción	polvo (tierra en el aire)	APROBADA	Naturaleza concreta	Cuerpo y naturaleza	
@@ -647,7 +647,7 @@ gura-enu	gura-enu	construcción	absorción de energía	AUDITADO 2.0	Construccion
 fuda-duma-rata	fuda-duma-rata	construcción	caudal (tasa de flujo de fluido)	AUDITADO 2.0	Construcciones	Física	
 dore-fese	dore-fese	construcción	contorno (límite de la forma)	AUDITADO 2.0	Construcciones	Matemáticas	
 fame-gore-pa	fame-gore-pa	construcción	almuerzo (comida grande)	APROBADA	Calendario y tiempo	Vida diaria (lote 2)	
-pado-fame	pado-fame	construcción	desayuno (comida del comienzo)	APROBADA	Calendario y tiempo	Vida diaria (lote 2)	
+pado-fame	pado-fame	construcción	desayuno / desayunar (comida del comienzo)	APROBADA	Calendario y tiempo	Vida diaria (lote 2)	
 gune-fame	gune-fame	construcción	cena (comida del final)	APROBADA	Calendario y tiempo	Vida diaria (lote 2)	
 sade-kelo-palo	sade-kelo-palo	construcción	estación del año (parte del año)	APROBADA	Calendario y tiempo	Vida diaria (lote 2)	
 fure-pa-tera	fure-pa-tera	construcción	verano (tiempo caliente)	APROBADA	Calendario y tiempo	Vida diaria (lote 2)	
@@ -701,14 +701,14 @@ salo-feke	salo-feke	construcción	lámpara (herramienta de luz)	APROBADA	Casa y 
 tume-bume	tume-bume	construcción	sombrero (ropa de la cabeza)	APROBADA	Casa y ropa	Vida diaria (lote 2)	
 doma-bume	doma-bume	construcción	camisa (ropa del pecho)	APROBADA	Casa y ropa	Vida diaria (lote 2)	
 kalu-bume	kalu-bume	construcción	pantalón (ropa de la pierna)	APROBADA	Casa y ropa	Vida diaria (lote 2)	
-maku-bume	maku-bume	construcción	guante (ropa de la mano)	APROBADA	Casa y ropa	Vida diaria (lote 2)	
+maku-bume	maku-bume	construcción	guante / guantes (ropa de la mano)	APROBADA	Casa y ropa	Vida diaria (lote 2)	
 sado-bosa	sado-bosa	construcción	enfermedad (rotura de la salud)	APROBADA	Salud	Vida diaria (lote 2)	
 bosa-dune	bosa-dune	construcción	dolor (sentir rotura)	APROBADA	Salud	Vida diaria (lote 2)	
 sado-feke	sado-feke	construcción	medicina (herramienta de salud)	APROBADA	Salud	Vida diaria (lote 2)	
 sado-nara	sado-nara	construcción	médico (persona de salud)	APROBADA	Salud	Vida diaria (lote 2)	
 sado-kuma	sado-kuma	construcción	hospital (casa de salud)	APROBADA	Salud	Vida diaria (lote 2)	
 bora-fure-pa	bora-fure-pa	construcción	fiebre (cuerpo caliente)	APROBADA	Salud	Vida diaria (lote 2)	
-bora-bosa	bora-bosa	construcción	herida (rotura del cuerpo)	APROBADA	Salud	Vida diaria (lote 2)	
+bora-bosa	bora-bosa	construcción	herida / herido (rotura del cuerpo)	APROBADA	Salud	Vida diaria (lote 2)	
 sado-rude	sado-rude	construcción	curar (reparar la salud)	APROBADA	Salud	Vida diaria (lote 2)	
 bado-feke	bado-feke	construcción	dinero (herramienta de valor)	APROBADA	Dinero y comercio	Vida diaria (lote 2)	
 kera-fedo	kera-fedo	construcción	comprar (obtener con pago)	APROBADA	Dinero y comercio	Vida diaria (lote 2)	
@@ -720,7 +720,7 @@ bado-pa	bado-pa	construcción	caro / valioso (valor más)	APROBADA	Dinero y come
 bado-po	bado-po	construcción	barato / de poco valor (valor menos)	APROBADA	Dinero y comercio	Vida diaria (lote 2)	
 fedo-no	fedo-no	construcción	gratis (sin pago)	APROBADA	Dinero y comercio	Vida diaria (lote 2)	
 fedo-pu	fedo-pu	construcción	deuda (pago futuro)	APROBADA	Dinero y comercio	Vida diaria (lote 2)	
-daro-fedo	daro-fedo	construcción	salario (pago del trabajo)	APROBADA	Dinero y comercio	Vida diaria (lote 2)	
+daro-fedo	daro-fedo	construcción	salario / sueldo (pago del trabajo)	APROBADA	Dinero y comercio	Vida diaria (lote 2)	
 meka-duma	meka-duma	construcción	vehículo (máquina de movimiento)	APROBADA	Transporte y viaje	Vida diaria (lote 2)	
 suna-meka	suna-meka	construcción	barco (máquina de agua)	APROBADA	Transporte y viaje	Vida diaria (lote 2)	
 sura-meka	sura-meka	construcción	avión (máquina de aire)	APROBADA	Transporte y viaje	Vida diaria (lote 2)	
@@ -779,7 +779,7 @@ dabo-gora	dabo-gora	construcción	contaminación (suciedad del entorno)	APROBADA
 kade-pu-kelo	kade-pu-kelo	construcción	reciclaje (usar en ciclo)	APROBADA	Tierra y clima	Ciencia y sociedad (lote 3)	
 tase-kuma	tase-kuma	construcción	escuela (casa de aprender)	APROBADA	Educación	Ciencia y sociedad (lote 3)	
 fela-nara	fela-nara	construcción	maestro (persona que enseña)	APROBADA	Educación	Ciencia y sociedad (lote 3)	
-tase-nara	tase-nara	construcción	alumno (persona que aprende)	APROBADA	Educación	Ciencia y sociedad (lote 3)	
+tase-nara	tase-nara	construcción	alumno / estudiante (persona que aprende)	APROBADA	Educación	Ciencia y sociedad (lote 3)	
 beka-seta	beka-seta	construcción	libro (objeto de escritura)	APROBADA	Educación	Ciencia y sociedad (lote 3)	
 beka-feke	beka-feke	construcción	bolígrafo / lápiz (herramienta de escritura)	APROBADA	Educación	Ciencia y sociedad (lote 3)	
 tase-mede	tase-mede	construcción	examen (medir el aprendizaje)	APROBADA	Educación	Ciencia y sociedad (lote 3)	
@@ -1306,7 +1306,7 @@ bufu-tame	bufu-tame	construcción	chica / muchacha (mujer joven)	APROBADA	Person
 pade-mopu	pade-mopu	construcción	papá / padre	APROBADA	Personas	Palabras prácticas de cada día (lote 20)	
 pade-bufu	pade-bufu	construcción	mamá / madre	APROBADA	Personas	Palabras prácticas de cada día (lote 20)	
 gusha-pu	gusha-pu	construcción	novio/a (futura pareja)	APROBADA	Personas	Palabras prácticas de cada día (lote 20)	
-naku-se	naku-se	construcción	gemelo/a (hijo igual)	APROBADA	Personas	Palabras prácticas de cada día (lote 20)	
+naku-se	naku-se	construcción	gemelo/a / gemelos (hijo igual)	APROBADA	Personas	Palabras prácticas de cada día (lote 20)	
 te-fusu	te-fusu	construcción	hoy (el día de ahora)	APROBADA	Tiempo	Palabras prácticas de cada día (lote 20)	
 pe-fusu	pe-fusu	construcción	ayer (el día anterior)	APROBADA	Tiempo	Palabras prácticas de cada día (lote 20)	
 pu-fusu	pu-fusu	construcción	mañana, el día siguiente	APROBADA	Tiempo	Palabras prácticas de cada día (lote 20)	
@@ -1385,7 +1385,7 @@ pado-le	pado-le	construcción	temprano (cerca del comienzo)	APROBADA	Palabras de
 pu-le	pu-le	construcción	pronto (futuro cercano)	APROBADA	Palabras de enlace	Conversación, oficios y relatos (lote 21)	
 ka-reka	ka-reka	construcción	preguntar (comunicación de pregunta)	APROBADA	Verbos comunes	Conversación, oficios y relatos (lote 21)	
 karo-pema	karo-pema	construcción	explicar (dar entendimiento)	APROBADA	Verbos comunes	Conversación, oficios y relatos (lote 21)	
-tare-rena	tare-rena	construcción	creer (pensar que es verdad)	APROBADA	Verbos comunes	Conversación, oficios y relatos (lote 21)	
+tare-rena	tare-rena	construcción	creer / creencia (pensar que es verdad)	APROBADA	Verbos comunes	Conversación, oficios y relatos (lote 21)	
 mena-no	mena-no	construcción	olvidar (sin memoria)	APROBADA	Verbos comunes	Conversación, oficios y relatos (lote 21)	
 pode-dare	pode-dare	construcción	intentar (hacer lo posible)	APROBADA	Verbos comunes	Conversación, oficios y relatos (lote 21)	
 gune-kera	gune-kera	construcción	lograr (obtener el fin)	APROBADA	Verbos comunes	Conversación, oficios y relatos (lote 21)	
@@ -1926,21 +1926,27 @@ mena-reka	mena-reka	construcción	recordatorio	APROBADA	Aplicaciones	L_IT
 kume-kopa	kume-kopa	construcción	carrito de compras	APROBADA	Aplicaciones	L_IT	
 dese-reka	dese-reka	construcción	encuesta	APROBADA	Aplicaciones	L_IT	
 nofo-kema	nofo-kema	construcción	juguete	APROBADA	Aplicaciones	L_IT	
-foma-sena	foma-sena	construcción	sintaxis	VERIFICADA	Programación	L_IT	
-dare-pado-feke	dare-pado-feke	construcción	generador	VERIFICADA	Programación	L_IT	
-mata-palo	mata-palo	construcción	celda	VERIFICADA	Edición	L_IT	
-faro-dore	faro-dore	construcción	negrita	VERIFICADA	Edición	L_IT	
-tora-dore	tora-dore	construcción	cursiva / inclinado	VERIFICADA	Edición	L_IT	
-gu-loka	gu-loka	construcción	subrayado / subrayar	VERIFICADA	Edición	L_IT	
-reka-fese-seta	reka-fese-seta	construcción	parrafo	VERIFICADA	Edición	L_IT	
-tora-meka	tora-meka	construcción	enrutador	VERIFICADA	Red	L_IT	
-tare-no-dore	tare-no-dore	construcción	virtual	VERIFICADA	Red	L_IT	
-duma-dore	duma-dore	construcción	animacion	VERIFICADA	Interfaz	L_IT	
-pado-feke	pado-feke	construcción	lanzador	VERIFICADA	Interfaz	L_IT	
-kare-mora-no	kare-mora-no	construcción	invalido	VERIFICADA	Mensajes	L_IT	
-pe-fena	pe-fena	construcción	restablecer / reponer	VERIFICADA	Mensajes	L_IT	
-pa-daro	pa-daro	construcción	multitarea	VERIFICADA	Interfaz	L_IT	
-loke-tabe-fadu	loke-tabe-fadu	construcción	salvapantallas	VERIFICADA	Interfaz	L_IT	
-gune-pe	gune-pe	construcción	completado / terminado	VERIFICADA	Mensajes	L_IT	
-dare-reka-nado	dare-reka-nado	construcción	shell / entrada de ordenes	VERIFICADA	Consola	L_IT	
-tera-dore-fena	tera-dore-fena	construcción	commit / confirmar cambios	VERIFICADA	Programación	L_IT	
+foma-sena	foma-sena	construcción	sintaxis	APROBADA	Programación	L_IT	
+dare-pado-feke	dare-pado-feke	construcción	generador	APROBADA	Programación	L_IT	
+mata-palo	mata-palo	construcción	celda	APROBADA	Edición	L_IT	
+faro-dore	faro-dore	construcción	negrita	APROBADA	Edición	L_IT	
+tora-dore	tora-dore	construcción	cursiva / inclinado	APROBADA	Edición	L_IT	
+gu-loka	gu-loka	construcción	subrayado / subrayar	APROBADA	Edición	L_IT	
+reka-fese-seta	reka-fese-seta	construcción	parrafo	APROBADA	Edición	L_IT	
+tora-meka	tora-meka	construcción	enrutador	APROBADA	Red	L_IT	
+tare-no-dore	tare-no-dore	construcción	virtual	APROBADA	Red	L_IT	
+duma-dore	duma-dore	construcción	animacion	APROBADA	Interfaz	L_IT	
+pado-feke	pado-feke	construcción	lanzador	APROBADA	Interfaz	L_IT	
+kare-mora-no	kare-mora-no	construcción	invalido	APROBADA	Mensajes	L_IT	
+pe-fena	pe-fena	construcción	restablecer / reponer	APROBADA	Mensajes	L_IT	
+pa-daro	pa-daro	construcción	multitarea	APROBADA	Interfaz	L_IT	
+loke-tabe-fadu	loke-tabe-fadu	construcción	salvapantallas	APROBADA	Interfaz	L_IT	
+gune-pe	gune-pe	construcción	completado / terminado	APROBADA	Mensajes	L_IT	
+dare-reka-nado	dare-reka-nado	construcción	shell / entrada de ordenes	APROBADA	Consola	L_IT	
+tera-dore-fena	tera-dore-fena	construcción	commit / confirmar cambios	APROBADA	Programación	L_IT	
+lena-dune	lena-dune	construcción	feliz	VERIFICADA	Vida diaria	L_VD	
+rufosu-kade	rufosu-kade	construcción	peinar / peinarse	VERIFICADA	Vida diaria	L_VD	
+lena-dore	lena-dore	construcción	belleza / bello	VERIFICADA	Vida diaria	L_VD	
+daro-kema	daro-kema	construcción	obra (cosa hecha)	VERIFICADA	Vida diaria	L_VD	
+nelo-fena	nelo-fena	construcción	plantar	VERIFICADA	Vida diaria	L_VD	
+tada-saro	tada-saro	construcción	encuentro / reunion	VERIFICADA	Vida diaria	L_VD	

@@ -836,7 +836,7 @@ tume-faro	horn
 pado-kopa	egg
 naku-nobe	milk
 ruma-lore	pet
-taro-goda	stone
+taro-goda	stone / rock
 taro-gore-po	sand
 taro-suna	mud
 taro-sura	dust
@@ -880,7 +880,7 @@ gura-enu	energy absorption
 fuda-duma-rata	flow rate
 dore-fese	outline
 fame-gore-pa	lunch
-pado-fame	breakfast
+pado-fame	breakfast / have breakfast
 gune-fame	dinner
 sade-kelo-palo	season
 fure-pa-tera	summer
@@ -934,14 +934,14 @@ salo-feke	lamp
 tume-bume	hat
 doma-bume	shirt
 kalu-bume	trousers
-maku-bume	glove
+maku-bume	glove / gloves
 sado-bosa	illness
 bosa-dune	pain
 sado-feke	medicine
 sado-nara	doctor
 sado-kuma	hospital
 bora-fure-pa	fever
-bora-bosa	wound
+bora-bosa	wound / injured
 sado-rude	to heal
 bado-feke	money
 kera-fedo	to buy
@@ -1539,7 +1539,7 @@ bufu-tame	young woman
 pade-mopu	father
 pade-bufu	mother
 gusha-pu	boyfriend
-naku-se	twin
+naku-se	twin / twins
 te-fusu	today
 pe-fusu	yesterday
 pu-fusu	tomorrow
@@ -1618,7 +1618,7 @@ pado-le	early
 pu-le	soon
 ka-reka	to ask
 karo-pema	to explain
-tare-rena	to believe
+tare-rena	to believe / belief
 mena-no	to forget
 pode-dare	to try
 gune-kera	to achieve
@@ -2177,3 +2177,9 @@ loke-tabe-fadu	screensaver
 gune-pe	completed
 dare-reka-nado	shell
 tera-dore-fena	commit
+lena-dune	happy
+rufosu-kade	comb
+lena-dore	beauty
+daro-kema	work (of art)
+nelo-fena	plant
+tada-saro	meeting

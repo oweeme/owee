@@ -1855,3 +1855,9 @@ El sitio tiene ahora **228 textos en Owee** (`07_Sitio_Web/ui_owee*.tsv`, valida
 ## 125. Lote 38: shell y commit (decisión del autor)
 
 - `dare-reka-nado` = shell («entrada de órdenes», propuesta del autor); `tera-dore-fena` = commit; glosas ampliadas: respaldo (`dare-se-fadu`), firewall (`rela-fadu`).
+
+## 126. Lote 39: revisión de otras áreas (vida diaria, personas, naturaleza)
+
+- Aprobadas las 18 palabras de los lotes 37-38 (APROBADA: 1803).
+- Revisión de 1489 conceptos de uso diario en 44 áreas: 1436 cubiertos (96 %); faltan 53, casi todos huecos de glosa (la palabra existe con otra forma). 6 compuestos nuevos (feliz, peinar, belleza, obra, plantar, encuentro) y 9 glosas ampliadas (desayunar, estudiante, roca, guantes, gemelos, creencia, herido, sueldo).
+- Pendiente de aprobación del autor (glosas en palabras base): tare «verdadero», kare «correcto», pode «posible», sado «sano», bure «abierto», kose «cerrado», se «igual / mismo», reka «decir», suma «vivir», kasu «porque», nume «desear», lore «cariño», gune «final», pado «principio».

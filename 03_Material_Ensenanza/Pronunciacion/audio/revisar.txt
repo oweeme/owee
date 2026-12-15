@@ -101,3 +101,5 @@ loke-tabe-fadu
 gune-pe
 dare-reka-nado
 tera-dore-fena
+rufosu-kade
+tada-saro

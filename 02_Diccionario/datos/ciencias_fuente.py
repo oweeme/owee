@@ -179,7 +179,7 @@ COMPUESTOS += [
  ("bora-gune","cola (fin del cuerpo)",CN,CU),("tume-faro","cuerno (fuerza de la cabeza)",CN,CU),
  ("pado-kopa","huevo (contenedor del comienzo)",CN,CU),("naku-nobe","leche (bebida del hijo)",CN,CU),("ruma-lore","mascota (animal de afecto)",CN,CU),
  # tierra, agua, fuego, aire
- ("taro-goda","piedra (tierra sólida)",CN,NA),("taro-gore-po","arena (tierra pequeña)",CN,NA),("taro-suna","barro (tierra y agua)",CN,NA),("taro-sura","polvo (tierra en el aire)",CN,NA),
+ ("taro-goda","piedra / roca (tierra sólida)",CN,NA),("taro-gore-po","arena (tierra pequeña)",CN,NA),("taro-suna","barro (tierra y agua)",CN,NA),("taro-sura","polvo (tierra en el aire)",CN,NA),
  ("pore-sura","humo (aire de fuego)",CN,NA),("pore-taro","ceniza (tierra de fuego)",CN,NA),("pore-salo","llama (luz de fuego)",CN,NA),
  ("suna-goda","hielo (agua sólida)",CN,NA),("suna-boga","vapor (agua gaseosa)",CN,NA),
  ("kuna-sone","trueno (sonido del cielo)",CN,NA),("kuna-faro","rayo (fuerza del cielo)",CN,NA),("suna-taro","isla (tierra del agua)",CN,NA),
@@ -211,7 +211,7 @@ V2 = "Vida diaria (lote 2)"
 CT, GE, FA, CC, CR, SA, DI, TR = ("Calendario y tiempo", "Geografía", "Familia y personas", "Comida y cocina", "Casa y ropa", "Salud", "Dinero y comercio", "Transporte y viaje")
 COMPUESTOS += [
  ("fame-gore-pa","almuerzo (comida grande)",V2,CT),
- ("pado-fame","desayuno (comida del comienzo)",V2,CT),("gune-fame","cena (comida del final)",V2,CT),
+ ("pado-fame","desayuno / desayunar (comida del comienzo)",V2,CT),("gune-fame","cena (comida del final)",V2,CT),
  ("sade-kelo-palo","estación del año (parte del año)",V2,CT),("fure-pa-tera","verano (tiempo caliente)",V2,CT),("fure-po-tera","invierno (tiempo frío)",V2,CT),
  ("suna-tera","época de lluvias (tiempo de agua)",V2,CT),("suna-nuse-tera","época seca (tiempo sin agua)",V2,CT),
  ("taro-gore-pa","continente (gran tierra)",V2,GE),("kuma-seta","ciudad / pueblo (conjunto de casas)",V2,GE),("bade-kore","capital (lugar de autoridad)",V2,GE),
@@ -231,14 +231,14 @@ COMPUESTOS += [
  ("kuma-fese","pared (límite de la casa)",V2,CR),("kuma-tabe","suelo (superficie de la casa)",V2,CR),("go-nado","escalera (acceso hacia arriba)",V2,CR),
  ("nado-feke","llave (herramienta de acceso)",V2,CR),("sule-tabe","cama (superficie de dormir)",V2,CR),("salo-feke","lámpara (herramienta de luz)",V2,CR),
  ("tume-bume","sombrero (ropa de la cabeza)",V2,CR),("doma-bume","camisa (ropa del pecho)",V2,CR),("kalu-bume","pantalón (ropa de la pierna)",V2,CR),
- ("maku-bume","guante (ropa de la mano)",V2,CR),
+ ("maku-bume","guante / guantes (ropa de la mano)",V2,CR),
  ("sado-bosa","enfermedad (rotura de la salud)",V2,SA),("bosa-dune","dolor (sentir rotura)",V2,SA),("sado-feke","medicina (herramienta de salud)",V2,SA),
  ("sado-nara","médico (persona de salud)",V2,SA),("sado-kuma","hospital (casa de salud)",V2,SA),("bora-fure-pa","fiebre (cuerpo caliente)",V2,SA),
- ("bora-bosa","herida (rotura del cuerpo)",V2,SA),("sado-rude","curar (reparar la salud)",V2,SA),
+ ("bora-bosa","herida / herido (rotura del cuerpo)",V2,SA),("sado-rude","curar (reparar la salud)",V2,SA),
  ("bado-feke","dinero (herramienta de valor)",V2,DI),("kera-fedo","comprar (obtener con pago)",V2,DI),("pema-fedo","vender (dar con pago)",V2,DI),
  ("kume-kuma","tienda (casa de intercambio)",V2,DI),("kume-kore","mercado (lugar de intercambio)",V2,DI),("bado-kopa","banco (contenedor de valor)",V2,DI),
  ("bado-pa","caro / valioso (valor más)",V2,DI),("bado-po","barato / de poco valor (valor menos)",V2,DI),("fedo-no","gratis (sin pago)",V2,DI),("fedo-pu","deuda (pago futuro)",V2,DI),
- ("daro-fedo","salario (pago del trabajo)",V2,DI),
+ ("daro-fedo","salario / sueldo (pago del trabajo)",V2,DI),
  ("meka-duma","vehículo (máquina de movimiento)",V2,TR),("suna-meka","barco (máquina de agua)",V2,TR),
  ("sura-meka","avión (máquina de aire)",V2,TR),("duma-nara","viajero (persona que se mueve)",V2,TR),
  ("suna-meka-kuma","puerto (casa de barcos)",V2,TR),("sura-meka-kuma","aeropuerto (casa de aviones)",V2,TR),("nado-sena","boleto (signo de acceso)",V2,TR),
@@ -300,7 +300,7 @@ COMPUESTOS += [
  ("kade-pu-kelo","reciclaje (usar en ciclo)",L3,"Tierra y clima"),
  ("tase-kuma","escuela (casa de aprender)",L3,"Educación"),
  ("fela-nara","maestro (persona que enseña)",L3,"Educación"),
- ("tase-nara","alumno (persona que aprende)",L3,"Educación"),
+ ("tase-nara","alumno / estudiante (persona que aprende)",L3,"Educación"),
  ("beka-seta","libro (objeto de escritura)",L3,"Educación"),
  ("beka-feke","bolígrafo / lápiz (herramienta de escritura)",L3,"Educación"),
  ("tase-mede","examen (medir el aprendizaje)",L3,"Educación"),
@@ -1133,7 +1133,7 @@ COMPUESTOS += [
  ("pade-mopu","papá / padre",L20,"Personas"),
  ("pade-bufu","mamá / madre",L20,"Personas"),
  ("gusha-pu","novio/a (futura pareja)",L20,"Personas"),
- ("naku-se","gemelo/a (hijo igual)",L20,"Personas"),
+ ("naku-se","gemelo/a / gemelos (hijo igual)",L20,"Personas"),
  ("te-fusu","hoy (el día de ahora)",L20,"Tiempo"),
  ("pe-fusu","ayer (el día anterior)",L20,"Tiempo"),
  ("pu-fusu","mañana, el día siguiente",L20,"Tiempo"),
@@ -1242,7 +1242,7 @@ COMPUESTOS += [
  ("pu-le","pronto (futuro cercano)",L21,"Palabras de enlace"),
  ("ka-reka","preguntar (comunicación de pregunta)",L21,"Verbos comunes"),
  ("karo-pema","explicar (dar entendimiento)",L21,"Verbos comunes"),
- ("tare-rena","creer (pensar que es verdad)",L21,"Verbos comunes"),
+ ("tare-rena","creer / creencia (pensar que es verdad)",L21,"Verbos comunes"),
  ("mena-no","olvidar (sin memoria)",L21,"Verbos comunes"),
  ("pode-dare","intentar (hacer lo posible)",L21,"Verbos comunes"),
  ("gune-kera","lograr (obtener el fin)",L21,"Verbos comunes"),
@@ -1899,4 +1899,15 @@ L_IT = "L_IT"
 COMPUESTOS += [
  ("dare-reka-nado","shell / entrada de ordenes",L_IT,"Consola"),
  ("tera-dore-fena","commit / confirmar cambios",L_IT,"Programación"),
+]
+
+# L_VD: generado con analizar_it.py desde propuestas (contexto = dominio en que se usa). Compuestos de 2-3 elementos con raíces existentes.
+L_IT = "L_VD"
+COMPUESTOS += [
+ ("lena-dune","feliz",L_IT,"Vida diaria"),
+ ("rufosu-kade","peinar / peinarse",L_IT,"Vida diaria"),
+ ("lena-dore","belleza / bello",L_IT,"Vida diaria"),
+ ("daro-kema","obra (cosa hecha)",L_IT,"Vida diaria"),
+ ("nelo-fena","plantar",L_IT,"Vida diaria"),
+ ("tada-saro","encuentro / reunion",L_IT,"Vida diaria"),
 ]
