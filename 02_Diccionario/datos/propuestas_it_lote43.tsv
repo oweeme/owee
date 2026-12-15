@@ -1,0 +1,43 @@
+owee	espanol	ingles	contexto	seccion
+# Lote 43 (propuesta): servidores y administracion, web y nube, moviles. Solo compuestos de raices existentes.
+se-bema-meka	balanceador de carga (máquina que iguala la cantidad)	load balancer	Servidores	Servidores y administración
+kare-no-mena	registro de errores (memoria de lo incorrecto)	error log	Servidores	Servidores y administración
+daro-raga	orquestación / orquestar (orden de trabajos)	orchestration	Servidores	Servidores y administración
+mora-fese	alta disponibilidad (existencia completa)	high availability	Servidores	Servidores y administración
+bosa-pe-fena	recuperación ante desastres (volver tras la rotura)	disaster recovery	Servidores	Servidores y administración
+kare-mede-gora	entorno de pruebas (mundo de prueba)	test environment	Servidores	Servidores y administración
+daro-kelo	tarea periódica (trabajo cíclico)	scheduled task	Servidores	Servidores y administración
+meka-kefe-nara	administrador de sistemas (persona que sostiene las máquinas)	system administrator	Servidores	Servidores y administración
+tera-dare-se	copia programada (copia por tiempo)	scheduled backup	Servidores	Servidores y administración
+remu-kopa	imagen de contenedor (imagen del recipiente)	container image	Servidores	Servidores y administración
+tera-daro-no	tiempo de inactividad (tiempo sin actividad)	downtime	Servidores	Servidores y administración
+fadu-sena	certificado de seguridad (signo de seguridad)	security certificate	Servidores	Servidores y administración
+choma-doke	centro de datos (centro de información)	data center	Servidores	Servidores y administración
+tare-meka	máquina física (máquina real)	physical machine	Servidores	Servidores y administración
+meka-pema-foma	configuración del servidor (forma del servidor)	server configuration	Servidores	Servidores y administración
+galo-te-dore	estado del servicio (estado del servicio)	service status	Servidores	Servidores y administración
+galo-pado	iniciar servicio (comienzo del servicio)	start service	Servidores	Servidores y administración
+galo-gune	detener servicio (fin del servicio)	stop service	Servidores	Servidores y administración
+kade-tera-pado	inicio de sesión (comienzo de sesión)	login	Web y nube	Web y nube
+kade-tera-gune	cierre de sesión (fin de sesión)	logout	Web y nube	Web y nube
+pema-lorudu	botón de enviar (botón de dar)	submit button	Web y nube	Web y nube
+rela-mado	aplicación web (programa de la red)	web application	Web y nube	Web y nube
+kume-loka	comercio electrónico (comercio en línea)	e-commerce	Web y nube	Web y nube
+mena-sena	cookie (señal de memoria)	cookie	Web y nube	Web y nube
+kore-rela-bosa	enlace roto (enlace con rotura)	broken link	Web y nube	Web y nube
+gura-sape-po	carga lenta (recibir con poca velocidad)	slow loading	Web y nube	Web y nube
+kera-seta	resultados de búsqueda (conjunto obtenido)	search results	Web y nube	Web y nube
+pado-lodu-tabe	página de inicio (página del comienzo)	home page	Web y nube	Web y nube
+gade-remu	avatar (imagen de identidad)	avatar	Web y nube	Web y nube
+nado-feke-gade	clave primaria (llave de identidad)	primary key	Datos	Bases de datos y datos
+pegu-mado	aplicación móvil (programa del teléfono)	mobile app	Móviles	Móviles
+mado-nado-pode	permisos de la aplicación (permiso del programa)	app permissions	Móviles	Móviles
+dema-no-mode	no molestar (modo sin dificultad)	do not disturb	Móviles	Móviles
+pegu-fedo-kema	tarjeta SIM (tarjeta del teléfono)	SIM card	Móviles	Móviles
+pado-loke-tabe	pantalla de inicio (pantalla del comienzo)	home screen	Móviles	Móviles
+enu-gura-sape	carga rápida (recibir energía rápido)	fast charging	Móviles	Móviles
+pado-lorudu	botón de inicio (botón del comienzo)	home button	Móviles	Móviles
+enu-lorudu	botón de encendido (botón de energía)	power button	Móviles	Móviles
+shuse-pase-no	llamada perdida (llamada no tenida)	missed call	Móviles	Móviles
+shuse-duma-bo	llamada entrante (llamada recibida)	incoming call	Móviles	Móviles
+sena-pema-kore	cobertura (lugar de señal)	coverage	Móviles	Móviles

@@ -1006,7 +1006,7 @@ mado-foma-kuma	mado-foma-kuma	construcción	repositorio de programas (casa de pr
 lu-doke-gura	lu-doke-gura	construcción	descargar (recibir datos de lejos)	APROBADA	Sistema operativo y programas	Informática y sistema (lote 10)	
 lu-doke-pema	lu-doke-pema	construcción	subir (dar datos lejos)	APROBADA	Sistema operativo y programas	Informática y sistema (lote 10)	
 dare-se-fadu	dare-se-fadu	construcción	copia de seguridad / respaldo (copia con seguridad)	APROBADA	Sistema operativo y programas	Informática y sistema (lote 10)	
-doke-rude	doke-rude	construcción	restaurar / recuperar / recuperación (reparar los datos)	APROBADA	Sistema operativo y programas	Informática y sistema (lote 10)	
+doke-rude	doke-rude	construcción	restaurar / restauración / recuperar / recuperación (reparar los datos)	APROBADA	Sistema operativo y programas	Informática y sistema (lote 10)	
 meka-gora-bade	meka-gora-bade	construcción	administrador (autoridad del sistema operativo)	APROBADA	Sistema operativo y programas	Informática y sistema (lote 10)	
 nado-pode	nado-pode	construcción	permiso / permitir (posibilidad de acceso)	APROBADA	Sistema operativo y programas	Informática y sistema (lote 10)	
 nara-kade-gade	nara-kade-gade	construcción	cuenta de usuario (identidad del usuario)	APROBADA	Sistema operativo y programas	Informática y sistema (lote 10)	
@@ -1969,3 +1969,44 @@ nado-pema	nado-pema	construcción	ceder / ceder el paso (dar acceso)	APROBADA	Na
 po-gade-dune	po-gade-dune	construcción	humildad / humilde (poco orgullo)	APROBADA	Narrativa	L_IT	
 selo-duma	selo-duma	construcción	rodear (moverse en circulo)	APROBADA	Narrativa	L_IT	
 fonu-kema	fonu-kema	construcción	dios / deidad / ser sagrado	VERIFICADA	Narrativa	L_IT	
+se-bema-meka	se-bema-meka	construcción	balanceador de carga (máquina que iguala la cantidad)	VERIFICADA	Servidores y administración	L_IT	
+kare-no-mena	kare-no-mena	construcción	registro de errores (memoria de lo incorrecto)	VERIFICADA	Servidores y administración	L_IT	
+daro-raga	daro-raga	construcción	orquestación / orquestar (orden de trabajos)	VERIFICADA	Servidores y administración	L_IT	
+mora-fese	mora-fese	construcción	alta disponibilidad (existencia completa)	VERIFICADA	Servidores y administración	L_IT	
+bosa-pe-fena	bosa-pe-fena	construcción	recuperación ante desastres (volver tras la rotura)	VERIFICADA	Servidores y administración	L_IT	
+kare-mede-gora	kare-mede-gora	construcción	entorno de pruebas (mundo de prueba)	VERIFICADA	Servidores y administración	L_IT	
+daro-kelo	daro-kelo	construcción	tarea periódica (trabajo cíclico)	VERIFICADA	Servidores y administración	L_IT	
+meka-kefe-nara	meka-kefe-nara	construcción	administrador de sistemas (persona que sostiene las máquinas)	VERIFICADA	Servidores y administración	L_IT	
+tera-dare-se	tera-dare-se	construcción	copia programada (copia por tiempo)	VERIFICADA	Servidores y administración	L_IT	
+remu-kopa	remu-kopa	construcción	imagen de contenedor (imagen del recipiente)	VERIFICADA	Servidores y administración	L_IT	
+tera-daro-no	tera-daro-no	construcción	tiempo de inactividad (tiempo sin actividad)	VERIFICADA	Servidores y administración	L_IT	
+fadu-sena	fadu-sena	construcción	certificado de seguridad (signo de seguridad)	VERIFICADA	Servidores y administración	L_IT	
+choma-doke	choma-doke	construcción	centro de datos (centro de información)	VERIFICADA	Servidores y administración	L_IT	
+tare-meka	tare-meka	construcción	máquina física (máquina real)	VERIFICADA	Servidores y administración	L_IT	
+meka-pema-foma	meka-pema-foma	construcción	configuración del servidor (forma del servidor)	VERIFICADA	Servidores y administración	L_IT	
+galo-te-dore	galo-te-dore	construcción	estado del servicio (estado del servicio)	VERIFICADA	Servidores y administración	L_IT	
+galo-pado	galo-pado	construcción	iniciar servicio (comienzo del servicio)	VERIFICADA	Servidores y administración	L_IT	
+galo-gune	galo-gune	construcción	detener servicio (fin del servicio)	VERIFICADA	Servidores y administración	L_IT	
+kade-tera-pado	kade-tera-pado	construcción	inicio de sesión (comienzo de sesión)	VERIFICADA	Web y nube	L_IT	
+kade-tera-gune	kade-tera-gune	construcción	cierre de sesión (fin de sesión)	VERIFICADA	Web y nube	L_IT	
+pema-lorudu	pema-lorudu	construcción	botón de enviar (botón de dar)	VERIFICADA	Web y nube	L_IT	
+rela-mado	rela-mado	construcción	aplicación web (programa de la red)	VERIFICADA	Web y nube	L_IT	
+kume-loka	kume-loka	construcción	comercio electrónico (comercio en línea)	VERIFICADA	Web y nube	L_IT	
+mena-sena	mena-sena	construcción	cookie (señal de memoria)	VERIFICADA	Web y nube	L_IT	
+kore-rela-bosa	kore-rela-bosa	construcción	enlace roto (enlace con rotura)	VERIFICADA	Web y nube	L_IT	
+gura-sape-po	gura-sape-po	construcción	carga lenta (recibir con poca velocidad)	VERIFICADA	Web y nube	L_IT	
+kera-seta	kera-seta	construcción	resultados de búsqueda (conjunto obtenido)	VERIFICADA	Web y nube	L_IT	
+pado-lodu-tabe	pado-lodu-tabe	construcción	página de inicio (página del comienzo)	VERIFICADA	Web y nube	L_IT	
+gade-remu	gade-remu	construcción	avatar (imagen de identidad)	VERIFICADA	Web y nube	L_IT	
+nado-feke-gade	nado-feke-gade	construcción	clave primaria (llave de identidad)	VERIFICADA	Bases de datos y datos	L_IT	
+pegu-mado	pegu-mado	construcción	aplicación móvil (programa del teléfono)	VERIFICADA	Móviles	L_IT	
+mado-nado-pode	mado-nado-pode	construcción	permisos de la aplicación (permiso del programa)	VERIFICADA	Móviles	L_IT	
+dema-no-mode	dema-no-mode	construcción	no molestar (modo sin dificultad)	VERIFICADA	Móviles	L_IT	
+pegu-fedo-kema	pegu-fedo-kema	construcción	tarjeta SIM (tarjeta del teléfono)	VERIFICADA	Móviles	L_IT	
+pado-loke-tabe	pado-loke-tabe	construcción	pantalla de inicio (pantalla del comienzo)	VERIFICADA	Móviles	L_IT	
+enu-gura-sape	enu-gura-sape	construcción	carga rápida (recibir energía rápido)	VERIFICADA	Móviles	L_IT	
+pado-lorudu	pado-lorudu	construcción	botón de inicio (botón del comienzo)	VERIFICADA	Móviles	L_IT	
+enu-lorudu	enu-lorudu	construcción	botón de encendido (botón de energía)	VERIFICADA	Móviles	L_IT	
+shuse-pase-no	shuse-pase-no	construcción	llamada perdida (llamada no tenida)	VERIFICADA	Móviles	L_IT	
+shuse-duma-bo	shuse-duma-bo	construcción	llamada entrante (llamada recibida)	VERIFICADA	Móviles	L_IT	
+sena-pema-kore	sena-pema-kore	construcción	cobertura (lugar de señal)	VERIFICADA	Móviles	L_IT	

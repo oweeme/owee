@@ -1239,7 +1239,7 @@ mado-foma-kuma	software repository
 lu-doke-gura	to download
 lu-doke-pema	to upload
 dare-se-fadu	backup
-doke-rude	to restore / recover / recovery
+doke-rude	to restore / restoration / recover / recovery
 meka-gora-bade	administrator
 nado-pode	permission / allow
 nara-kade-gade	user account
@@ -2202,3 +2202,44 @@ nado-pema	to yield
 po-gade-dune	humility / humble
 selo-duma	to surround
 fonu-kema	god / deity / sacred being
+se-bema-meka	load balancer
+kare-no-mena	error log
+daro-raga	orchestration
+mora-fese	high availability
+bosa-pe-fena	disaster recovery
+kare-mede-gora	test environment
+daro-kelo	scheduled task
+meka-kefe-nara	system administrator
+tera-dare-se	scheduled backup
+remu-kopa	container image
+tera-daro-no	downtime
+fadu-sena	security certificate
+choma-doke	data center
+tare-meka	physical machine
+meka-pema-foma	server configuration
+galo-te-dore	service status
+galo-pado	start service
+galo-gune	stop service
+kade-tera-pado	login
+kade-tera-gune	logout
+pema-lorudu	submit button
+rela-mado	web application
+kume-loka	e-commerce
+mena-sena	cookie
+kore-rela-bosa	broken link
+gura-sape-po	slow loading
+kera-seta	search results
+pado-lodu-tabe	home page
+gade-remu	avatar
+nado-feke-gade	primary key
+pegu-mado	mobile app
+mado-nado-pode	app permissions
+dema-no-mode	do not disturb
+pegu-fedo-kema	SIM card
+pado-loke-tabe	home screen
+enu-gura-sape	fast charging
+pado-lorudu	home button
+enu-lorudu	power button
+shuse-pase-no	missed call
+shuse-duma-bo	incoming call
+sena-pema-kore	coverage
