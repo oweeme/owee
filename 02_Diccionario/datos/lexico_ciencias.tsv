@@ -1395,7 +1395,7 @@ delo-to	delo-to	construcción	llevar (tomar hacia)	APROBADA	Verbos comunes	Conve
 delo-de	delo-de	construcción	traer (tomar desde)	APROBADA	Verbos comunes	Conversación, oficios y relatos (lote 21)	
 gu-duma	gu-duma	construcción	bajar (moverse abajo)	APROBADA	Verbos comunes	Conversación, oficios y relatos (lote 21)	
 kalu-sape	kalu-sape	construcción	correr (pierna rápida)	APROBADA	Verbos comunes	Conversación, oficios y relatos (lote 21)	
-lena-pa	lena-pa	construcción	preferir (más agrado)	APROBADA	Verbos comunes	Conversación, oficios y relatos (lote 21)	
+lena-pa	lena-pa	construcción	preferir / favorito (más agrado)	APROBADA	Verbos comunes	Conversación, oficios y relatos (lote 21)	
 lare-daro	lare-daro	construcción	estudiar (trabajo del saber)	APROBADA	Verbos comunes	Conversación, oficios y relatos (lote 21)	
 kuna-duma	kuna-duma	construcción	volar (moverse en el cielo)	APROBADA	Verbos comunes	Conversación, oficios y relatos (lote 21)	
 lafe-pa	lafe-pa	construcción	bueno (más calidad)	APROBADA	Adjetivos comunes	Conversación, oficios y relatos (lote 21)	
@@ -1746,7 +1746,7 @@ luma-pado	luma-pado	construcción	descubrir (primera percepción)	APROBADA	Accio
 pelo-reka	pelo-reka	construcción	prometer / promesa (palabra de deber)	APROBADA	Acciones	Lote 25 narrativa	
 kefe-lore	kefe-lore	construcción	cuidar (sostener con afecto)	APROBADA	Acciones	Lote 25 narrativa	
 dure-fese	dure-fese	construcción	eterno (duración completa)	APROBADA	Tiempo	Lote 25 narrativa	
-pa-po-se	pa-po-se	construcción	equilibrio (más y menos iguales)	APROBADA	Filosofía	Lote 25 narrativa	
+pa-po-se	pa-po-se	construcción	equilibrio / balancear (más y menos iguales)	APROBADA	Filosofía	Lote 25 narrativa	
 lare-malo	lare-malo	construcción	sabiduría (saber en calma)	APROBADA	Filosofía	Lote 25 narrativa	
 dare-no	dare-no	construcción	dejar ser / no actuar (no hacer)	APROBADA	Filosofía	Lote 25 narrativa	
 moke-lafe	moke-lafe	construcción	conveniencia (valor según la necesidad)	APROBADA	Filosofía	Lote 25 narrativa	
@@ -1758,7 +1758,7 @@ pu-nado	pu-nado	construcción	siguiente (paso posterior)	APROBADA	Mensajes	Lote 
 pe-duma	pe-duma	construcción	atrás / volver (moverse al pasado)	APROBADA	Mensajes	Lote 26 programación, seguridad y mensajes	
 gura-dure	gura-dure	construcción	cargando / en curso (recibiendo en el tiempo)	APROBADA	Mensajes	Lote 26 programación, seguridad y mensajes	
 kose-bosa	kose-bosa	construcción	fuga / filtración (cierre roto)	APROBADA	Seguridad	Lote 26 programación, seguridad y mensajes	
-gade-tare-no	gade-tare-no	construcción	suplantación (identidad no verdadera)	APROBADA	Seguridad	Lote 26 programación, seguridad y mensajes	
+gade-tare-no	gade-tare-no	construcción	suplantación / phishing (identidad no verdadera)	APROBADA	Seguridad	Lote 26 programación, seguridad y mensajes	
 kume-tare-no	kume-tare-no	construcción	estafa (intercambio no verdadero)	APROBADA	Seguridad	Lote 26 programación, seguridad y mensajes	
 kare-lodu	kare-lodu	construcción	auditoría / revisar / revisión (lectura de la corrección)	APROBADA	Seguridad	Lote 26 programación, seguridad y mensajes	
 rela-pode	rela-pode	construcción	compatibilidad / compatible (posibilidad de unión)	APROBADA	Programación	Lote 26 programación, seguridad y mensajes	
@@ -1898,12 +1898,24 @@ galo-pema	galo-pema	construcción	contribucion / contribuir	APROBADA	Interfaz	L_
 pu-dare	pu-dare	construcción	preparar	APROBADA	Interfaz	L_IT	
 dare-pado	dare-pado	construcción	generar	APROBADA	Interfaz	L_IT	
 banu-palo	banu-palo	construcción	digito	APROBADA	Datos	L_IT	
-bema-dare	bema-dare	construcción	contar	VERIFICADA	Consola y comandos	L_IT	
-tare-fese	tare-fese	construcción	absoluto	VERIFICADA	Consola y comandos	L_IT	
-daku-sena	daku-sena	construcción	comodin (signo incognita)	VERIFICADA	Consola y comandos	L_IT	
-karo-meka	karo-meka	construcción	interprete	VERIFICADA	Consola y comandos	L_IT	
-kore-seta	kore-seta	construcción	region / regional	VERIFICADA	Procesos	L_IT	
-saro-bure	saro-bure	construcción	publico	VERIFICADA	Seguridad	L_IT	
-tera-gune	tera-gune	construcción	caducar / caducado	VERIFICADA	Seguridad	L_IT	
-lu-kore	lu-kore	construcción	remoto	VERIFICADA	Seguridad	L_IT	
-meka-mode	meka-mode	construcción	automatico	VERIFICADA	Paquetes	L_IT	
+bema-dare	bema-dare	construcción	contar	APROBADA	Consola y comandos	L_IT	
+tare-fese	tare-fese	construcción	absoluto	APROBADA	Consola y comandos	L_IT	
+daku-sena	daku-sena	construcción	comodin (signo incognita)	APROBADA	Consola y comandos	L_IT	
+karo-meka	karo-meka	construcción	interprete	APROBADA	Consola y comandos	L_IT	
+kore-seta	kore-seta	construcción	region / regional	APROBADA	Procesos	L_IT	
+saro-bure	saro-bure	construcción	publico	APROBADA	Seguridad	L_IT	
+tera-gune	tera-gune	construcción	caducar / caducado	APROBADA	Seguridad	L_IT	
+lu-kore	lu-kore	construcción	remoto	APROBADA	Seguridad	L_IT	
+meka-mode	meka-mode	construcción	automatico	APROBADA	Paquetes	L_IT	
+kuma-fena	kuma-fena	construcción	alojar / alojamiento	VERIFICADA	Web	L_IT	
+tera-beka	tera-beka	construcción	blog / diario	VERIFICADA	Web	L_IT	
+lafe-beka	lafe-beka	construcción	resena / critica escrita	VERIFICADA	Web	L_IT	
+duma-ko-nara	duma-ko-nara	construcción	seguidor	VERIFICADA	Web	L_IT	
+se-pa	se-pa	construcción	redundancia	VERIFICADA	Servidores	L_IT	
+daro-no	daro-no	construcción	inactividad	VERIFICADA	Servidores	L_IT	
+kelo-tera	kelo-tera	construcción	periodico / periodica	VERIFICADA	Servidores	L_IT	
+sora-dare	sora-dare	construcción	serializar / serializacion	VERIFICADA	Datos	L_IT	
+fese-kare	fese-kare	construcción	integridad	VERIFICADA	Datos	L_IT	
+poba-mado	poba-mado	construcción	estadistica	VERIFICADA	Datos	L_IT	
+rela-bema	rela-bema	construcción	correlacion	VERIFICADA	Datos	L_IT	
+tora-feke	tora-feke	construcción	brujula	VERIFICADA	Moviles	L_IT	

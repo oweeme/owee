@@ -1830,3 +1830,9 @@ El sitio tiene ahora **228 textos en Owee** (`07_Sitio_Web/ui_owee*.tsv`, valida
 - 9 compuestos (contar, absoluto, comodín, intérprete, región, público, caducar, remoto, automático) y glosas ampliadas (comparar, unir, concatenar, fuente, listar, paquete, permitir). Muchas propuestas ya existían con otra forma y se resolvieron ampliando glosa.
 - Conceptos de informática: 41 % → 42 % (438 hay, 237 componibles, 360 faltan de 1035). Interfaz real: 79,9 %.
 - Áreas más débiles: servidores (17 %), web y nube (20 %), móviles (23 %), aplicaciones cotidianas (35 %), bases de datos (33 %).
+
+## 121. Lote 34: servidores, web, móviles y datos
+
+- Aprobadas 9 palabras del lote 33 (APROBADA: 1766).
+- 12 compuestos (alojar, blog, reseña, seguidor, redundancia, inactividad, periódico, serializar, integridad, estadística, correlación, brújula) y glosas ampliadas (equilibrio/balancear, favorito, phishing). Las propuestas restantes ya existían (restaurar, recuperar, perder) y se resolvieron ampliando glosas.
+- Conceptos de informática: 42 % → 43 % (444 hay, 239 componibles, 352 faltan). Servidores 20 %, web 27 %, móviles 23 %, datos 35 %.

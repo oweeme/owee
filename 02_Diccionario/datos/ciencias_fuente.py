@@ -1252,7 +1252,7 @@ COMPUESTOS += [
  ("delo-de","traer (tomar desde)",L21,"Verbos comunes"),
  ("gu-duma","bajar (moverse abajo)",L21,"Verbos comunes"),
  ("kalu-sape","correr (pierna rápida)",L21,"Verbos comunes"),
- ("lena-pa","preferir (más agrado)",L21,"Verbos comunes"),
+ ("lena-pa","preferir / favorito (más agrado)",L21,"Verbos comunes"),
  ("lare-daro","estudiar (trabajo del saber)",L21,"Verbos comunes"),
  ("kuna-duma","volar (moverse en el cielo)",L21,"Verbos comunes"),
  ("lafe-pa","bueno (más calidad)",L21,"Adjetivos comunes"),
@@ -1636,7 +1636,7 @@ COMPUESTOS += [
  ("pelo-reka","prometer / promesa (palabra de deber)",L_IT,"Acciones"),
  ("kefe-lore","cuidar (sostener con afecto)",L_IT,"Acciones"),
  ("dure-fese","eterno (duración completa)",L_IT,"Tiempo"),
- ("pa-po-se","equilibrio (más y menos iguales)",L_IT,"Filosofía"),
+ ("pa-po-se","equilibrio / balancear (más y menos iguales)",L_IT,"Filosofía"),
  ("lare-malo","sabiduría (saber en calma)",L_IT,"Filosofía"),
  ("dare-no","dejar ser / no actuar (no hacer)",L_IT,"Filosofía"),
  ("moke-lafe","conveniencia (valor según la necesidad)",L_IT,"Filosofía"),
@@ -1653,7 +1653,7 @@ COMPUESTOS += [
  ("pe-duma","atrás / volver (moverse al pasado)",L_IT,"Mensajes"),
  ("gura-dure","cargando / en curso (recibiendo en el tiempo)",L_IT,"Mensajes"),
  ("kose-bosa","fuga / filtración (cierre roto)",L_IT,"Seguridad"),
- ("gade-tare-no","suplantación (identidad no verdadera)",L_IT,"Seguridad"),
+ ("gade-tare-no","suplantación / phishing (identidad no verdadera)",L_IT,"Seguridad"),
  ("kume-tare-no","estafa (intercambio no verdadero)",L_IT,"Seguridad"),
  ("kare-lodu","auditoría / revisar / revisión (lectura de la corrección)",L_IT,"Seguridad"),
  ("rela-pode","compatibilidad / compatible (posibilidad de unión)",L_IT,"Programación"),
@@ -1837,4 +1837,21 @@ COMPUESTOS += [
  ("tera-gune","caducar / caducado",L_IT,"Seguridad"),
  ("lu-kore","remoto",L_IT,"Seguridad"),
  ("meka-mode","automatico",L_IT,"Paquetes"),
+]
+
+# L_IT: generado con analizar_it.py desde propuestas (contexto = dominio en que se usa). Compuestos de 2-3 elementos con raíces existentes.
+L_IT = "L_IT"
+COMPUESTOS += [
+ ("kuma-fena","alojar / alojamiento",L_IT,"Web"),
+ ("tera-beka","blog / diario",L_IT,"Web"),
+ ("lafe-beka","resena / critica escrita",L_IT,"Web"),
+ ("duma-ko-nara","seguidor",L_IT,"Web"),
+ ("se-pa","redundancia",L_IT,"Servidores"),
+ ("daro-no","inactividad",L_IT,"Servidores"),
+ ("kelo-tera","periodico / periodica",L_IT,"Servidores"),
+ ("sora-dare","serializar / serializacion",L_IT,"Datos"),
+ ("fese-kare","integridad",L_IT,"Datos"),
+ ("poba-mado","estadistica",L_IT,"Datos"),
+ ("rela-bema","correlacion",L_IT,"Datos"),
+ ("tora-feke","brujula",L_IT,"Moviles"),
 ]
