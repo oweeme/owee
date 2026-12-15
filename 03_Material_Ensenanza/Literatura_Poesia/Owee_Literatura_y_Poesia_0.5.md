@@ -1332,3 +1332,184 @@ suma mora
 **Estructura:** tres momentos, igual que el 12.6: el dios (se llena de olor y quiere vivir), el niño (nace sin memoria, con una nostalgia sin causa) y la persona (envejece y muere). El único `pe` va en el primer verso. El final deja abierta la gran incógnita: dos respuestas posibles y `lare no` («no se sabe»), y cierra con `suma mora`, la misma afirmación de los relatos anteriores. El dios nunca muere: lo que muere es la persona.
 
 **Vocabulario:** todo existente (lotes 25-41); «dios» se dice ahora `fonu-kema` (ser sagrado), y `kuna-nara` queda para quien un humano llama «dios» por un talento especial.
+
+### 12.8 Pubu-fonu Kefe-nara — *El largo regreso de Kefe-nara* (epopeya)
+
+**Idea:** relato de viaje y regreso a casa, a la manera de la Odisea, con la filosofía del 12.5 y las reglas de los dioses del mundo de Owee (no tocan a las personas, solo advierten; se alimentan de olores; no mueren, se debilitan). **Personajes** (nombres de persona, hechos con palabras de la lengua): **Kefe-nara Fagosu-naku** (el que vuelve), sus compañeros **Lore-nara**, **Lena-nara**, **Petodu-nara**, **Fale-lena**, **Karo-kuna** (el que entiende), **Pa-nume-mopu** (el de gran deseo) y **Ranu-lena**; en casa esperan **Mela-kefe**, **Pema-kema** y **Sade-tera**. Dioses: `suna-fonu-kema` (agua), `pore-fonu-kema` (fuego), `sura-fonu-kema` (aire), `mune-fonu-kema` (luna), `suma-fonu-kema` (vida) y `gune-fonu-kema` (fin).
+
+**Canto 1 — La comunidad de los dioses**
+
+```owee
+fonu-kema saro mora
+fonu-kema kema-fese suma gura
+suma fonu-kema gura no
+
+mune-fonu-kema reka
+«Kefe-nara kuma to duma nume»
+sura-fonu-kema reka
+«me sura dare»
+suna-fonu-kema reka
+«me suna bo mora
+me Kefe-nara luma»
+pore-fonu-kema reka
+«me noke-luma nume»
+
+fonu-kema kema-fese suma-dore nume
+suma-fonu-kema sone-nuse
+gune-fonu-kema sone-nuse
+```
+
+**Canto 2 — La partida**
+
+```owee
+Kefe-nara Fagosu-naku pe kuma-pado bo mora
+Kefe-nara pubu nume
+Kefe-nara suna-meka dare
+
+reme-nara bo suna-meka bo duma-bo
+Lore-nara
+Lena-nara
+Petodu-nara
+Fale-lena
+Karo-kuna
+Pa-nume-mopu
+Ranu-lena
+
+Mela-kefe kuma bo mora
+Sade-tera kuma bo mora
+Pema-kema kuma bo mora
+
+Mela-kefe reka
+«kuma bo me pu-dure»
+Pema-kema salo pema
+Kefe-nara salo gura
+
+suna-meka suna-meka-kuma ba duma
+```
+
+**Canto 3 — El mar**
+
+```owee
+suna-gore-pa sone
+suna-fonu-kema suna bo mora
+suna-fonu-kema sone-dabo
+kuna-faro-suna pu-duma
+
+Karo-kuna karo
+«suna-fonu-kema dema-reka»
+Kefe-nara noke-pema dare
+noke-pore sura bo duma
+suna-fonu-kema noke lena
+suna-fonu-kema faro-pa
+
+suna-fonu-kema suna-meka delo no
+kuna-faro-suna duma
+Fale-lena saku
+Lena-nara saku
+Kefe-nara dune-malo
+
+kuna-faro-suna gune
+suna-meka suna-taro to duma
+```
+
+**Canto 4 — La isla del fuego**
+
+```owee
+suna-taro bo pore mora
+pore-fonu-kema pore bo mora
+bupo pore-salo-dare
+noke-luma lena
+
+Pa-nume-mopu fame-moke
+Pa-nume-mopu pume nume
+Kefe-nara reka
+«noke pore-fonu-kema pume
+bupo kema-fese nara pume no»
+
+Pa-nume-mopu bupo delo
+pore pa
+pore-fonu-kema faro-po
+
+reme-nara suna-meka to duma
+Lore-nara Pa-nume-mopu delo
+
+Pa-nume-mopu po-gade-dune kera
+Pa-nume-mopu reka
+«me nume pa
+me nume po»
+```
+
+**Canto 5 — La montaña del silencio**
+
+```owee
+taro-go sone-nuse
+Kefe-nara reka
+«taro-go, kuma to duma ka»
+taro-go sone-nuse
+
+reme-nara reka
+«taro-go reka no»
+Karo-kuna reka
+«sone-nuse reka»
+
+taro-nuse bo patofe mora
+bado-seta mora
+Fale-lena bado-seta luma
+Ranu-lena bado-seta luma
+Lore-nara reka
+«bado-seta delo no
+duma mora»
+
+Petodu-nara reka
+«suna-duma duma
+suna-duma kuma to duma»
+reme-nara suna-duma luma-sone-paku
+Lena-nara reka
+«suna-duma, tu lare ka»
+suna-duma duma
+```
+
+**Canto 6 — El regreso**
+
+```owee
+sura-fonu-kema sura dare
+suna-meka sura gura
+kuna-bore mora
+mune salo pema
+
+sade-tera
+
+Kefe-nara kuma-pado luma
+kuma-pado lu mora
+kuma-pado le mora
+
+botu Kefe-nara luma
+botu lena-dune
+botu sone
+
+Mela-kefe nado bure
+Mela-kefe defupe
+Pema-kema salo pema
+Sade-tera noke-luma
+
+Kefe-nara kema-fese pema
+Kefe-nara kema-fese gura
+
+ruma-kuna nelo bo mora
+Kefe-nara kefe-kema lare no
+fonu-kema lu mora
+
+lore delo no
+lore gura
+```
+
+**Resumen:**
+
+1. **La comunidad de los dioses.** Los dioses reciben vida y la vida no recibe de ellos. La luna quiere que Kefe-nara vuelva a casa, el aire hará viento, el agua lo mira, el fuego desea olores. Todos quieren encarnar; la vida y el fin callan.
+2. **La partida.** Kefe-nara Fagosu-naku construye un barco y parte con siete compañeros. En casa esperan Mela-kefe, Sade-tera y Pema-kema; ella le da una luz y él la recibe.
+3. **El mar.** El dios del agua hace ruido antes de la tormenta; Karo-kuna lo entiende y Kefe-nara ofrece incienso. El dios no toca el barco, la tormenta pasa y llegan a una isla.
+4. **La isla del fuego.** Pa-nume-mopu, con hambre, toma el pollo asado de la ofrenda. El fuego crece y el dios del fuego se debilita a sí mismo. Nadie castiga: es lo que pasa. Pa-nume-mopu aprende humildad.
+5. **La montaña del silencio.** La montaña no responde y Karo-kuna entiende que el silencio es la respuesta. En la cueva hay oro; Lore-nara dice que no se toma, y el grupo sigue al río, que lleva a casa.
+6. **El regreso.** El dios del aire hace viento; de noche, la luna da luz. Kefe-nara llega, el perro lo reconoce, Mela-kefe lo abraza, y él da y recibe todo. Un pájaro lo vigila desde el árbol; no sabe que es un guardián. Cierra: el cariño no se toma, se recibe.
+
+**Nota de diseño:** respeta el mundo: los dioses solo advierten y hacen ruido, no tocan ni castigan; los daños salen de lo que hacen las personas.

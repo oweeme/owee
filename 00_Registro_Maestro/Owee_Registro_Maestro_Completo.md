@@ -1908,3 +1908,7 @@ El autor decidió que «dios» es `fonu-kema` (ser sagrado; nunca humano, solo p
 ## §136. Las deidades pasan a `fonu-kema`, 2026-12-15
 
 Por indicación del autor, las deidades dejan de llevar `nara` (persona): pore-fonu-kema (fuego), suna-fonu-kema (agua), taro-fonu-kema (tierra), sura-fonu-kema (aire), suma-fonu-kema (vida), sade-fonu-kema (sol), mune-fonu-kema (luna), gune-fonu-kema (muerte/fin) y fonu-kema-kuma (iglesia, casa del dios). Sustituyen a pore-nara, suna-nara, taro-nara, sura-nara, suma-nara, sade-nara, mune-nara, suma-gune-nara y kuna-nara-kuma. Actualizados la §9 de la Literatura y los poemas que las usaban. Audio de las 9 formas nuevas generado. Los documentos históricos (`lotes_15_y_16.md`, `revision_semantica.md`) conservan las formas antiguas como registro.
+
+## §137. Epopeya 12.8 «Pubu-fonu Kefe-nara» (pública), 2026-12-15
+
+Epopeya de viaje y regreso en seis cantos, mezclando a los dioses del mundo de Owee. Por decisión del autor es **pública** y se lee en el sitio en glifos y en romano (sin audio). Solo usa nombres de persona hechos en Owee; la tabla que los relaciona con nombres reales sigue en el archivo local `Nombres_Owee_privado.md` (git-ignorado). Se quitó la línea de `.gitignore` de la versión privada. Idea del autor para después: un CLI que solo muestre y lea en glifos, e integrarlo en oweelinux.
