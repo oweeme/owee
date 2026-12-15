@@ -84,3 +84,5 @@
 3. *Sin ofrenda* el dios no se enoja: solo se debilita más.
 4. *Palabras (propuestas):* dios = `fonu-kema`; ofrenda = `noke-pema`; incienso = `noke-pore`.
 5. *Leyenda siguiente:* «el dios y el olor» (12.6): una persona agradece al bosque, ofrece olor y un guardián la avisa del peligro sin tocarla.
+
+**La gran incógnita (respuesta del autor, 2026-12-15):** qué es «ser parte de la vida» **nadie lo sabe ni lo sabrá**: nadie es el mismo, solo hay un recorrido, para los dioses y para todo ser vivo. Lo único que queda es **la esencia o el recuerdo**. Unos dirán que es descanso y otros que es desaparecer; **así es la vida**. En los textos nunca se responde: se deja abierta.
