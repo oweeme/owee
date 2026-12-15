@@ -627,18 +627,18 @@ python3 herramientas/ritmo_cancion.py Owee_Literatura_y_Poesia_0.5.md -s "Mena b
 
 ### 9.1 Nombrar a los dioses
 
-Una **deidad** es una *persona del cielo* (`kuna-nara`). Los dioses **elementales** se nombran con su elemento + `nara`: así el panteón sale de las raíces que ya existen y no hace falta inventar nombres propios.
+Una **deidad** es un *ser sagrado* (`fonu-kema`; nunca es una persona). Los dioses **elementales** se nombran con su elemento + `fonu-kema`: así el panteón sale de las raíces que ya existen y no hace falta inventar nombres propios.
 
 | Deidad | Owee | Construcción |
 |---|---|---|
-| deidad (en general) | `kuna-nara` | cielo + persona |
-| del fuego | `pore-nara` | fuego + persona |
-| del agua | `suna-nara` | agua + persona |
-| de la tierra | `taro-nara` | tierra + persona |
-| del aire | `sura-nara` | aire + persona |
-| de la vida | `suma-nara` | vida + persona |
-| del sol / de la luna | `sade-nara` / `mune-nara` | sol/luna + persona |
-| de la muerte | `suma-gune-nara` | fin de la vida + persona |
+| deidad (en general) | `fonu-kema` | sagrado + ser |
+| del fuego | `pore-fonu-kema` | fuego + sagrado + ser |
+| del agua | `suna-fonu-kema` | agua + sagrado + ser |
+| de la tierra | `taro-fonu-kema` | tierra + sagrado + ser |
+| del aire | `sura-fonu-kema` | aire + sagrado + ser |
+| de la vida | `suma-fonu-kema` | vida + sagrado + ser |
+| del sol / de la luna | `sade-fonu-kema` / `mune-fonu-kema` | sol/luna + sagrado + ser |
+| de la muerte | `gune-fonu-kema` | fin + sagrado + ser |
 
 ### 9.2 Gora pado — *El comienzo del mundo* (mito de creación)
 
@@ -647,13 +647,13 @@ pado
 gora nuse
 salo no
 sone no
-kuna-nara pe mora
-kuna-nara pe reka
+fonu-kema pe mora
+fonu-kema pe reka
 salo pe mora
 sade pe mora
 mune pe mora
-taro-nara pe suna dare
-suna-nara pe suma dare
+taro-fonu-kema pe suna dare
+suna-fonu-kema pe suma dare
 suma pe duma
 nara pe mora
 gora lena
@@ -700,7 +700,7 @@ ke tu galo, ne galo
 1. **Apertura:** `pado` («al principio») abre el relato; **cierre:** `gune` («fin») lo termina.
 2. **Tiempo:** `pe` **una sola vez** en la primera oración; el resto queda en pasado por contexto.
 3. **Diálogo:** el verbo `reka` presenta al que habla y su discurso va **entre « »** en la línea siguiente.
-4. **Personajes:** sin nombres propios, se nombran por su **función** o su **elemento** (`ruma-kuna`, `sade-nara`), con el vocativo propuesto en la Gramática 1.1 si se les habla.
+4. **Personajes:** sin nombres propios, se nombran por su **función** o su **elemento** (`ruma-kuna`, `sade-fonu-kema`), con el vocativo propuesto en la Gramática 1.1 si se les habla.
 5. **Moraleja:** una línea final en forma de **dicho** (§5.2), separada del relato.
 
 ## 10. Siguientes pasos sugeridos
@@ -764,7 +764,7 @@ pado-nelo pe taro bo mora
 taro bo sone-nuse
 pado-nelo pe reka
 «salo ka-kore»
-taro-nara pe reka
+taro-fonu-kema pe reka
 «salo go»
 pado-nelo pu-dure
 kuna-suna pe duma

@@ -717,14 +717,14 @@ taro-pado	Capricorn
 sura-dure	Aquarius
 suna-telo	Pisces
 kuna-nara	exceptional person
-pore-nara	fire deity
-suna-nara	water deity
-taro-nara	earth deity
-sura-nara	air deity
-suma-nara	life deity
-sade-nara	sun deity
-mune-nara	moon deity
-suma-gune-nara	death deity
+pore-fonu-kema	fire deity
+suna-fonu-kema	water deity
+taro-fonu-kema	earth deity
+sura-fonu-kema	air deity
+suma-fonu-kema	life deity
+sade-fonu-kema	sun deity
+mune-fonu-kema	moon deity
+gune-fonu-kema	death deity
 du-pose	second
 fo-pose	fourth
 sa-pose	fifth
@@ -1466,7 +1466,7 @@ daro-kuma	office
 dare-kema-kuma	factory
 kuma-seta-doma	square
 nelo-lena-kore	park
-kuna-nara-kuma	church
+fonu-kema-kuma	church
 pore-gune-nara	firefighter
 kuma-seta-palo	neighbourhood
 sura-suna-gu	fog / mist

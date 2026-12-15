@@ -113,3 +113,5 @@ pe-suma-dore
 dema-reka
 po-gade-dune
 fonu-kema
+gune-fonu-kema
+fonu-kema-kuma

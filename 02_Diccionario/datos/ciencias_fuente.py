@@ -102,9 +102,9 @@ COMPUESTOS += [
  ("pore-dure","Leo (fuego fijo)",ASL),("taro-telo","Virgo (tierra mutable)",ASL),("sura-pado","Libra (aire cardinal)",ASL),("suna-dure","Escorpio (agua fija)",ASL),
  ("pore-telo","Sagitario (fuego mutable)",ASL),("taro-pado","Capricornio (tierra cardinal)",ASL),("sura-dure","Acuario (aire fijo)",ASL),("suna-telo","Piscis (agua mutable)",ASL),
  # mitologia
- ("kuna-nara","persona excepcional (persona del cielo; «un dios» de un oficio)",MIT),("pore-nara","deidad del fuego",MIT),("suna-nara","deidad del agua",MIT),("taro-nara","deidad de la tierra",MIT),
- ("sura-nara","deidad del aire",MIT),("suma-nara","deidad de la vida",MIT),("sade-nara","deidad del sol",MIT),("mune-nara","deidad de la luna",MIT),
- ("suma-gune-nara","deidad de la muerte",MIT),
+ ("kuna-nara","persona excepcional (persona del cielo; «un dios» de un oficio)",MIT),("pore-fonu-kema","deidad del fuego",MIT),("suna-fonu-kema","deidad del agua",MIT),("taro-fonu-kema","deidad de la tierra",MIT),
+ ("sura-fonu-kema","deidad del aire",MIT),("suma-fonu-kema","deidad de la vida",MIT),("sade-fonu-kema","deidad del sol",MIT),("mune-fonu-kema","deidad de la luna",MIT),
+ ("gune-fonu-kema","deidad de la muerte",MIT),
 ]
 
 COMPUESTOS += [
@@ -824,7 +824,7 @@ COMPUESTOS += [
  ("dare-kema-kuma","fábrica (casa de productos hechos)",L15,"Escuela y ciudad"),
  ("kuma-seta-doma","plaza (centro de la ciudad)",L15,"Escuela y ciudad"),
  ("nelo-lena-kore","parque (lugar agradable de plantas)",L15,"Escuela y ciudad"),
- ("kuna-nara-kuma","iglesia (casa de la deidad)",L15,"Escuela y ciudad"),
+ ("fonu-kema-kuma","iglesia (casa del dios)",L15,"Escuela y ciudad"),
  ("pore-gune-nara","bombero (persona que acaba el fuego)",L15,"Escuela y ciudad"),
  ("kuma-seta-palo","barrio (parte de la ciudad)",L15,"Escuela y ciudad"),
 ]

@@ -484,14 +484,14 @@ taro-pado	taro-pado	construcción	Capricornio (tierra cardinal)	APROBADA	Constru
 sura-dure	sura-dure	construcción	Acuario (aire fijo)	APROBADA	Construcciones	Astrología	
 suna-telo	suna-telo	construcción	Piscis (agua mutable)	APROBADA	Construcciones	Astrología	
 kuna-nara	kuna-nara	construcción	persona excepcional (persona del cielo; «un dios» de un oficio)	APROBADA	Construcciones	Mitología	
-pore-nara	pore-nara	construcción	deidad del fuego	APROBADA	Construcciones	Mitología	
-suna-nara	suna-nara	construcción	deidad del agua	APROBADA	Construcciones	Mitología	
-taro-nara	taro-nara	construcción	deidad de la tierra	APROBADA	Construcciones	Mitología	
-sura-nara	sura-nara	construcción	deidad del aire	APROBADA	Construcciones	Mitología	
-suma-nara	suma-nara	construcción	deidad de la vida	APROBADA	Construcciones	Mitología	
-sade-nara	sade-nara	construcción	deidad del sol	APROBADA	Construcciones	Mitología	
-mune-nara	mune-nara	construcción	deidad de la luna	APROBADA	Construcciones	Mitología	
-suma-gune-nara	suma-gune-nara	construcción	deidad de la muerte	APROBADA	Construcciones	Mitología	
+pore-fonu-kema	pore-fonu-kema	construcción	deidad del fuego	APROBADA	Construcciones	Mitología	
+suna-fonu-kema	suna-fonu-kema	construcción	deidad del agua	APROBADA	Construcciones	Mitología	
+taro-fonu-kema	taro-fonu-kema	construcción	deidad de la tierra	APROBADA	Construcciones	Mitología	
+sura-fonu-kema	sura-fonu-kema	construcción	deidad del aire	APROBADA	Construcciones	Mitología	
+suma-fonu-kema	suma-fonu-kema	construcción	deidad de la vida	APROBADA	Construcciones	Mitología	
+sade-fonu-kema	sade-fonu-kema	construcción	deidad del sol	APROBADA	Construcciones	Mitología	
+mune-fonu-kema	mune-fonu-kema	construcción	deidad de la luna	APROBADA	Construcciones	Mitología	
+gune-fonu-kema	gune-fonu-kema	construcción	deidad de la muerte	APROBADA	Construcciones	Mitología	
 du-pose	du-pose	construcción	segundo	APROBADA	Construcciones	Gramática 1.1	
 fo-pose	fo-pose	construcción	cuarto	APROBADA	Construcciones	Gramática 1.1	
 sa-pose	sa-pose	construcción	quinto	APROBADA	Construcciones	Gramática 1.1	
@@ -1233,7 +1233,7 @@ daro-kuma	daro-kuma	construcción	oficina (casa de trabajo)	APROBADA	Escuela y c
 dare-kema-kuma	dare-kema-kuma	construcción	fábrica (casa de productos hechos)	APROBADA	Escuela y ciudad	Ampliación diaria (lote 15)	
 kuma-seta-doma	kuma-seta-doma	construcción	plaza (centro de la ciudad)	APROBADA	Escuela y ciudad	Ampliación diaria (lote 15)	
 nelo-lena-kore	nelo-lena-kore	construcción	parque (lugar agradable de plantas)	APROBADA	Escuela y ciudad	Ampliación diaria (lote 15)	
-kuna-nara-kuma	kuna-nara-kuma	construcción	iglesia (casa de la deidad)	APROBADA	Escuela y ciudad	Ampliación diaria (lote 15)	
+fonu-kema-kuma	fonu-kema-kuma	construcción	iglesia (casa del dios)	APROBADA	Escuela y ciudad	Ampliación diaria (lote 15)	
 pore-gune-nara	pore-gune-nara	construcción	bombero (persona que acaba el fuego)	APROBADA	Escuela y ciudad	Ampliación diaria (lote 15)	
 kuma-seta-palo	kuma-seta-palo	construcción	barrio (parte de la ciudad)	APROBADA	Escuela y ciudad	Ampliación diaria (lote 15)	
 sura-suna-gu	sura-suna-gu	construcción	niebla / neblina (nube baja)	APROBADA	Naturaleza y clima	Ampliación diaria (lote 15)	
