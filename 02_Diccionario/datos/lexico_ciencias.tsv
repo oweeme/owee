@@ -1081,7 +1081,7 @@ maku-rela-go	maku-rela-go	construcción	hombro (unión alta del brazo)	APROBADA	
 maku-rela-telo	maku-rela-telo	construcción	codo (cambio del brazo)	APROBADA	Cuerpo y sentidos	Cuerpo humano (lote 12)	
 maku-kefe	maku-kefe	construcción	muñeca (soporte de la mano)	APROBADA	Cuerpo y sentidos	Cuerpo humano (lote 12)	
 maku-doma	maku-doma	construcción	palma (centro de la mano)	APROBADA	Cuerpo y sentidos	Cuerpo humano (lote 12)	
-maku-sena	maku-sena	construcción	huella dactilar (signo de la mano)	APROBADA	Cuerpo y sentidos	Cuerpo humano (lote 12)	
+maku-sena	maku-sena	construcción	huella dactilar / huella (signo de la mano)	APROBADA	Cuerpo y sentidos	Cuerpo humano (lote 12)	
 kalu-rela	kalu-rela	construcción	cadera (unión de la pierna)	APROBADA	Cuerpo y sentidos	Cuerpo humano (lote 12)	
 kalu-gore-gume	kalu-gore-gume	construcción	muslo (materia grande de la pierna)	APROBADA	Cuerpo y sentidos	Cuerpo humano (lote 12)	
 kalu-gune-rela	kalu-gune-rela	construcción	tobillo (unión del pie)	APROBADA	Cuerpo y sentidos	Cuerpo humano (lote 12)	
@@ -1313,7 +1313,7 @@ pu-fusu	pu-fusu	construcción	mañana, el día siguiente	APROBADA	Tiempo	Palabra
 mu-fusu	mu-fusu	construcción	semana (siete días)	APROBADA	Tiempo	Palabras prácticas de cada día (lote 20)	
 fusu-pado	fusu-pado	construcción	mañana (comienzo del día) / amanecer	APROBADA	Tiempo	Palabras prácticas de cada día (lote 20)	
 fusu-gune	fusu-gune	construcción	tarde (fin del día)	APROBADA	Tiempo	Palabras prácticas de cada día (lote 20)	
-fusu-seta	fusu-seta	construcción	calendario (conjunto de días)	APROBADA	Tiempo	Palabras prácticas de cada día (lote 20)	
+fusu-seta	fusu-seta	construcción	calendario / agenda (conjunto de días)	APROBADA	Tiempo	Palabras prácticas de cada día (lote 20)	
 fusu-lena	fusu-lena	construcción	feriado (día agradable, sin trabajo)	APROBADA	Tiempo	Palabras prácticas de cada día (lote 20)	
 mu-fusu-gune	mu-fusu-gune	construcción	fin de semana	APROBADA	Tiempo	Palabras prácticas de cada día (lote 20)	
 lena-fusu	lena-fusu	construcción	buenos días (día agradable)	APROBADA	Saludos	Palabras prácticas de cada día (lote 20)	
@@ -1919,3 +1919,10 @@ fese-kare	fese-kare	construcción	integridad	VERIFICADA	Datos	L_IT
 poba-mado	poba-mado	construcción	estadistica	VERIFICADA	Datos	L_IT	
 rela-bema	rela-bema	construcción	correlacion	VERIFICADA	Datos	L_IT	
 tora-feke	tora-feke	construcción	brujula	VERIFICADA	Moviles	L_IT	
+tada-loke-tabe	tada-loke-tabe	construcción	pantalla tactil	VERIFICADA	Hardware	L_IT	
+fure-mude	fure-mude	construcción	sobrecalentamiento	VERIFICADA	Hardware	L_IT	
+tera-mede	tera-mede	construcción	cronometro / temporizador	VERIFICADA	Aplicaciones	L_IT	
+mena-reka	mena-reka	construcción	recordatorio	VERIFICADA	Aplicaciones	L_IT	
+kume-kopa	kume-kopa	construcción	carrito de compras	VERIFICADA	Aplicaciones	L_IT	
+dese-reka	dese-reka	construcción	encuesta	VERIFICADA	Aplicaciones	L_IT	
+nofo-kema	nofo-kema	construcción	juguete	VERIFICADA	Aplicaciones	L_IT	

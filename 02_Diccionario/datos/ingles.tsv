@@ -33,7 +33,7 @@ gora	world / environment
 kore	place / location
 duma	movement
 dare	to make / to produce / create
-rela	union / connection
+rela	union / connection / relationship
 faro	strength
 salo	light
 suna	water
@@ -222,7 +222,7 @@ meka-reka	communication device
 rela-doke	data network
 gora-rela	global connection / internet
 nado-bure	open access
-nado-kose	closed access
+nado-kose	closed access / deny / denied
 dune-lena	joy / pleasant feeling
 dune-saku	fear / inner alarm
 dune-malo	inner calm
@@ -1546,7 +1546,7 @@ pu-fusu	tomorrow
 mu-fusu	week
 fusu-pado	morning / dawn
 fusu-gune	afternoon
-fusu-seta	calendar
+fusu-seta	calendar / agenda
 fusu-lena	holiday
 mu-fusu-gune	weekend
 lena-fusu	good morning
@@ -2152,3 +2152,10 @@ fese-kare	integrity
 poba-mado	statistics
 rela-bema	correlation
 tora-feke	compass
+tada-loke-tabe	touchscreen
+fure-mude	overheating
+tera-mede	timer
+mena-reka	reminder
+kume-kopa	cart
+dese-reka	survey
+nofo-kema	toy

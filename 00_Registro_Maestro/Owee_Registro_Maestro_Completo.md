@@ -1836,3 +1836,9 @@ El sitio tiene ahora **228 textos en Owee** (`07_Sitio_Web/ui_owee*.tsv`, valida
 - Aprobadas 9 palabras del lote 33 (APROBADA: 1766).
 - 12 compuestos (alojar, blog, reseña, seguidor, redundancia, inactividad, periódico, serializar, integridad, estadística, correlación, brújula) y glosas ampliadas (equilibrio/balancear, favorito, phishing). Las propuestas restantes ya existían (restaurar, recuperar, perder) y se resolvieron ampliando glosas.
 - Conceptos de informática: 42 % → 43 % (444 hay, 239 componibles, 352 faltan). Servidores 20 %, web 27 %, móviles 23 %, datos 35 %.
+
+## 122. Lote 35: raíz «relación», «denegar» y hardware/aplicaciones; interfaz al 80 %
+
+- Aprobado por el autor: `rela` también «relación» y `nado-kose` también «denegar / denegado».
+- 7 compuestos (pantalla táctil, sobrecalentamiento, temporizador, recordatorio, carrito de compras, encuesta, juguete) y glosas ampliadas (puerto USB→puerto de red, huella, agenda).
+- Cobertura de interfaz real: **80,0 %** de las apariciones (objetivo alcanzado). Conceptos de informática: 44 % (451 hay, 241 componibles, 343 faltan).

@@ -644,7 +644,7 @@ COMPUESTOS += [
  ("maku-rela-telo","codo (cambio del brazo)",L12,"Cuerpo y sentidos"),
  ("maku-kefe","muñeca (soporte de la mano)",L12,"Cuerpo y sentidos"),
  ("maku-doma","palma (centro de la mano)",L12,"Cuerpo y sentidos"),
- ("maku-sena","huella dactilar (signo de la mano)",L12,"Cuerpo y sentidos"),
+ ("maku-sena","huella dactilar / huella (signo de la mano)",L12,"Cuerpo y sentidos"),
  ("kalu-rela","cadera (unión de la pierna)",L12,"Cuerpo y sentidos"),
  ("kalu-gore-gume","muslo (materia grande de la pierna)",L12,"Cuerpo y sentidos"),
  ("kalu-gune-rela","tobillo (unión del pie)",L12,"Cuerpo y sentidos"),
@@ -1140,7 +1140,7 @@ COMPUESTOS += [
  ("mu-fusu","semana (siete días)",L20,"Tiempo"),
  ("fusu-pado","mañana (comienzo del día) / amanecer",L20,"Tiempo"),
  ("fusu-gune","tarde (fin del día)",L20,"Tiempo"),
- ("fusu-seta","calendario (conjunto de días)",L20,"Tiempo"),
+ ("fusu-seta","calendario / agenda (conjunto de días)",L20,"Tiempo"),
  ("fusu-lena","feriado (día agradable, sin trabajo)",L20,"Tiempo"),
  ("mu-fusu-gune","fin de semana",L20,"Tiempo"),
  ("lena-fusu","buenos días (día agradable)",L20,"Saludos"),
@@ -1854,4 +1854,16 @@ COMPUESTOS += [
  ("poba-mado","estadistica",L_IT,"Datos"),
  ("rela-bema","correlacion",L_IT,"Datos"),
  ("tora-feke","brujula",L_IT,"Moviles"),
+]
+
+# L_IT: generado con analizar_it.py desde propuestas (contexto = dominio en que se usa). Compuestos de 2-3 elementos con raíces existentes.
+L_IT = "L_IT"
+COMPUESTOS += [
+ ("tada-loke-tabe","pantalla tactil",L_IT,"Hardware"),
+ ("fure-mude","sobrecalentamiento",L_IT,"Hardware"),
+ ("tera-mede","cronometro / temporizador",L_IT,"Aplicaciones"),
+ ("mena-reka","recordatorio",L_IT,"Aplicaciones"),
+ ("kume-kopa","carrito de compras",L_IT,"Aplicaciones"),
+ ("dese-reka","encuesta",L_IT,"Aplicaciones"),
+ ("nofo-kema","juguete",L_IT,"Aplicaciones"),
 ]

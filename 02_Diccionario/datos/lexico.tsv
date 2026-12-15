@@ -33,7 +33,7 @@ gora	go-ra	sustantivo conceptual	mundo / entorno	ESTABLE	Conceptos fundamentales
 kore	ko-re	sustantivo conceptual	lugar / ubicación	ESTABLE	Conceptos fundamentales
 duma	du-ma	concepto	movimiento	ESTABLE	Conceptos fundamentales
 dare	da-re	acción	hacer / producir / crear	ESTABLE	Conceptos fundamentales
-rela	re-la	concepto	unión / conexión	ESTABLE	Conceptos fundamentales
+rela	re-la	concepto	unión / conexión / relación	ESTABLE	Conceptos fundamentales
 faro	fa-ro	concepto	fuerza (vigor)	ESTABLE	Conceptos fundamentales
 salo	sa-lo	concepto	luz	ESTABLE	Conceptos fundamentales
 suna	su-na	concepto	agua	ESTABLE	Conceptos fundamentales
@@ -222,7 +222,7 @@ meka-reka	meka-reka	derivado (máquina + comunicación)	dispositivo de comunicac
 rela-doke	rela-doke	derivado (conexión + información)	red de datos	ESTABLE	Derivaciones (Primer Diccionario 1.0)
 gora-rela	gora-rela	derivado (mundo + conexión)	conexión global / internet según contexto	ESTABLE	Derivaciones (Primer Diccionario 1.0)
 nado-bure	nado-bure	derivado (acceso + abrir)	acceso abierto (iniciar sesión)	ESTABLE	Derivaciones (Primer Diccionario 1.0)
-nado-kose	nado-kose	derivado (acceso + cerrar)	acceso cerrado (cerrar sesión)	ESTABLE	Derivaciones (Primer Diccionario 1.0)
+nado-kose	nado-kose	derivado (acceso + cerrar)	acceso cerrado / denegar / denegado (cerrar sesión)	ESTABLE	Derivaciones (Primer Diccionario 1.0)
 dune-lena	dune-lena	derivado (sentir + agrado)	alegría / sentimiento agradable	ESTABLE	Derivaciones (Primer Diccionario 1.0)
 dune-saku	dune-saku	derivado (sentir + alerta)	miedo / alerta interna	ESTABLE	Derivaciones (Primer Diccionario 1.0)
 dune-malo	dune-malo	derivado (sentir + calma)	calma interna	ESTABLE	Derivaciones (Primer Diccionario 1.0)
