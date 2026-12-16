@@ -1948,3 +1948,7 @@ Por indicación del autor, las frases de interfaz se revisaron para que no cambi
 ## §146. Aprobaciones de los lotes 43-48 y Reme, guía de estudio, 2026-12-15
 
 El autor aprobó desde la página de revisión todas las palabras de los lotes 41 a 48 (APROBADA: 2009; VERIFICADA: 0). Nueva página del sitio `reme.html` (`07_Sitio_Web/reme.js`): **Reme** («amistad») es una guía de estudio **sin IA, sin red y sin servicios externos**, que funciona solo con reglas: pregunta meta (aprender desde cero, leer, buscar palabra, escribir en glifos, ciencias, usar Owee en el equipo), nivel y tiempo y lleva a la página adecuada, con una frase de ánimo en Owee (p. ej. `mene duma! tu pode! tu faro-pa! tu lurufa! tare, tare, tare!`) validada contra el léxico. Pendiente: «qué hay de nuevo» al actualizar, buscador y versión CLI/oweelinux. Por la regla de que nada de Claude/IA aparezca en lo visible del proyecto, el nombre técnico de la voz TTS se muestra como «es_MX (Piper, alta calidad)».
+
+## §147. Reme: novedades y buscador, 2026-12-16
+
+Reme (`reme.html`) incorpora **Novedades** (datos en `07_Sitio_Web/novedades.tsv`; recuerda en este navegador, con `localStorage`, la última versión vista y avisa si hay algo nuevo) y un **buscador** que filtra `assets/diccionario_owee.json` por español, inglés o forma Owee, con glifos y romano. Sigue sin IA, sin red externa y sin enviar datos. Probado en Chrome real (modo headless): rutas por meta/nivel/tiempo, frase de ánimo, búsqueda («agua»: 52 resultados, 8 mostrados), novedades y búsqueda sin resultados.

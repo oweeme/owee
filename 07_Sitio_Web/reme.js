@@ -69,6 +69,45 @@
   }
   opciones("q-meta", "meta"); opciones("q-nivel", "nivel"); opciones("q-tiempo", "tiempo");
   $("otro").addEventListener("click", animo);
+
+  // ---- Novedades: avisa si hay algo nuevo desde la ultima visita (se guarda solo en este navegador)
+  (function () {
+    var vista = null; try { vista = localStorage.getItem("reme-version"); } catch (e) {}
+    var nuevas = DATA.novedades.filter(function (n) { return !vista || n[0] > vista; });
+    var c = $("nuevo"); c.innerHTML = "";
+    c.appendChild(el("p", "", nuevas.length && vista ? "<strong>Hay " + nuevas.length + " novedad" + (nuevas.length > 1 ? "es" : "") + " desde tu última visita.</strong>" : "El diccionario tiene <strong>" + DATA.palabras + "</strong> palabras."));
+    var ul = el("ul");
+    DATA.novedades.slice(0, 6).forEach(function (n) {
+      var li = el("li", "", "<small>" + n[0] + "</small> — <a href=\"" + n[2] + "\">" + n[1] + "</a>");
+      if (vista && n[0] > vista) li.style.fontWeight = "600";
+      ul.appendChild(li);
+    });
+    c.appendChild(ul);
+    try { localStorage.setItem("reme-version", DATA.version); } catch (e) {}
+  })();
+
+  // ---- Buscador: usa el diccionario publicado en este mismo sitio (assets/diccionario_owee.json)
+  var DIC = null, cargando = false;
+  function norm(s) { return (s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, ""); }
+  function buscar() {
+    var q = norm($("busca").value.trim()), out = $("bres"); out.innerHTML = "";
+    $("bn").textContent = "";
+    if (q.length < 2) return;
+    if (!DIC) {
+      if (!cargando) { cargando = true; fetch("assets/diccionario_owee.json").then(function (r) { return r.json(); }).then(function (d) { DIC = d; buscar(); }).catch(function () { $("bn").textContent = "No se pudo cargar el diccionario."; cargando = false; }); }
+      $("bn").textContent = "Cargando…"; return;
+    }
+    var res = DIC.filter(function (e) { return norm(e.espanol).indexOf(q) >= 0 || norm(e.ingles).indexOf(q) >= 0 || e.owee.indexOf(q) === 0; });
+    res.sort(function (a, b) { var A = norm(a.espanol).indexOf(q) === 0 || a.owee === q ? 0 : 1, B = norm(b.espanol).indexOf(q) === 0 || b.owee === q ? 0 : 1; return A - B || a.owee.length - b.owee.length; });
+    $("bn").textContent = res.length + " resultado" + (res.length === 1 ? "" : "s") + (res.length > 8 ? " (se muestran 8; el diccionario completo tiene más)" : "");
+    res.slice(0, 8).forEach(function (e) {
+      var c = el("a", "card", ""); c.href = "diccionario.html";
+      var o = el("div", "o", ""); o.textContent = window.Owee ? Owee.toScript(e.owee, { digits: true }) : e.owee;
+      c.appendChild(o); c.appendChild(el("h3", "", e.owee)); c.appendChild(el("p", "")); c.lastChild.textContent = e.espanol + (e.ingles ? " · " + e.ingles : "");
+      out.appendChild(c);
+    });
+  }
+  $("busca").addEventListener("input", buscar);
   window.addEventListener("DOMContentLoaded", animo);
   animo(); ruta();
 })();

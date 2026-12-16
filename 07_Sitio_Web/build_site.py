@@ -1220,7 +1220,8 @@ def build_reme():
         for t in re.findall(r"[a-z]+(?:-[a-z]+)*", o.lower()):
             if t not in ALLMAP and not all(p in ALLMAP for p in t.split("-")):
                 raise ValueError(f"reme animo: palabra fuera del lexico: {t}")
-    data = json.dumps({"animo": [[o, es] for o, es in animo]}, ensure_ascii=False)
+    nov = [l.split("\t") for l in (Path(__file__).resolve().parent / "novedades.tsv").read_text(encoding="utf8").splitlines() if l.strip()]
+    data = json.dumps({"animo": [[o, es] for o, es in animo], "novedades": nov, "version": max(n[0] for n in nov), "palabras": len(ALL)}, ensure_ascii=False)
     def opts(id_, items):
         return f'<div class="seg" id="{id_}" role="group">' + "".join(f'<button data-v="{v}" aria-pressed="false">{t}</button>' for v, t in items) + "</div>"
     body = f"""<h1>Reme, tu guía de estudio</h1>
@@ -1233,6 +1234,11 @@ def build_reme():
 {opts("q-tiempo", [("corto", "10 minutos"), ("medio", "1 hora"), ("largo", "Mucho")])}
 <h2>Por dónde seguir</h2>
 <div id="resultado"></div>
+<h2>¿Buscas una palabra?</h2>
+<p><input id="busca" type="search" placeholder="en español, en inglés o en Owee" style="width:100%;max-width:420px;padding:8px"> <small id="bn"></small></p>
+<div id="bres" class="grid"></div>
+<h2>Novedades</h2>
+<div id="nuevo" class="card"></div>
 <h2>Un ánimo de Reme</h2>
 <div class="card"><div id="animo"></div><p><button id="otro" type="button">Otra frase</button></p></div>
 <script>window.REME_DATA={data};</script>"""
