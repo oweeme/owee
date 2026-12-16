@@ -1,0 +1,36 @@
+owee	espanol	ingles	contexto	seccion
+# Lote 48 (propuesta): amor, familia, emociones, humor, trabajo y vida diaria. Solo compuestos de raices existentes.
+gusha-rela	matrimonio / casarse (unión de pareja)	marriage	Amor	Vida social
+lore-kera-nume	cortejar (buscar afecto)	to court	Amor	Vida social
+lore-pado	enamorarse (comienzo del afecto)	to fall in love	Amor	Vida social
+nume-pase	envidia (deseo de lo que otro tiene)	envy	Emociones	Vida social
+gusha-rela-gune	divorcio / separarse (fin de la unión de pareja)	divorce	Amor	Vida social
+gusha-suma-gune	viudo/a (pareja que murió)	widow	Amor	Vida social
+rela-dure	fidelidad (unión que dura)	loyalty	Amor	Vida social
+nofo-tera	infancia (tiempo del niño)	childhood	Familia	Vida social
+nara-tame-tera	juventud (tiempo de la persona nueva)	youth	Familia	Vida social
+gule-nara-tera	vejez (tiempo de la persona vieja)	old age	Familia	Vida social
+pade-pase-no	huérfano/a (perder al progenitor)	orphan	Familia	Vida social
+naku-gura	adoptar (recibir hijo)	to adopt	Familia	Vida social
+naku-kefe-lore	crianza / criar (cuidar al hijo)	upbringing	Familia	Vida social
+fada-pa	ira / rabia (enojo mayor)	rage	Emociones	Vida social
+dune-nuse	aburrimiento (sentir vacío)	boredom	Emociones	Vida social
+pu-dune-saku	ansiedad (miedo del futuro)	anxiety	Emociones	Vida social
+lare-nume	curiosidad (deseo de saber)	curiosity	Emociones	Vida social
+gura-lena-dune	gratitud (sentir gracias)	gratitude	Emociones	Vida social
+pelo-bosa-dune	culpa (sentir el deber roto)	guilt	Emociones	Vida social
+tare-no-lena	broma / chiste (falso agradable)	joke	Humor	Vida social
+bosa-sabe	burla (risa que rompe)	mockery	Humor	Vida social
+sabe-lena-pa	carcajada (risa mayor)	laughter	Humor	Vida social
+du-reka-fada	discutir / discusión (conversación enojada)	to argue	Humor	Vida social
+reka-fadu-no	rumor / chisme (comunicación sin seguridad)	rumor	Humor	Vida social
+fada-reka	insulto (decir con enojo)	insult	Humor	Vida social
+lafe-pa-reka	elogio / elogiar (decir gran valor)	praise	Humor	Vida social
+bosa-rude-reka	disculparse / disculpa (decir el perdón)	apology	Humor	Vida social
+daro-gune	jubilación / jubilarse (fin del trabajo)	retirement	Trabajo	Trabajo
+naro-daro-no	huelga (grupo sin trabajo)	strike	Trabajo	Trabajo
+daro-mena-beka	currículum (escritura de la memoria del trabajo)	resume	Trabajo	Trabajo
+go-duma	ascenso / ascender (movimiento hacia arriba)	promotion	Trabajo	Trabajo
+daro-ba	despido / despedir (sacar del trabajo)	dismissal	Trabajo	Trabajo
+fusu-sule-po	siesta (sueño menor del día)	nap	Vida diaria	Vida diaria
+kuma-nara	anfitrión (persona de la casa)	host	Vida diaria	Vida diaria

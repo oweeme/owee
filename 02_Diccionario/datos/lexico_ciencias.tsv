@@ -926,7 +926,7 @@ bume-fena	bume-fena	construcción	vestirse (poner la ropa)	APROBADA	Vida diaria 
 sado-no	sado-no	construcción	enfermo (sin salud)	APROBADA	Vida diaria 2	Vida diaria 2 (lote 7)	
 sado-meka	sado-meka	construcción	ambulancia (máquina de salud)	APROBADA	Vida diaria 2	Vida diaria 2 (lote 7)	
 sado-feke-kuma	sado-feke-kuma	construcción	farmacia (casa de medicina)	APROBADA	Vida diaria 2	Vida diaria 2 (lote 7)	
-sape-moke	sape-moke	construcción	emergencia (necesidad rápida)	APROBADA	Vida diaria 2	Vida diaria 2 (lote 7)	
+sape-moke	sape-moke	construcción	emergencia / prisa (necesidad rápida)	APROBADA	Vida diaria 2	Vida diaria 2 (lote 7)	
 sado-dare	sado-dare	construcción	sanar (hacer salud)	APROBADA	Vida diaria 2	Vida diaria 2 (lote 7)	
 naro-meka	naro-meka	construcción	autobús (máquina de la comunidad)	APROBADA	Vida diaria 2	Vida diaria 2 (lote 7)	
 kalu-meka	kalu-meka	construcción	bicicleta (máquina de pierna)	APROBADA	Vida diaria 2	Vida diaria 2 (lote 7)	
@@ -981,7 +981,7 @@ kuma-gu-kore	kuma-gu-kore	construcción	sótano (lugar bajo la casa)	APROBADA	Ca
 kuma-go-kore	kuma-go-kore	construcción	azotea (lugar alto de la casa)	APROBADA	Casa y hogar	Hogar y casa (lote 9)	
 kuma-fedo-kelo	kuma-fedo-kelo	construcción	alquiler (pago periódico de la casa)	APROBADA	Casa y hogar	Hogar y casa (lote 9)	
 pase-nara	pase-nara	construcción	dueño / propietario (persona de posesión)	APROBADA	Casa y hogar	Hogar y casa (lote 9)	
-kuma-telo	kuma-telo	construcción	mudarse (cambio de casa)	APROBADA	Casa y hogar	Hogar y casa (lote 9)	
+kuma-telo	kuma-telo	construcción	mudarse / mudanza (cambio de casa)	APROBADA	Casa y hogar	Hogar y casa (lote 9)	
 gase-dare	gase-dare	construcción	limpiar (hacer limpieza)	APROBADA	Casa y hogar	Hogar y casa (lote 9)	
 dabo-delo	dabo-delo	construcción	barrer (tomar la suciedad)	APROBADA	Casa y hogar	Hogar y casa (lote 9)	
 sone-tada	sone-tada	construcción	timbre (sonido de contacto)	APROBADA	Casa y hogar	Hogar y casa (lote 9)	
@@ -2116,3 +2116,37 @@ reme-gura	reme-gura	construcción	bienvenida (recibir amistad)	VERIFICADA	Expres
 lena-nobe-reka	lena-nobe-reka	construcción	brindis (decir agradable con bebida)	VERIFICADA	Expresiones	L_IT	
 doma-bosa-reka	doma-bosa-reka	construcción	pésame (decir tristeza)	VERIFICADA	Expresiones	L_IT	
 gule-reka	gule-reka	construcción	refrán (decir viejo)	VERIFICADA	Expresiones	L_IT	
+gusha-rela	gusha-rela	construcción	matrimonio / casarse (unión de pareja)	VERIFICADA	Vida social	L_IT	
+lore-kera-nume	lore-kera-nume	construcción	cortejar (buscar afecto)	VERIFICADA	Vida social	L_IT	
+lore-pado	lore-pado	construcción	enamorarse (comienzo del afecto)	VERIFICADA	Vida social	L_IT	
+nume-pase	nume-pase	construcción	envidia (deseo de lo que otro tiene)	VERIFICADA	Vida social	L_IT	
+gusha-rela-gune	gusha-rela-gune	construcción	divorcio / separarse (fin de la unión de pareja)	VERIFICADA	Vida social	L_IT	
+gusha-suma-gune	gusha-suma-gune	construcción	viudo/a (pareja que murió)	VERIFICADA	Vida social	L_IT	
+rela-dure	rela-dure	construcción	fidelidad (unión que dura)	VERIFICADA	Vida social	L_IT	
+nofo-tera	nofo-tera	construcción	infancia (tiempo del niño)	VERIFICADA	Vida social	L_IT	
+nara-tame-tera	nara-tame-tera	construcción	juventud (tiempo de la persona nueva)	VERIFICADA	Vida social	L_IT	
+gule-nara-tera	gule-nara-tera	construcción	vejez (tiempo de la persona vieja)	VERIFICADA	Vida social	L_IT	
+pade-pase-no	pade-pase-no	construcción	huérfano/a (perder al progenitor)	VERIFICADA	Vida social	L_IT	
+naku-gura	naku-gura	construcción	adoptar (recibir hijo)	VERIFICADA	Vida social	L_IT	
+naku-kefe-lore	naku-kefe-lore	construcción	crianza / criar (cuidar al hijo)	VERIFICADA	Vida social	L_IT	
+fada-pa	fada-pa	construcción	ira / rabia (enojo mayor)	VERIFICADA	Vida social	L_IT	
+dune-nuse	dune-nuse	construcción	aburrimiento (sentir vacío)	VERIFICADA	Vida social	L_IT	
+pu-dune-saku	pu-dune-saku	construcción	ansiedad (miedo del futuro)	VERIFICADA	Vida social	L_IT	
+lare-nume	lare-nume	construcción	curiosidad (deseo de saber)	VERIFICADA	Vida social	L_IT	
+gura-lena-dune	gura-lena-dune	construcción	gratitud (sentir gracias)	VERIFICADA	Vida social	L_IT	
+pelo-bosa-dune	pelo-bosa-dune	construcción	culpa (sentir el deber roto)	VERIFICADA	Vida social	L_IT	
+tare-no-lena	tare-no-lena	construcción	broma / chiste (falso agradable)	VERIFICADA	Vida social	L_IT	
+bosa-sabe	bosa-sabe	construcción	burla (risa que rompe)	VERIFICADA	Vida social	L_IT	
+sabe-lena-pa	sabe-lena-pa	construcción	carcajada (risa mayor)	VERIFICADA	Vida social	L_IT	
+du-reka-fada	du-reka-fada	construcción	discutir / discusión (conversación enojada)	VERIFICADA	Vida social	L_IT	
+reka-fadu-no	reka-fadu-no	construcción	rumor / chisme (comunicación sin seguridad)	VERIFICADA	Vida social	L_IT	
+fada-reka	fada-reka	construcción	insulto (decir con enojo)	VERIFICADA	Vida social	L_IT	
+lafe-pa-reka	lafe-pa-reka	construcción	elogio / elogiar (decir gran valor)	VERIFICADA	Vida social	L_IT	
+bosa-rude-reka	bosa-rude-reka	construcción	disculparse / disculpa (decir el perdón)	VERIFICADA	Vida social	L_IT	
+daro-gune	daro-gune	construcción	jubilación / jubilarse (fin del trabajo)	VERIFICADA	Trabajo	L_IT	
+naro-daro-no	naro-daro-no	construcción	huelga (grupo sin trabajo)	VERIFICADA	Trabajo	L_IT	
+daro-mena-beka	daro-mena-beka	construcción	currículum (escritura de la memoria del trabajo)	VERIFICADA	Trabajo	L_IT	
+go-duma	go-duma	construcción	ascenso / ascender (movimiento hacia arriba)	VERIFICADA	Trabajo	L_IT	
+daro-ba	daro-ba	construcción	despido / despedir (sacar del trabajo)	VERIFICADA	Trabajo	L_IT	
+fusu-sule-po	fusu-sule-po	construcción	siesta (sueño menor del día)	VERIFICADA	Vida diaria	L_IT	
+kuma-nara	kuma-nara	construcción	anfitrión (persona de la casa)	VERIFICADA	Vida diaria	L_IT	

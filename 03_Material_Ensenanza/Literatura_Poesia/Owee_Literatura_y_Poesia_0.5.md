@@ -1844,3 +1844,94 @@ mune-fonu-kema gule
 ```
 
 *el río viejo, la montaña callada, el sol de mucha luz, el dios fuerte del fuego, el dios viejo de la luna.* Como en los poemas antiguos, un nombre se acompaña de una cualidad fija y no se cambia.
+
+## 14. Expresiones de la vida diaria
+
+*Frases hechas para los relatos del mundo de Owee: amor, enfado, humor, trabajo, nacimiento, casamiento y vejez. Mismas reglas que el §13: palabras existentes, nada es bueno ni malo, lo importante se recibe.*
+
+### 14.1 Cortejo
+
+```owee
+lore-kera-nume
+«tu le mora ka»
+«me tu lore-pado»
+lore delo no
+lore gura
+```
+
+*cortejar: «¿estás cerca?» // «yo me enamoré de ti» // el afecto no se toma, se recibe.* Cortejar es preguntar si el otro está cerca; no hay conquista.
+
+### 14.2 Enfado
+
+```owee
+fada-pa
+«me fada»
+sone-nuse
+
+fada duma
+fada gune
+```
+
+*la ira: «yo estoy enojado» / silencio // el enojo se mueve, el enojo termina.* Ante un insulto (`fada-reka`) no se responde: se calla (`sone-nuse`).
+
+### 14.3 Humor
+
+```owee
+tare-no-lena
+sabe-lena-pa
+sabe-lena suma gura
+bosa-sabe
+sone-nuse
+```
+
+*la broma / la carcajada / la risa recibe la vida // la burla / silencio.* La risa se comparte; la burla se deja sin respuesta.
+
+### 14.4 Trabajo y comercio
+
+```owee
+bado pa
+bado po
+bado se
+kume gune
+
+daro gune
+malo mora
+```
+
+*el valor sube / el valor baja / el valor es igual / el trato termina // el trabajo termina / la calma existe.* Se regatea subiendo y bajando hasta que el valor es igual (`bado se`). Al terminar el trabajo se dice siempre `malo mora`.
+
+### 14.5 Nacimiento
+
+```owee
+suma-pado
+salo gura
+sena-nara pema
+naku gura-lena
+```
+
+*el nacimiento / recibe luz / se da el nombre / gracias por el niño.* Al nacer, el niño recibe luz y nombre; lo que se agradece es el niño.
+
+### 14.6 Casamiento
+
+```owee
+gusha-rela
+«me tu kefe-lore
+tu me kefe-lore
+suna gu duma»
+rela-dure
+```
+
+*el matrimonio: «yo te cuido, tú me cuidas, como el agua que baja» / unión que dura.* El voto no promete amor eterno: promete cuidado y ceder (el agua baja, no sube).
+
+### 14.7 Vejez y despedida
+
+```owee
+gule-nara-tera
+lare gura
+suma-gune
+sone-nuse
+suma mora
+pu-reme
+```
+
+*la vejez: se recibe saber // la muerte: silencio / la vida existe / hasta la próxima.* Al morir una persona, no se dice nada: se calla, se afirma la vida y se dice `pu-reme`.
