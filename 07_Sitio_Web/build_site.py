@@ -367,7 +367,7 @@ def md(text, convert=True):
 
 # ---------------------------------------------------------------- plantilla
 NAV = [("index.html", "Inicio", "pado"),
-       ("Aprender", [("curso.html", "Curso por niveles", "tase-kelo"), ("escritura.html", "Escritura", "beka"), ("pronunciacion.html", "Pronunciación", "sone"),
+       ("Aprender", [("reme.html", "Reme, guía de estudio", "reme"), ("curso.html", "Curso por niveles", "tase-kelo"), ("escritura.html", "Escritura", "beka"), ("pronunciacion.html", "Pronunciación", "sone"),
                      ("gramatica.html", "Gramática", "foma"), ("diccionario.html", "Diccionario", "reka-doke"), ("traductor.html", "Traductor", "telo-reka"), ("calculadora.html", "Calculadora de números", "banu-meka"), ("teclado.html", "Teclado Owee", "maku-tabe"), ("nombres.html", "Nombres propios", "sena-nara"), ("crear.html", "Crear palabras", "reka-palo dare"), ("certificacion.html", "Certificación y maestros", "lare-sena")], "tase"),
        ("Leer", [("literatura.html", "Literatura y canciones", "lodu-lena")], "lodu"),
        ("Ciencias", [("matematicas.html", "Matemáticas", "lare-banu"), ("fisica.html", "Física", "lare-fasa"), ("quimica.html", "Química", "lare-gume-rela"), ("astronomia.html", "Astronomía y astrología", "lare-sade-mune"),
@@ -1207,6 +1207,37 @@ def build_nombres():
             + sec + "<p><small>Generados con <code>02_Diccionario/datos/adaptar_nombre.py</code>: prueba cualquier nombre con <code>python3 adaptar_nombre.py Rosa Miguel</code>.</small></p>")
     page("nombres.html", "Nombres propios", body, "nombres.html")
 
+def build_reme():
+    """Reme: guia de estudio por reglas (sin IA, sin red): pregunta meta, nivel y tiempo y lleva a la pagina adecuada."""
+    shutil.copy2(Path(__file__).resolve().parent / "reme.js", OUT / "assets/reme.js")
+    animo = [("mene duma! tu pode! tu faro-pa! tu lurufa! tare, tare, tare!", "¡Vamos, tú puedes, eres fuerte, ganas! ¡Sí, sí, sí!"),
+             ("mene duma, tu daro, tu duma, tu pode, pu-duma", "Vamos, tú actúas, tú avanzas, tú puedes, continúa."),
+             ("tu pode, pu-duma", "Tú puedes, continúa."),
+             ("lena-fusu, tu tase", "Buenos días, tú aprendes."),
+             ("gura-lena, tu duma", "Gracias, tú avanzas."),
+             ("suma mora, pu-duma", "La vida existe, continúa.")]
+    for o, _ in animo:
+        for t in re.findall(r"[a-z]+(?:-[a-z]+)*", o.lower()):
+            if t not in ALLMAP and not all(p in ALLMAP for p in t.split("-")):
+                raise ValueError(f"reme animo: palabra fuera del lexico: {t}")
+    data = json.dumps({"animo": [[o, es] for o, es in animo]}, ensure_ascii=False)
+    def opts(id_, items):
+        return f'<div class="seg" id="{id_}" role="group">' + "".join(f'<button data-v="{v}" aria-pressed="false">{t}</button>' for v, t in items) + "</div>"
+    body = f"""<h1>Reme, tu guía de estudio</h1>
+<p><strong>Reme</strong> (<code>reme</code> = amistad) te ayuda a encontrar dónde seguir. No es inteligencia artificial: funciona con reglas, sin internet y sin enviar nada a nadie. Responde tres preguntas.</p>
+<h2>1. ¿Qué quieres hacer?</h2>
+{opts("q-meta", [("cero", "Aprender Owee desde cero"), ("leer", "Leer y escuchar"), ("palabra", "Buscar o traducir una palabra"), ("escribir", "Escribir en glifos"), ("ciencias", "Ciencias"), ("oweelinux", "Usar Owee en mi equipo")])}
+<h2>2. ¿Cuál es tu nivel?</h2>
+{opts("q-nivel", [("nuevo", "Estoy empezando"), ("basico", "Ya sé lo básico"), ("avanzado", "Me defiendo bien")])}
+<h2>3. ¿Cuánto tiempo tienes?</h2>
+{opts("q-tiempo", [("corto", "10 minutos"), ("medio", "1 hora"), ("largo", "Mucho")])}
+<h2>Por dónde seguir</h2>
+<div id="resultado"></div>
+<h2>Un ánimo de Reme</h2>
+<div class="card"><div id="animo"></div><p><button id="otro" type="button">Otra frase</button></p></div>
+<script>window.REME_DATA={data};</script>"""
+    page("reme.html", "Reme, guía de estudio", body, "reme.html", extra_js='<script src="assets/reme.js"></script>')
+
 def build_crear():
     """Crear palabras: el usuario prueba una palabra nueva con las reglas del idioma y obtiene la propuesta lista para enviar."""
     shutil.copy2(Path(__file__).resolve().parent / "crear.js", OUT / "assets/crear.js")
@@ -1413,7 +1444,7 @@ def main():
     use = usage_index(poems)
     npdf = build_descargas()
     build_index(dict(n=len(LEX), sci=len(SCI), poems=len(poems), pdfs=npdf))
-    build_escritura(); build_dic(use); build_ciencias(); build_documentos(); build_traductor(); build_calculadora(); build_teclado(); build_nombres(); build_crear(); build_certificados()
+    build_escritura(); build_dic(use); build_ciencias(); build_documentos(); build_traductor(); build_calculadora(); build_teclado(); build_nombres(); build_crear(); build_reme(); build_certificados()
     if not PUBLICO: build_idioma(); build_estado(); build_plan(); build_integracion(); build_revision(); build_revpalabras()
     build_lit(lit_html, lit_toc); build_lit(lit_html, lit_toc, imprimir=True)
     aud = ROOT / "03_Material_Ensenanza/Pronunciacion/audio"

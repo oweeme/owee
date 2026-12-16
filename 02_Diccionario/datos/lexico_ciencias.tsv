@@ -1968,185 +1968,185 @@ dema-reka	dema-reka	construcción	advertir / avisar de un peligro (comunicar dif
 nado-pema	nado-pema	construcción	ceder / ceder el paso (dar acceso)	APROBADA	Narrativa	L_IT	
 po-gade-dune	po-gade-dune	construcción	humildad / humilde (poco orgullo)	APROBADA	Narrativa	L_IT	
 selo-duma	selo-duma	construcción	rodear (moverse en circulo)	APROBADA	Narrativa	L_IT	
-fonu-kema	fonu-kema	construcción	dios / deidad / ser sagrado	VERIFICADA	Narrativa	L_IT	
-se-bema-meka	se-bema-meka	construcción	balanceador de carga (máquina que iguala la cantidad)	VERIFICADA	Servidores y administración	L_IT	
-kare-no-mena	kare-no-mena	construcción	registro de errores (memoria de lo incorrecto)	VERIFICADA	Servidores y administración	L_IT	
-daro-raga	daro-raga	construcción	orquestación / orquestar (orden de trabajos)	VERIFICADA	Servidores y administración	L_IT	
-mora-fese	mora-fese	construcción	alta disponibilidad (existencia completa)	VERIFICADA	Servidores y administración	L_IT	
-bosa-pe-fena	bosa-pe-fena	construcción	recuperación ante desastres (volver tras la rotura)	VERIFICADA	Servidores y administración	L_IT	
-kare-mede-gora	kare-mede-gora	construcción	entorno de pruebas (mundo de prueba)	VERIFICADA	Servidores y administración	L_IT	
-daro-kelo	daro-kelo	construcción	tarea periódica (trabajo cíclico)	VERIFICADA	Servidores y administración	L_IT	
-meka-kefe-nara	meka-kefe-nara	construcción	administrador de sistemas (persona que sostiene las máquinas)	VERIFICADA	Servidores y administración	L_IT	
-tera-dare-se	tera-dare-se	construcción	copia programada (copia por tiempo)	VERIFICADA	Servidores y administración	L_IT	
-remu-kopa	remu-kopa	construcción	imagen de contenedor (imagen del recipiente)	VERIFICADA	Servidores y administración	L_IT	
-tera-daro-no	tera-daro-no	construcción	tiempo de inactividad (tiempo sin actividad)	VERIFICADA	Servidores y administración	L_IT	
-fadu-sena	fadu-sena	construcción	certificado de seguridad (signo de seguridad)	VERIFICADA	Servidores y administración	L_IT	
-choma-doke	choma-doke	construcción	centro de datos (centro de información)	VERIFICADA	Servidores y administración	L_IT	
-tare-meka	tare-meka	construcción	máquina física (máquina real)	VERIFICADA	Servidores y administración	L_IT	
-meka-pema-foma	meka-pema-foma	construcción	configuración del servidor (forma del servidor)	VERIFICADA	Servidores y administración	L_IT	
-galo-te-dore	galo-te-dore	construcción	estado del servicio (estado del servicio)	VERIFICADA	Servidores y administración	L_IT	
-galo-pado	galo-pado	construcción	iniciar servicio (comienzo del servicio)	VERIFICADA	Servidores y administración	L_IT	
-galo-gune	galo-gune	construcción	detener servicio (fin del servicio)	VERIFICADA	Servidores y administración	L_IT	
-kade-tera-pado	kade-tera-pado	construcción	inicio de sesión (comienzo de sesión)	VERIFICADA	Web y nube	L_IT	
-kade-tera-gune	kade-tera-gune	construcción	cierre de sesión (fin de sesión)	VERIFICADA	Web y nube	L_IT	
-pema-lorudu	pema-lorudu	construcción	botón de enviar (botón de dar)	VERIFICADA	Web y nube	L_IT	
-rela-mado	rela-mado	construcción	aplicación web (programa de la red)	VERIFICADA	Web y nube	L_IT	
-kume-loka	kume-loka	construcción	comercio electrónico (comercio en línea)	VERIFICADA	Web y nube	L_IT	
-mena-sena	mena-sena	construcción	cookie (señal de memoria)	VERIFICADA	Web y nube	L_IT	
-kore-rela-bosa	kore-rela-bosa	construcción	enlace roto (enlace con rotura)	VERIFICADA	Web y nube	L_IT	
-gura-sape-po	gura-sape-po	construcción	carga lenta (recibir con poca velocidad)	VERIFICADA	Web y nube	L_IT	
-kera-seta	kera-seta	construcción	resultados de búsqueda (conjunto obtenido)	VERIFICADA	Web y nube	L_IT	
-pado-lodu-tabe	pado-lodu-tabe	construcción	página de inicio (página del comienzo)	VERIFICADA	Web y nube	L_IT	
-gade-remu	gade-remu	construcción	avatar (imagen de identidad)	VERIFICADA	Web y nube	L_IT	
-nado-feke-gade	nado-feke-gade	construcción	clave primaria (llave de identidad)	VERIFICADA	Bases de datos y datos	L_IT	
-pegu-mado	pegu-mado	construcción	aplicación móvil (programa del teléfono)	VERIFICADA	Móviles	L_IT	
-mado-nado-pode	mado-nado-pode	construcción	permisos de la aplicación (permiso del programa)	VERIFICADA	Móviles	L_IT	
-dema-no-mode	dema-no-mode	construcción	no molestar (modo sin dificultad)	VERIFICADA	Móviles	L_IT	
-pegu-fedo-kema	pegu-fedo-kema	construcción	tarjeta SIM (tarjeta del teléfono)	VERIFICADA	Móviles	L_IT	
-pado-loke-tabe	pado-loke-tabe	construcción	pantalla de inicio (pantalla del comienzo)	VERIFICADA	Móviles	L_IT	
-enu-gura-sape	enu-gura-sape	construcción	carga rápida (recibir energía rápido)	VERIFICADA	Móviles	L_IT	
-pado-lorudu	pado-lorudu	construcción	botón de inicio (botón del comienzo)	VERIFICADA	Móviles	L_IT	
-enu-lorudu	enu-lorudu	construcción	botón de encendido (botón de energía)	VERIFICADA	Móviles	L_IT	
-shuse-pase-no	shuse-pase-no	construcción	llamada perdida (llamada no tenida)	VERIFICADA	Móviles	L_IT	
-shuse-duma-bo	shuse-duma-bo	construcción	llamada entrante (llamada recibida)	VERIFICADA	Móviles	L_IT	
-sena-pema-kore	sena-pema-kore	construcción	cobertura (lugar de señal)	VERIFICADA	Móviles	L_IT	
-nado-tare-no	nado-tare-no	construcción	no disponible (sin acceso real)	VERIFICADA	Mensajes y estados del sistema	L_IT	
-fena-kade	fena-kade	construcción	aplicar (poner en uso)	VERIFICADA	Mensajes y estados del sistema	L_IT	
-kelo-pode-dare	kelo-pode-dare	construcción	reintentar (intentar de nuevo en otro ciclo)	VERIFICADA	Mensajes y estados del sistema	L_IT	
-pado-telo-moke	pado-telo-moke	construcción	requiere reiniciar (necesita reiniciar)	VERIFICADA	Mensajes y estados del sistema	L_IT	
-kera-seta-nuse	kera-seta-nuse	construcción	sin resultados (conjunto vacío)	VERIFICADA	Mensajes y estados del sistema	L_IT	
-meka-nado	meka-nado	construcción	puerto del equipo / conector (acceso de la máquina)	VERIFICADA	Hardware y dispositivos	L_IT	
-remu-fedo-kema	remu-fedo-kema	construcción	tarjeta gráfica (tarjeta de imagen)	VERIFICADA	Hardware y dispositivos	L_IT	
-sone-fedo-kema	sone-fedo-kema	construcción	tarjeta de sonido (tarjeta de sonido)	VERIFICADA	Hardware y dispositivos	L_IT	
-enu-pado-kore	enu-pado-kore	construcción	fuente de poder (origen de la energía)	VERIFICADA	Hardware y dispositivos	L_IT	
-fedo-kema-lodu	fedo-kema-lodu	construcción	lector de tarjetas (leer la tarjeta)	VERIFICADA	Hardware y dispositivos	L_IT	
-doke-gura-meka	doke-gura-meka	construcción	dispositivo de entrada (máquina que recibe datos)	VERIFICADA	Hardware y dispositivos	L_IT	
-doke-pema-meka	doke-pema-meka	construcción	dispositivo de salida (máquina que da datos)	VERIFICADA	Hardware y dispositivos	L_IT	
-remu-seta	remu-seta	construcción	galería de imágenes (conjunto de imágenes)	VERIFICADA	Aplicaciones cotidianas	L_IT	
-remu-telo-mado	remu-telo-mado	construcción	editor de fotos (programa que cambia imágenes)	VERIFICADA	Aplicaciones cotidianas	L_IT	
-bora-dare-gume	bora-dare-gume	construcción	proteína (materia que hace el cuerpo)	VERIFICADA	Ciencias de la vida	L_IT	
-telo-dare-gume	telo-dare-gume	construcción	enzima (materia que cambia y hace)	VERIFICADA	Ciencias de la vida	L_IT	
-suma-reka-gume	suma-reka-gume	construcción	hormona (materia de comunicación de la vida)	VERIFICADA	Ciencias de la vida	L_IT	
-nelo-sura-gume	nelo-sura-gume	construcción	polen (materia de planta que va por el aire)	VERIFICADA	Ciencias de la vida	L_IT	
-pade-doke	pade-doke	construcción	herencia genética (información del progenitor)	VERIFICADA	Ciencias de la vida	L_IT	
-suma-doke-telo	suma-doke-telo	construcción	mutación (cambio de la información de vida)	VERIFICADA	Ciencias de la vida	L_IT	
-delo-ruma	delo-ruma	construcción	depredador (animal que toma)	VERIFICADA	Ciencias de la vida	L_IT	
-saku-duma-ruma	saku-duma-ruma	construcción	presa (animal que huye)	VERIFICADA	Ciencias de la vida	L_IT	
-suna-lobe-taro	suna-lobe-taro	construcción	golfo (agua cubierta por tierra)	VERIFICADA	Geografía	L_IT	
-suna-duma-gu	suna-duma-gu	construcción	cascada (agua que baja)	VERIFICADA	Geografía	L_IT	
-suna-duma-gune	suna-duma-gune	construcción	delta / desembocadura (fin del río)	VERIFICADA	Geografía	L_IT	
-taro-se	taro-se	construcción	llanura (tierra igual)	VERIFICADA	Geografía	L_IT	
-taro-go-se	taro-go-se	construcción	meseta (tierra alta e igual)	VERIFICADA	Geografía	L_IT	
-taro-suna-gune	taro-suna-gune	construcción	cabo (fin de la tierra en el agua)	VERIFICADA	Geografía	L_IT	
-gora-doma-loka	gora-doma-loka	construcción	ecuador (línea del centro del mundo)	VERIFICADA	Geografía	L_IT	
-gora-gune	gora-gune	construcción	polo (extremo del mundo)	VERIFICADA	Geografía	L_IT	
-suna-pado-kore	suna-pado-kore	construcción	manantial (origen del agua)	VERIFICADA	Geografía	L_IT	
-suna-mude-kore	suna-mude-kore	construcción	pantano (lugar lleno de agua)	VERIFICADA	Geografía	L_IT	
-lu-bade-saro	lu-bade-saro	construcción	colonia (comunidad con autoridad lejana)	VERIFICADA	Historia	L_IT	
-rena-se-beka	rena-se-beka	construcción	tratado (escritura del acuerdo)	VERIFICADA	Historia	L_IT	
-kore-delo-faro	kore-delo-faro	construcción	conquista (tomar un lugar con fuerza)	VERIFICADA	Historia	L_IT	
-tame-luma-kera	tame-luma-kera	construcción	descubrimiento (encontrar lo nuevo)	VERIFICADA	Historia	L_IT	
-tame-kema-dare	tame-kema-dare	construcción	invención (hacer un objeto nuevo)	VERIFICADA	Historia	L_IT	
-saro-lare-pa	saro-lare-pa	construcción	civilización (comunidad de más saber)	VERIFICADA	Historia	L_IT	
-bade-pa-nara	bade-pa-nara	construcción	emperador (persona de más autoridad)	VERIFICADA	Historia	L_IT	
-bade-mela	bade-mela	construcción	dinastía (familia de la autoridad)	VERIFICADA	Historia	L_IT	
-gule-tera	gule-tera	construcción	antigüedad (tiempo viejo)	VERIFICADA	Historia	L_IT	
-kuma-bosa-gule	kuma-bosa-gule	construcción	ruina (casa rota y vieja)	VERIFICADA	Historia	L_IT	
-taro-delo	taro-delo	construcción	erosión (tierra que se lleva)	VERIFICADA	Ciencias de la tierra	L_IT	
-taro-gu-dure	taro-gu-dure	construcción	sedimento (tierra que dura abajo)	VERIFICADA	Ciencias de la tierra	L_IT	
-gule-suma-taro	gule-suma-taro	construcción	fósil (vida vieja en la tierra)	VERIFICADA	Ciencias de la tierra	L_IT	
-mune-suna-kelo	mune-suna-kelo	construcción	marea (ciclo del agua de la luna)	VERIFICADA	Ciencias de la tierra	L_IT	
-sura-faro-kelo	sura-faro-kelo	construcción	huracán (aire fuerte en círculo)	VERIFICADA	Ciencias de la tierra	L_IT	
-bora-sule-feke	bora-sule-feke	construcción	anestesia (herramienta que duerme el cuerpo)	VERIFICADA	Medicina	L_IT	
-bora-bosa-sena	bora-bosa-sena	construcción	cicatriz (signo de la herida)	VERIFICADA	Medicina	L_IT	
-sado-feke-luda	sado-feke-luda	construcción	jarabe (medicina líquida)	VERIFICADA	Medicina	L_IT	
-bora-salo-remu	bora-salo-remu	construcción	radiografía (imagen del cuerpo con luz)	VERIFICADA	Medicina	L_IT	
-sado-bosa-saro	sado-bosa-saro	construcción	epidemia (enfermedad de la comunidad)	VERIFICADA	Medicina	L_IT	
-sado-bosa-duma	sado-bosa-duma	construcción	contagio (enfermedad que se mueve)	VERIFICADA	Medicina	L_IT	
-bora-gase-dare	bora-gase-dare	construcción	higiene (hacer limpio el cuerpo)	VERIFICADA	Medicina	L_IT	
-fame-sado	fame-sado	construcción	nutrición (comida de salud)	VERIFICADA	Medicina	L_IT	
-sado-gume	sado-gume	construcción	vitamina (materia de salud)	VERIFICADA	Medicina	L_IT	
-nara-remu	nara-remu	construcción	retrato (imagen de persona)	VERIFICADA	Arte	L_IT	
-lena-sone-seta	lena-sone-seta	construcción	acorde (conjunto de sonidos agradables)	VERIFICADA	Arte	L_IT	
-kume-bado-pa	kume-bado-pa	construcción	inflación (más valor del comercio)	VERIFICADA	Sociedad y economía	L_IT	
-foma-kuma	foma-kuma	construcción	tribunal (casa de la ley)	VERIFICADA	Sociedad y economía	L_IT	
-rena-kare	rena-kare	construcción	lógica (pensar correcto)	VERIFICADA	Filosofía y mente	L_IT	
-nume-faro	nume-faro	construcción	voluntad (deseo con fuerza)	VERIFICADA	Filosofía y mente	L_IT	
-lena-duma-nara	lena-duma-nara	construcción	jugador (persona del juego)	VERIFICADA	Deporte	L_IT	
-faro-lena	faro-lena	construcción	competir / competición (juego de fuerza)	VERIFICADA	Deporte	L_IT	
-faro-lena-seta	faro-lena-seta	construcción	torneo / campeonato (conjunto de competiciones)	VERIFICADA	Deporte	L_IT	
-faro-lena-kore	faro-lena-kore	construcción	estadio (lugar de la competición)	VERIFICADA	Deporte	L_IT	
-bora-tase	bora-tase	construcción	entrenar / entrenamiento (aprender con el cuerpo)	VERIFICADA	Deporte	L_IT	
-lurufa-sena	lurufa-sena	construcción	medalla (signo de la victoria)	VERIFICADA	Deporte	L_IT	
-lurufa-no	lurufa-no	construcción	derrota (sin victoria)	VERIFICADA	Deporte	L_IT	
-lurufa-se	lurufa-se	construcción	empate / empatar (victoria igual)	VERIFICADA	Deporte	L_IT	
-ruma-delo-nara	ruma-delo-nara	construcción	cazador (persona que caza)	VERIFICADA	Caza y pesca	L_IT	
-ruma-delo-feke	ruma-delo-feke	construcción	trampa (herramienta de caza)	VERIFICADA	Caza y pesca	L_IT	
-ruma-suna-delo	ruma-suna-delo	construcción	pescar (cazar pez)	VERIFICADA	Caza y pesca	L_IT	
-kalu-sena	kalu-sena	construcción	rastro (signo del pie)	VERIFICADA	Caza y pesca	L_IT	
-ruma-seta	ruma-seta	construcción	manada (conjunto de animales)	VERIFICADA	Caza y pesca	L_IT	
-paku-luma	paku-luma	construcción	acechar (mirar con atención)	VERIFICADA	Caza y pesca	L_IT	
-fadu-kuma	fadu-kuma	construcción	refugio (casa de seguridad)	VERIFICADA	Caza y pesca	L_IT	
-naro-bade	naro-bade	construcción	capitán / jefe de grupo (autoridad del grupo)	VERIFICADA	Guerra	L_IT	
-reme-no-nara	reme-no-nara	construcción	enemigo (persona sin amistad)	VERIFICADA	Guerra	L_IT	
-reme-naro	reme-naro	construcción	aliado (amistad de grupos)	VERIFICADA	Guerra	L_IT	
-bora-fadu-lobe	bora-fadu-lobe	construcción	armadura (cubierta de seguridad del cuerpo)	VERIFICADA	Guerra	L_IT	
-fadu-kuma-pa	fadu-kuma-pa	construcción	fortaleza (gran casa de seguridad)	VERIFICADA	Guerra	L_IT	
-fadu-kado	fadu-kado	construcción	muralla / muro (borde de seguridad)	VERIFICADA	Guerra	L_IT	
-faro-tada-pado	faro-tada-pado	construcción	atacar (empezar la pelea)	VERIFICADA	Guerra	L_IT	
-naro-malo-tera	naro-malo-tera	construcción	tregua (tiempo de calma entre grupos)	VERIFICADA	Guerra	L_IT	
-lurufa-pema	lurufa-pema	construcción	rendirse (dar la victoria)	VERIFICADA	Guerra	L_IT	
-saku-nara	saku-nara	construcción	cobarde (persona de miedo)	VERIFICADA	Guerra	L_IT	
-saku-no	saku-no	construcción	valiente (sin miedo)	VERIFICADA	Guerra	L_IT	
-sura-sone-pa	sura-sone-pa	construcción	trompeta (flauta grande)	VERIFICADA	Guerra	L_IT	
-pu-reka	pu-reka	construcción	profecía (decir del futuro)	VERIFICADA	Mitología y ritual	L_IT	
-pu-reka-nara	pu-reka-nara	construcción	oráculo / profeta (persona de la profecía)	VERIFICADA	Mitología y ritual	L_IT	
-pase-pema	pase-pema	construcción	sacrificio (dar lo que se tiene)	VERIFICADA	Mitología y ritual	L_IT	
-noke-pema-tabe	noke-pema-tabe	construcción	altar (superficie de la ofrenda)	VERIFICADA	Mitología y ritual	L_IT	
-fonu-dare	fonu-dare	construcción	ritual (hacer sagrado)	VERIFICADA	Mitología y ritual	L_IT	
-fonu-lena-reka	fonu-lena-reka	construcción	bendición / bendecir (decir agradable sagrado)	VERIFICADA	Mitología y ritual	L_IT	
-bosa-reka	bosa-reka	construcción	maldición / maldecir (decir rotura)	VERIFICADA	Mitología y ritual	L_IT	
-tare-pelo-reka	tare-pelo-reka	construcción	juramento / jurar (promesa verdadera)	VERIFICADA	Mitología y ritual	L_IT	
-fonu-sabe-sone	fonu-sabe-sone	construcción	himno (canto sagrado)	VERIFICADA	Mitología y ritual	L_IT	
-fonu-kema-reka	fonu-kema-reka	construcción	plegaria / rezar (decir al dios)	VERIFICADA	Mitología y ritual	L_IT	
-fonu-pubu	fonu-pubu	construcción	peregrinación (viaje sagrado)	VERIFICADA	Mitología y ritual	L_IT	
-suma-gune-fonu	suma-gune-fonu	construcción	funeral (ritual de la muerte)	VERIFICADA	Mitología y ritual	L_IT	
-gule-pade	gule-pade	construcción	ancestro / antepasado (progenitor viejo)	VERIFICADA	Mitología y ritual	L_IT	
-reme-gura	reme-gura	construcción	bienvenida (recibir amistad)	VERIFICADA	Expresiones	L_IT	
-lena-nobe-reka	lena-nobe-reka	construcción	brindis (decir agradable con bebida)	VERIFICADA	Expresiones	L_IT	
-doma-bosa-reka	doma-bosa-reka	construcción	pésame (decir tristeza)	VERIFICADA	Expresiones	L_IT	
-gule-reka	gule-reka	construcción	refrán (decir viejo)	VERIFICADA	Expresiones	L_IT	
-gusha-rela	gusha-rela	construcción	matrimonio / casarse (unión de pareja)	VERIFICADA	Vida social	L_IT	
-lore-kera-nume	lore-kera-nume	construcción	cortejar (buscar afecto)	VERIFICADA	Vida social	L_IT	
-lore-pado	lore-pado	construcción	enamorarse (comienzo del afecto)	VERIFICADA	Vida social	L_IT	
-nume-pase	nume-pase	construcción	envidia (deseo de lo que otro tiene)	VERIFICADA	Vida social	L_IT	
-gusha-rela-gune	gusha-rela-gune	construcción	divorcio / separarse (fin de la unión de pareja)	VERIFICADA	Vida social	L_IT	
-gusha-suma-gune	gusha-suma-gune	construcción	viudo/a (pareja que murió)	VERIFICADA	Vida social	L_IT	
-rela-dure	rela-dure	construcción	fidelidad (unión que dura)	VERIFICADA	Vida social	L_IT	
-nofo-tera	nofo-tera	construcción	infancia (tiempo del niño)	VERIFICADA	Vida social	L_IT	
-nara-tame-tera	nara-tame-tera	construcción	juventud (tiempo de la persona nueva)	VERIFICADA	Vida social	L_IT	
-gule-nara-tera	gule-nara-tera	construcción	vejez (tiempo de la persona vieja)	VERIFICADA	Vida social	L_IT	
-pade-pase-no	pade-pase-no	construcción	huérfano/a (perder al progenitor)	VERIFICADA	Vida social	L_IT	
-naku-gura	naku-gura	construcción	adoptar (recibir hijo)	VERIFICADA	Vida social	L_IT	
-naku-kefe-lore	naku-kefe-lore	construcción	crianza / criar (cuidar al hijo)	VERIFICADA	Vida social	L_IT	
-fada-pa	fada-pa	construcción	ira / rabia (enojo mayor)	VERIFICADA	Vida social	L_IT	
-dune-nuse	dune-nuse	construcción	aburrimiento (sentir vacío)	VERIFICADA	Vida social	L_IT	
-pu-dune-saku	pu-dune-saku	construcción	ansiedad (miedo del futuro)	VERIFICADA	Vida social	L_IT	
-lare-nume	lare-nume	construcción	curiosidad (deseo de saber)	VERIFICADA	Vida social	L_IT	
-gura-lena-dune	gura-lena-dune	construcción	gratitud (sentir gracias)	VERIFICADA	Vida social	L_IT	
-pelo-bosa-dune	pelo-bosa-dune	construcción	culpa (sentir el deber roto)	VERIFICADA	Vida social	L_IT	
-tare-no-lena	tare-no-lena	construcción	broma / chiste (falso agradable)	VERIFICADA	Vida social	L_IT	
-bosa-sabe	bosa-sabe	construcción	burla (risa que rompe)	VERIFICADA	Vida social	L_IT	
-sabe-lena-pa	sabe-lena-pa	construcción	carcajada (risa mayor)	VERIFICADA	Vida social	L_IT	
-du-reka-fada	du-reka-fada	construcción	discutir / discusión (conversación enojada)	VERIFICADA	Vida social	L_IT	
-reka-fadu-no	reka-fadu-no	construcción	rumor / chisme (comunicación sin seguridad)	VERIFICADA	Vida social	L_IT	
-fada-reka	fada-reka	construcción	insulto (decir con enojo)	VERIFICADA	Vida social	L_IT	
-lafe-pa-reka	lafe-pa-reka	construcción	elogio / elogiar (decir gran valor)	VERIFICADA	Vida social	L_IT	
-bosa-rude-reka	bosa-rude-reka	construcción	disculparse / disculpa (decir el perdón)	VERIFICADA	Vida social	L_IT	
-daro-gune	daro-gune	construcción	jubilación / jubilarse (fin del trabajo)	VERIFICADA	Trabajo	L_IT	
-naro-daro-no	naro-daro-no	construcción	huelga (grupo sin trabajo)	VERIFICADA	Trabajo	L_IT	
-daro-mena-beka	daro-mena-beka	construcción	currículum (escritura de la memoria del trabajo)	VERIFICADA	Trabajo	L_IT	
-go-duma	go-duma	construcción	ascenso / ascender (movimiento hacia arriba)	VERIFICADA	Trabajo	L_IT	
-daro-ba	daro-ba	construcción	despido / despedir (sacar del trabajo)	VERIFICADA	Trabajo	L_IT	
-fusu-sule-po	fusu-sule-po	construcción	siesta (sueño menor del día)	VERIFICADA	Vida diaria	L_IT	
-kuma-nara	kuma-nara	construcción	anfitrión (persona de la casa)	VERIFICADA	Vida diaria	L_IT	
+fonu-kema	fonu-kema	construcción	dios / deidad / ser sagrado	APROBADA	Narrativa	L_IT	
+se-bema-meka	se-bema-meka	construcción	balanceador de carga (máquina que iguala la cantidad)	APROBADA	Servidores y administración	L_IT	
+kare-no-mena	kare-no-mena	construcción	registro de errores (memoria de lo incorrecto)	APROBADA	Servidores y administración	L_IT	
+daro-raga	daro-raga	construcción	orquestación / orquestar (orden de trabajos)	APROBADA	Servidores y administración	L_IT	
+mora-fese	mora-fese	construcción	alta disponibilidad (existencia completa)	APROBADA	Servidores y administración	L_IT	
+bosa-pe-fena	bosa-pe-fena	construcción	recuperación ante desastres (volver tras la rotura)	APROBADA	Servidores y administración	L_IT	
+kare-mede-gora	kare-mede-gora	construcción	entorno de pruebas (mundo de prueba)	APROBADA	Servidores y administración	L_IT	
+daro-kelo	daro-kelo	construcción	tarea periódica (trabajo cíclico)	APROBADA	Servidores y administración	L_IT	
+meka-kefe-nara	meka-kefe-nara	construcción	administrador de sistemas (persona que sostiene las máquinas)	APROBADA	Servidores y administración	L_IT	
+tera-dare-se	tera-dare-se	construcción	copia programada (copia por tiempo)	APROBADA	Servidores y administración	L_IT	
+remu-kopa	remu-kopa	construcción	imagen de contenedor (imagen del recipiente)	APROBADA	Servidores y administración	L_IT	
+tera-daro-no	tera-daro-no	construcción	tiempo de inactividad (tiempo sin actividad)	APROBADA	Servidores y administración	L_IT	
+fadu-sena	fadu-sena	construcción	certificado de seguridad (signo de seguridad)	APROBADA	Servidores y administración	L_IT	
+choma-doke	choma-doke	construcción	centro de datos (centro de información)	APROBADA	Servidores y administración	L_IT	
+tare-meka	tare-meka	construcción	máquina física (máquina real)	APROBADA	Servidores y administración	L_IT	
+meka-pema-foma	meka-pema-foma	construcción	configuración del servidor (forma del servidor)	APROBADA	Servidores y administración	L_IT	
+galo-te-dore	galo-te-dore	construcción	estado del servicio (estado del servicio)	APROBADA	Servidores y administración	L_IT	
+galo-pado	galo-pado	construcción	iniciar servicio (comienzo del servicio)	APROBADA	Servidores y administración	L_IT	
+galo-gune	galo-gune	construcción	detener servicio (fin del servicio)	APROBADA	Servidores y administración	L_IT	
+kade-tera-pado	kade-tera-pado	construcción	inicio de sesión (comienzo de sesión)	APROBADA	Web y nube	L_IT	
+kade-tera-gune	kade-tera-gune	construcción	cierre de sesión (fin de sesión)	APROBADA	Web y nube	L_IT	
+pema-lorudu	pema-lorudu	construcción	botón de enviar (botón de dar)	APROBADA	Web y nube	L_IT	
+rela-mado	rela-mado	construcción	aplicación web (programa de la red)	APROBADA	Web y nube	L_IT	
+kume-loka	kume-loka	construcción	comercio electrónico (comercio en línea)	APROBADA	Web y nube	L_IT	
+mena-sena	mena-sena	construcción	cookie (señal de memoria)	APROBADA	Web y nube	L_IT	
+kore-rela-bosa	kore-rela-bosa	construcción	enlace roto (enlace con rotura)	APROBADA	Web y nube	L_IT	
+gura-sape-po	gura-sape-po	construcción	carga lenta (recibir con poca velocidad)	APROBADA	Web y nube	L_IT	
+kera-seta	kera-seta	construcción	resultados de búsqueda (conjunto obtenido)	APROBADA	Web y nube	L_IT	
+pado-lodu-tabe	pado-lodu-tabe	construcción	página de inicio (página del comienzo)	APROBADA	Web y nube	L_IT	
+gade-remu	gade-remu	construcción	avatar (imagen de identidad)	APROBADA	Web y nube	L_IT	
+nado-feke-gade	nado-feke-gade	construcción	clave primaria (llave de identidad)	APROBADA	Bases de datos y datos	L_IT	
+pegu-mado	pegu-mado	construcción	aplicación móvil (programa del teléfono)	APROBADA	Móviles	L_IT	
+mado-nado-pode	mado-nado-pode	construcción	permisos de la aplicación (permiso del programa)	APROBADA	Móviles	L_IT	
+dema-no-mode	dema-no-mode	construcción	no molestar (modo sin dificultad)	APROBADA	Móviles	L_IT	
+pegu-fedo-kema	pegu-fedo-kema	construcción	tarjeta SIM (tarjeta del teléfono)	APROBADA	Móviles	L_IT	
+pado-loke-tabe	pado-loke-tabe	construcción	pantalla de inicio (pantalla del comienzo)	APROBADA	Móviles	L_IT	
+enu-gura-sape	enu-gura-sape	construcción	carga rápida (recibir energía rápido)	APROBADA	Móviles	L_IT	
+pado-lorudu	pado-lorudu	construcción	botón de inicio (botón del comienzo)	APROBADA	Móviles	L_IT	
+enu-lorudu	enu-lorudu	construcción	botón de encendido (botón de energía)	APROBADA	Móviles	L_IT	
+shuse-pase-no	shuse-pase-no	construcción	llamada perdida (llamada no tenida)	APROBADA	Móviles	L_IT	
+shuse-duma-bo	shuse-duma-bo	construcción	llamada entrante (llamada recibida)	APROBADA	Móviles	L_IT	
+sena-pema-kore	sena-pema-kore	construcción	cobertura (lugar de señal)	APROBADA	Móviles	L_IT	
+nado-tare-no	nado-tare-no	construcción	no disponible (sin acceso real)	APROBADA	Mensajes y estados del sistema	L_IT	
+fena-kade	fena-kade	construcción	aplicar (poner en uso)	APROBADA	Mensajes y estados del sistema	L_IT	
+kelo-pode-dare	kelo-pode-dare	construcción	reintentar (intentar de nuevo en otro ciclo)	APROBADA	Mensajes y estados del sistema	L_IT	
+pado-telo-moke	pado-telo-moke	construcción	requiere reiniciar (necesita reiniciar)	APROBADA	Mensajes y estados del sistema	L_IT	
+kera-seta-nuse	kera-seta-nuse	construcción	sin resultados (conjunto vacío)	APROBADA	Mensajes y estados del sistema	L_IT	
+meka-nado	meka-nado	construcción	puerto del equipo / conector (acceso de la máquina)	APROBADA	Hardware y dispositivos	L_IT	
+remu-fedo-kema	remu-fedo-kema	construcción	tarjeta gráfica (tarjeta de imagen)	APROBADA	Hardware y dispositivos	L_IT	
+sone-fedo-kema	sone-fedo-kema	construcción	tarjeta de sonido (tarjeta de sonido)	APROBADA	Hardware y dispositivos	L_IT	
+enu-pado-kore	enu-pado-kore	construcción	fuente de poder (origen de la energía)	APROBADA	Hardware y dispositivos	L_IT	
+fedo-kema-lodu	fedo-kema-lodu	construcción	lector de tarjetas (leer la tarjeta)	APROBADA	Hardware y dispositivos	L_IT	
+doke-gura-meka	doke-gura-meka	construcción	dispositivo de entrada (máquina que recibe datos)	APROBADA	Hardware y dispositivos	L_IT	
+doke-pema-meka	doke-pema-meka	construcción	dispositivo de salida (máquina que da datos)	APROBADA	Hardware y dispositivos	L_IT	
+remu-seta	remu-seta	construcción	galería de imágenes (conjunto de imágenes)	APROBADA	Aplicaciones cotidianas	L_IT	
+remu-telo-mado	remu-telo-mado	construcción	editor de fotos (programa que cambia imágenes)	APROBADA	Aplicaciones cotidianas	L_IT	
+bora-dare-gume	bora-dare-gume	construcción	proteína (materia que hace el cuerpo)	APROBADA	Ciencias de la vida	L_IT	
+telo-dare-gume	telo-dare-gume	construcción	enzima (materia que cambia y hace)	APROBADA	Ciencias de la vida	L_IT	
+suma-reka-gume	suma-reka-gume	construcción	hormona (materia de comunicación de la vida)	APROBADA	Ciencias de la vida	L_IT	
+nelo-sura-gume	nelo-sura-gume	construcción	polen (materia de planta que va por el aire)	APROBADA	Ciencias de la vida	L_IT	
+pade-doke	pade-doke	construcción	herencia genética (información del progenitor)	APROBADA	Ciencias de la vida	L_IT	
+suma-doke-telo	suma-doke-telo	construcción	mutación (cambio de la información de vida)	APROBADA	Ciencias de la vida	L_IT	
+delo-ruma	delo-ruma	construcción	depredador (animal que toma)	APROBADA	Ciencias de la vida	L_IT	
+saku-duma-ruma	saku-duma-ruma	construcción	presa (animal que huye)	APROBADA	Ciencias de la vida	L_IT	
+suna-lobe-taro	suna-lobe-taro	construcción	golfo (agua cubierta por tierra)	APROBADA	Geografía	L_IT	
+suna-duma-gu	suna-duma-gu	construcción	cascada (agua que baja)	APROBADA	Geografía	L_IT	
+suna-duma-gune	suna-duma-gune	construcción	delta / desembocadura (fin del río)	APROBADA	Geografía	L_IT	
+taro-se	taro-se	construcción	llanura (tierra igual)	APROBADA	Geografía	L_IT	
+taro-go-se	taro-go-se	construcción	meseta (tierra alta e igual)	APROBADA	Geografía	L_IT	
+taro-suna-gune	taro-suna-gune	construcción	cabo (fin de la tierra en el agua)	APROBADA	Geografía	L_IT	
+gora-doma-loka	gora-doma-loka	construcción	ecuador (línea del centro del mundo)	APROBADA	Geografía	L_IT	
+gora-gune	gora-gune	construcción	polo (extremo del mundo)	APROBADA	Geografía	L_IT	
+suna-pado-kore	suna-pado-kore	construcción	manantial (origen del agua)	APROBADA	Geografía	L_IT	
+suna-mude-kore	suna-mude-kore	construcción	pantano (lugar lleno de agua)	APROBADA	Geografía	L_IT	
+lu-bade-saro	lu-bade-saro	construcción	colonia (comunidad con autoridad lejana)	APROBADA	Historia	L_IT	
+rena-se-beka	rena-se-beka	construcción	tratado (escritura del acuerdo)	APROBADA	Historia	L_IT	
+kore-delo-faro	kore-delo-faro	construcción	conquista (tomar un lugar con fuerza)	APROBADA	Historia	L_IT	
+tame-luma-kera	tame-luma-kera	construcción	descubrimiento (encontrar lo nuevo)	APROBADA	Historia	L_IT	
+tame-kema-dare	tame-kema-dare	construcción	invención (hacer un objeto nuevo)	APROBADA	Historia	L_IT	
+saro-lare-pa	saro-lare-pa	construcción	civilización (comunidad de más saber)	APROBADA	Historia	L_IT	
+bade-pa-nara	bade-pa-nara	construcción	emperador (persona de más autoridad)	APROBADA	Historia	L_IT	
+bade-mela	bade-mela	construcción	dinastía (familia de la autoridad)	APROBADA	Historia	L_IT	
+gule-tera	gule-tera	construcción	antigüedad (tiempo viejo)	APROBADA	Historia	L_IT	
+kuma-bosa-gule	kuma-bosa-gule	construcción	ruina (casa rota y vieja)	APROBADA	Historia	L_IT	
+taro-delo	taro-delo	construcción	erosión (tierra que se lleva)	APROBADA	Ciencias de la tierra	L_IT	
+taro-gu-dure	taro-gu-dure	construcción	sedimento (tierra que dura abajo)	APROBADA	Ciencias de la tierra	L_IT	
+gule-suma-taro	gule-suma-taro	construcción	fósil (vida vieja en la tierra)	APROBADA	Ciencias de la tierra	L_IT	
+mune-suna-kelo	mune-suna-kelo	construcción	marea (ciclo del agua de la luna)	APROBADA	Ciencias de la tierra	L_IT	
+sura-faro-kelo	sura-faro-kelo	construcción	huracán (aire fuerte en círculo)	APROBADA	Ciencias de la tierra	L_IT	
+bora-sule-feke	bora-sule-feke	construcción	anestesia (herramienta que duerme el cuerpo)	APROBADA	Medicina	L_IT	
+bora-bosa-sena	bora-bosa-sena	construcción	cicatriz (signo de la herida)	APROBADA	Medicina	L_IT	
+sado-feke-luda	sado-feke-luda	construcción	jarabe (medicina líquida)	APROBADA	Medicina	L_IT	
+bora-salo-remu	bora-salo-remu	construcción	radiografía (imagen del cuerpo con luz)	APROBADA	Medicina	L_IT	
+sado-bosa-saro	sado-bosa-saro	construcción	epidemia (enfermedad de la comunidad)	APROBADA	Medicina	L_IT	
+sado-bosa-duma	sado-bosa-duma	construcción	contagio (enfermedad que se mueve)	APROBADA	Medicina	L_IT	
+bora-gase-dare	bora-gase-dare	construcción	higiene (hacer limpio el cuerpo)	APROBADA	Medicina	L_IT	
+fame-sado	fame-sado	construcción	nutrición (comida de salud)	APROBADA	Medicina	L_IT	
+sado-gume	sado-gume	construcción	vitamina (materia de salud)	APROBADA	Medicina	L_IT	
+nara-remu	nara-remu	construcción	retrato (imagen de persona)	APROBADA	Arte	L_IT	
+lena-sone-seta	lena-sone-seta	construcción	acorde (conjunto de sonidos agradables)	APROBADA	Arte	L_IT	
+kume-bado-pa	kume-bado-pa	construcción	inflación (más valor del comercio)	APROBADA	Sociedad y economía	L_IT	
+foma-kuma	foma-kuma	construcción	tribunal (casa de la ley)	APROBADA	Sociedad y economía	L_IT	
+rena-kare	rena-kare	construcción	lógica (pensar correcto)	APROBADA	Filosofía y mente	L_IT	
+nume-faro	nume-faro	construcción	voluntad (deseo con fuerza)	APROBADA	Filosofía y mente	L_IT	
+lena-duma-nara	lena-duma-nara	construcción	jugador (persona del juego)	APROBADA	Deporte	L_IT	
+faro-lena	faro-lena	construcción	competir / competición (juego de fuerza)	APROBADA	Deporte	L_IT	
+faro-lena-seta	faro-lena-seta	construcción	torneo / campeonato (conjunto de competiciones)	APROBADA	Deporte	L_IT	
+faro-lena-kore	faro-lena-kore	construcción	estadio (lugar de la competición)	APROBADA	Deporte	L_IT	
+bora-tase	bora-tase	construcción	entrenar / entrenamiento (aprender con el cuerpo)	APROBADA	Deporte	L_IT	
+lurufa-sena	lurufa-sena	construcción	medalla (signo de la victoria)	APROBADA	Deporte	L_IT	
+lurufa-no	lurufa-no	construcción	derrota (sin victoria)	APROBADA	Deporte	L_IT	
+lurufa-se	lurufa-se	construcción	empate / empatar (victoria igual)	APROBADA	Deporte	L_IT	
+ruma-delo-nara	ruma-delo-nara	construcción	cazador (persona que caza)	APROBADA	Caza y pesca	L_IT	
+ruma-delo-feke	ruma-delo-feke	construcción	trampa (herramienta de caza)	APROBADA	Caza y pesca	L_IT	
+ruma-suna-delo	ruma-suna-delo	construcción	pescar (cazar pez)	APROBADA	Caza y pesca	L_IT	
+kalu-sena	kalu-sena	construcción	rastro (signo del pie)	APROBADA	Caza y pesca	L_IT	
+ruma-seta	ruma-seta	construcción	manada (conjunto de animales)	APROBADA	Caza y pesca	L_IT	
+paku-luma	paku-luma	construcción	acechar (mirar con atención)	APROBADA	Caza y pesca	L_IT	
+fadu-kuma	fadu-kuma	construcción	refugio (casa de seguridad)	APROBADA	Caza y pesca	L_IT	
+naro-bade	naro-bade	construcción	capitán / jefe de grupo (autoridad del grupo)	APROBADA	Guerra	L_IT	
+reme-no-nara	reme-no-nara	construcción	enemigo (persona sin amistad)	APROBADA	Guerra	L_IT	
+reme-naro	reme-naro	construcción	aliado (amistad de grupos)	APROBADA	Guerra	L_IT	
+bora-fadu-lobe	bora-fadu-lobe	construcción	armadura (cubierta de seguridad del cuerpo)	APROBADA	Guerra	L_IT	
+fadu-kuma-pa	fadu-kuma-pa	construcción	fortaleza (gran casa de seguridad)	APROBADA	Guerra	L_IT	
+fadu-kado	fadu-kado	construcción	muralla / muro (borde de seguridad)	APROBADA	Guerra	L_IT	
+faro-tada-pado	faro-tada-pado	construcción	atacar (empezar la pelea)	APROBADA	Guerra	L_IT	
+naro-malo-tera	naro-malo-tera	construcción	tregua (tiempo de calma entre grupos)	APROBADA	Guerra	L_IT	
+lurufa-pema	lurufa-pema	construcción	rendirse (dar la victoria)	APROBADA	Guerra	L_IT	
+saku-nara	saku-nara	construcción	cobarde (persona de miedo)	APROBADA	Guerra	L_IT	
+saku-no	saku-no	construcción	valiente (sin miedo)	APROBADA	Guerra	L_IT	
+sura-sone-pa	sura-sone-pa	construcción	trompeta (flauta grande)	APROBADA	Guerra	L_IT	
+pu-reka	pu-reka	construcción	profecía (decir del futuro)	APROBADA	Mitología y ritual	L_IT	
+pu-reka-nara	pu-reka-nara	construcción	oráculo / profeta (persona de la profecía)	APROBADA	Mitología y ritual	L_IT	
+pase-pema	pase-pema	construcción	sacrificio (dar lo que se tiene)	APROBADA	Mitología y ritual	L_IT	
+noke-pema-tabe	noke-pema-tabe	construcción	altar (superficie de la ofrenda)	APROBADA	Mitología y ritual	L_IT	
+fonu-dare	fonu-dare	construcción	ritual (hacer sagrado)	APROBADA	Mitología y ritual	L_IT	
+fonu-lena-reka	fonu-lena-reka	construcción	bendición / bendecir (decir agradable sagrado)	APROBADA	Mitología y ritual	L_IT	
+bosa-reka	bosa-reka	construcción	maldición / maldecir (decir rotura)	APROBADA	Mitología y ritual	L_IT	
+tare-pelo-reka	tare-pelo-reka	construcción	juramento / jurar (promesa verdadera)	APROBADA	Mitología y ritual	L_IT	
+fonu-sabe-sone	fonu-sabe-sone	construcción	himno (canto sagrado)	APROBADA	Mitología y ritual	L_IT	
+fonu-kema-reka	fonu-kema-reka	construcción	plegaria / rezar (decir al dios)	APROBADA	Mitología y ritual	L_IT	
+fonu-pubu	fonu-pubu	construcción	peregrinación (viaje sagrado)	APROBADA	Mitología y ritual	L_IT	
+suma-gune-fonu	suma-gune-fonu	construcción	funeral (ritual de la muerte)	APROBADA	Mitología y ritual	L_IT	
+gule-pade	gule-pade	construcción	ancestro / antepasado (progenitor viejo)	APROBADA	Mitología y ritual	L_IT	
+reme-gura	reme-gura	construcción	bienvenida (recibir amistad)	APROBADA	Expresiones	L_IT	
+lena-nobe-reka	lena-nobe-reka	construcción	brindis (decir agradable con bebida)	APROBADA	Expresiones	L_IT	
+doma-bosa-reka	doma-bosa-reka	construcción	pésame (decir tristeza)	APROBADA	Expresiones	L_IT	
+gule-reka	gule-reka	construcción	refrán (decir viejo)	APROBADA	Expresiones	L_IT	
+gusha-rela	gusha-rela	construcción	matrimonio / casarse (unión de pareja)	APROBADA	Vida social	L_IT	
+lore-kera-nume	lore-kera-nume	construcción	cortejar (buscar afecto)	APROBADA	Vida social	L_IT	
+lore-pado	lore-pado	construcción	enamorarse (comienzo del afecto)	APROBADA	Vida social	L_IT	
+nume-pase	nume-pase	construcción	envidia (deseo de lo que otro tiene)	APROBADA	Vida social	L_IT	
+gusha-rela-gune	gusha-rela-gune	construcción	divorcio / separarse (fin de la unión de pareja)	APROBADA	Vida social	L_IT	
+gusha-suma-gune	gusha-suma-gune	construcción	viudo/a (pareja que murió)	APROBADA	Vida social	L_IT	
+rela-dure	rela-dure	construcción	fidelidad (unión que dura)	APROBADA	Vida social	L_IT	
+nofo-tera	nofo-tera	construcción	infancia (tiempo del niño)	APROBADA	Vida social	L_IT	
+nara-tame-tera	nara-tame-tera	construcción	juventud (tiempo de la persona nueva)	APROBADA	Vida social	L_IT	
+gule-nara-tera	gule-nara-tera	construcción	vejez (tiempo de la persona vieja)	APROBADA	Vida social	L_IT	
+pade-pase-no	pade-pase-no	construcción	huérfano/a (perder al progenitor)	APROBADA	Vida social	L_IT	
+naku-gura	naku-gura	construcción	adoptar (recibir hijo)	APROBADA	Vida social	L_IT	
+naku-kefe-lore	naku-kefe-lore	construcción	crianza / criar (cuidar al hijo)	APROBADA	Vida social	L_IT	
+fada-pa	fada-pa	construcción	ira / rabia (enojo mayor)	APROBADA	Vida social	L_IT	
+dune-nuse	dune-nuse	construcción	aburrimiento (sentir vacío)	APROBADA	Vida social	L_IT	
+pu-dune-saku	pu-dune-saku	construcción	ansiedad (miedo del futuro)	APROBADA	Vida social	L_IT	
+lare-nume	lare-nume	construcción	curiosidad (deseo de saber)	APROBADA	Vida social	L_IT	
+gura-lena-dune	gura-lena-dune	construcción	gratitud (sentir gracias)	APROBADA	Vida social	L_IT	
+pelo-bosa-dune	pelo-bosa-dune	construcción	culpa (sentir el deber roto)	APROBADA	Vida social	L_IT	
+tare-no-lena	tare-no-lena	construcción	broma / chiste (falso agradable)	APROBADA	Vida social	L_IT	
+bosa-sabe	bosa-sabe	construcción	burla (risa que rompe)	APROBADA	Vida social	L_IT	
+sabe-lena-pa	sabe-lena-pa	construcción	carcajada (risa mayor)	APROBADA	Vida social	L_IT	
+du-reka-fada	du-reka-fada	construcción	discutir / discusión (conversación enojada)	APROBADA	Vida social	L_IT	
+reka-fadu-no	reka-fadu-no	construcción	rumor / chisme (comunicación sin seguridad)	APROBADA	Vida social	L_IT	
+fada-reka	fada-reka	construcción	insulto (decir con enojo)	APROBADA	Vida social	L_IT	
+lafe-pa-reka	lafe-pa-reka	construcción	elogio / elogiar (decir gran valor)	APROBADA	Vida social	L_IT	
+bosa-rude-reka	bosa-rude-reka	construcción	disculparse / disculpa (decir el perdón)	APROBADA	Vida social	L_IT	
+daro-gune	daro-gune	construcción	jubilación / jubilarse (fin del trabajo)	APROBADA	Trabajo	L_IT	
+naro-daro-no	naro-daro-no	construcción	huelga (grupo sin trabajo)	APROBADA	Trabajo	L_IT	
+daro-mena-beka	daro-mena-beka	construcción	currículum (escritura de la memoria del trabajo)	APROBADA	Trabajo	L_IT	
+go-duma	go-duma	construcción	ascenso / ascender (movimiento hacia arriba)	APROBADA	Trabajo	L_IT	
+daro-ba	daro-ba	construcción	despido / despedir (sacar del trabajo)	APROBADA	Trabajo	L_IT	
+fusu-sule-po	fusu-sule-po	construcción	siesta (sueño menor del día)	APROBADA	Vida diaria	L_IT	
+kuma-nara	kuma-nara	construcción	anfitrión (persona de la casa)	APROBADA	Vida diaria	L_IT	
