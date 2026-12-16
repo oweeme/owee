@@ -1924,3 +1924,7 @@ Tres textos nuevos de estilo épico-poético con la filosofía de Owee: 12.9 «F
 ## §140. Lote 44: mensajes, hardware y aplicaciones, 2026-12-15
 
 14 compuestos nuevos (VERIFICADAS): nado-tare-no no disponible, fena-kade aplicar, kelo-pode-dare reintentar, pado-telo-moke requiere reiniciar, kera-seta-nuse sin resultados, meka-nado puerto/conector, remu-fedo-kema tarjeta gráfica, sone-fedo-kema tarjeta de sonido, enu-pado-kore fuente de poder, fedo-kema-lodu lector de tarjetas, doke-gura-meka / doke-pema-meka dispositivo de entrada/salida, sade... (calendario ya existía como fusu-seta), remu-telo-mado editor de fotos. Once propuestas ya existían con otra forma (escáner, proyector, enchufe, sensor, circuito, huella, calendario, contactos, linterna, videollamada, alarma) y se descartaron. Informática 50 % → 51 %.
+
+## §141. Guía de frases de interfaz, 2026-12-15
+
+Nueva guía `08_Integracion/Guia_Frases_Interfaz.md` y datos `08_Integracion/datos/ui_frases.tsv` (99 mensajes y botones en Owee: confirmaciones, errores, estados, avisos, ajustes, cuenta, mensajes, sistema, tiempo, cortesía), con reglas de armado (SOV, `no` tras el verbo, `ka` al final, una sola marca `pe`/`te`/`pu`, `gune-pe` = hecho). Validador `08_Integracion/herramientas/validar_frases.py` (añadido a `verificar_todo.py`): toda palabra existe completa en el léxico; sin compuestos inventados. Las frases usan solo palabras ya aprobadas o de los lotes 41-44.

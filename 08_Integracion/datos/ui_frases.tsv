@@ -1,0 +1,100 @@
+es	owee	categoria	nota
+Aceptar	dese-gura	botón	
+Cancelar	dese-no	botón	
+Sí	tare	botón	
+No	no	botón	
+Guardar	mena-fena	botón	
+Abrir	bure	botón	
+Cerrar	kose	botón	
+Aplicar	fena-kade	botón	
+Siguiente	pu-nado	botón	
+Anterior	pe	botón	
+Finalizar	gune-dare	botón	
+Omitir	paku-no	botón	
+Reintentar	kelo-pode-dare	botón	
+Continuar	pu-duma	botón	
+Rechazar	gura-no	botón	
+Confirmar	tare-dare	botón	
+Ayuda	galo	botón	
+Detalles	palo-doke	botón	
+Más información	pa doke	botón	
+Reiniciar ahora	te pado-telo	botón	
+Reiniciar más tarde	pu-tera pado-telo	botón	
+Copiar	dare-se	menú	
+Pegar	fena	menú	
+Cortar	delo-nuse	menú	
+Deshacer	pe-telo	menú	
+Rehacer	pu-telo	menú	
+Seleccionar todo	kema-fese	menú	
+Buscar	kera-nume	menú	
+Nuevo archivo	doke-kopa tame	menú	
+Nueva carpeta	kopa tame	menú	
+Abrir archivo	doke-kopa bure	menú	
+Guardar como	mena-fena sena-nara tame	menú	
+Imprimir	beka-dare	menú	
+Compartir	saro-pema	menú	
+Enviar	pema	menú	
+Eliminar	nuse-dare	menú	
+Vaciar la papelera	dabo-kopa nuse-dare	menú	
+Salir	gune	menú	
+Iniciar sesión	nado-bure	cuenta	
+Cerrar sesión	nado-kose	cuenta	
+Cambiar contraseña	sena-fadu telo	cuenta	
+Contraseña incorrecta	sena-fadu kare-no	error	
+Acceso denegado	nado-kose	error	
+Cargando	pu-dure	estado	Barra de progreso
+Guardando	mena-fena te	estado	
+Descargando	gura te	estado	
+Actualizando	tame-telo te	estado	
+Guardado	mena-fena gune-pe	estado	
+Copiado	dare-se gune-pe	estado	
+Descarga completada	gura gune-pe	estado	
+Instalación completada	mado-foma-fena gune-pe	estado	
+Operación completada	dare gune-pe	estado	
+Operación fallida	dare kare-no	error	
+No se pudo guardar	mena-fena pe pode-no	error	
+No se pudo abrir el archivo	doke-kopa bure pe pode-no	error	
+Archivo no encontrado	doke-kopa luma-kera no	error	
+El archivo ya existe	doke-kopa te mora	aviso	
+¿Reemplazar el archivo?	doke-kopa kume-dare ka	pregunta	
+¿Eliminar este archivo?	doke-kopa le nuse-dare ka	pregunta	
+¿Quiere confirmar?	tu tare-dare nume ka	pregunta	
+¿Quiere continuar?	tu pu-duma nume ka	pregunta	
+Se perderán los datos	doke pu pase-no	aviso	
+Esta acción no se puede deshacer	dare pe-telo pode-no	aviso	
+Espera un momento	mota pu-dure	aviso	
+Sin resultados	kera-seta-nuse	aviso	
+Error desconocido	kare-no lare-no	error	
+Se produjo un error	kare-no pe mora	error	
+Inténtalo de nuevo	kelo-pode-dare	error	
+Sin conexión	rela mora no	estado	
+Conectado	rela mora	estado	
+Red inalámbrica	rela-sura	ajustes	
+Almacenamiento lleno	mena-kopa mude	aviso	
+Batería baja	enu-kopa po	aviso	
+Batería cargada	enu-kopa mude	estado	
+Conecte el cargador	enu-pema-feke rela-dare	aviso	
+Actualización disponible	tame-telo nado-tare	aviso	
+Requiere reiniciar	pado-telo-moke	aviso	
+¿Permitir el acceso a la cámara?	datuma nado-pode ka	pregunta	
+Permitir	nado-pode	botón	
+Denegar	nado-kose	botón	
+No molestar	dema-no-mode	ajustes	
+Tienes un mensaje nuevo	tu reka-sena tame gura	aviso	
+Mensaje enviado	reka-sena pema gune-pe	estado	
+No se pudo enviar el mensaje	reka-sena pema pe pode-no	error	
+Llamada perdida	shuse-pase-no	aviso	
+Llamada entrante	shuse-duma-bo	aviso	
+Copia de seguridad	dare-se-fadu	ajustes	
+Restaurar	doke-rude	ajustes	
+Apagar	meka-gune	sistema	
+Reiniciar	pado-telo	sistema	
+Suspender	meka-sule	sistema	
+Bloquear pantalla	loke-tabe fadu-kose	sistema	
+Pantalla completa	loke-tabe fese	sistema	
+Hoy	te-fusu	tiempo	
+Ayer	pe-fusu	tiempo	
+Mañana	pu-fusu	tiempo	
+Gracias	gura-lena	cortesía	
+Bienvenida	reme	cortesía	
+Perdón	bosa-rude	cortesía	
