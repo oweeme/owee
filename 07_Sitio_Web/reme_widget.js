@@ -3,7 +3,7 @@
 (function () {
   if (window.__reme) return; window.__reme = 1;
   var IND = null, DIC = null, cargando = null;
-  var SUG = ["¿Cómo empiezo a aprender Owee?", "¿Cómo se dice «gracias»?", "¿Cómo se forman los compuestos?", "¿Cómo se hacen las preguntas?", "¿Quién son los dioses del mundo de Owee?", "¿Cómo escribo en glifos?"];
+  var SUG = ["¿Cómo empiezo a aprender Owee?", "¿Cómo se dice «gracias»?", "¿Cómo se forman los compuestos?", "¿Cómo se hacen las preguntas?", "¿Quiénes son los dioses del mundo de Owee?", "¿Cómo escribo en glifos?"];
   var STOP = "de la el los las un una unos unas y o en a al del por para con sin que se su sus es son esta este esto estos estas como cual cuales quien quienes donde cuando mi tu me te lo le les ya muy mas pero si no hay ser fue ha han he hacer hace puedo puede puedes quiero quieres dime sobre cosas cosa algo todo toda todos todas owee".split(" ");
   function norm(s) { return (s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, ""); }
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
@@ -21,13 +21,20 @@
     ".rm-w{display:flex;gap:10px;align-items:center;margin:6px 0;padding:6px 8px;border-radius:8px;background:var(--elev,#fffdf7)}.rm-w .o{font-size:1.5rem}.rm-w b{display:block}.rm-w small{color:var(--ink2,#5f5a55)}" +
     "#reme-s{display:flex;flex-wrap:wrap;gap:6px;padding:0 14px 8px}#reme-s button{border:1px solid var(--rule,#d6cfbb);background:var(--elev,#fffdf7);color:inherit;border-radius:99px;padding:5px 11px;font:inherit;font-size:.84rem;cursor:pointer}" +
     "#reme-f{display:flex;gap:8px;padding:10px 12px;border-top:1px solid var(--rule,#d6cfbb)}#reme-f input{flex:1;padding:9px 11px;border:1px solid var(--rule,#d6cfbb);border-radius:10px;background:var(--elev,#fffdf7);color:inherit;font:inherit}#reme-f button{border:0;border-radius:10px;background:var(--accent,#3d7a49);color:var(--accent-ink,#fff);padding:0 14px;font-weight:700;cursor:pointer}" +
+    "#reme-t{display:flex;border-bottom:1px solid var(--rule,#d6cfbb)}#reme-t button{flex:1;padding:9px;border:0;background:none;color:inherit;font:600 .9rem Inter,system-ui,sans-serif;cursor:pointer;border-bottom:2px solid transparent}#reme-t button[aria-selected=true]{border-bottom-color:var(--accent,#3d7a49);color:var(--accent,#3d7a49)}" +
+    "#reme-nt{display:none;flex:1;flex-direction:column;gap:8px;padding:10px 12px;overflow:auto}#reme-nt.on{display:flex}#reme-nt select,#reme-nt textarea{width:100%;padding:8px;border:1px solid var(--rule,#d6cfbb);border-radius:10px;background:var(--elev,#fffdf7);color:inherit;font:inherit}#reme-nt textarea{flex:1;min-height:110px;resize:vertical}#reme-nt .nb{display:flex;gap:6px;flex-wrap:wrap}#reme-nt .nb button{border:1px solid var(--rule,#d6cfbb);background:var(--elev,#fffdf7);color:inherit;border-radius:8px;padding:5px 10px;font:inherit;font-size:.85rem;cursor:pointer}#reme-nt .nb button[aria-pressed=true]{background:var(--accent,#3d7a49);color:var(--accent-ink,#fff);border-color:transparent}#reme-nt .pv{border:1px dashed var(--rule,#d6cfbb);border-radius:10px;padding:8px 10px;min-height:48px;white-space:pre-wrap;word-break:break-word}#reme-nt .pv.o{font-size:1.35rem;line-height:1.5}#reme-nt small{color:var(--ink2,#5f5a55)}" +
     "#reme-n{padding:4px 14px 8px;color:var(--ink2,#5f5a55);font-size:.74rem}@media print{#reme-b,#reme-p{display:none!important}}";
   var st = el("style", "", css); document.head.appendChild(st);
 
   var base = (function () { var s = document.currentScript || document.querySelector('script[src*="reme_widget"]'); return s ? s.src.replace(/reme_widget\.js.*$/, "") : "assets/"; })();
   var btn = el("button", "", "<span aria-hidden='true'>💬</span> Pregunta a Reme"); btn.id = "reme-b"; btn.type = "button"; btn.setAttribute("aria-label", "Abrir a Reme, el asistente de Owee");
   var pan = el("div", ""); pan.id = "reme-p"; pan.setAttribute("role", "dialog"); pan.setAttribute("aria-label", "Reme, asistente de Owee");
-  pan.innerHTML = "<div id='reme-h'><span>💬 Reme · asistente de Owee</span><button type='button' id='reme-x' aria-label='Cerrar'>×</button></div><div id='reme-m' aria-live='polite'></div><div id='reme-s'></div><div id='reme-n'>Responde con lo que hay en este sitio. No usa IA ni envía tus preguntas a ningún lado.</div><form id='reme-f'><input id='reme-q' type='text' placeholder='Pregúntale a Reme…' autocomplete='off' aria-label='Tu pregunta'><button type='submit'>Enviar</button></form>";
+  pan.innerHTML = "<div id='reme-h'><span>💬 Reme · asistente de Owee</span><button type='button' id='reme-x' aria-label='Cerrar'>×</button></div>" +
+    "<div id='reme-t' role='tablist'><button type='button' role='tab' id='tab-r' aria-selected='true'>Reme</button><button type='button' role='tab' id='tab-n' aria-selected='false'>Mis notas</button></div>" +
+    "<div id='reme-nt'><div class='nb'><select id='nt-sel' aria-label='Elegir nota'></select></div>" +
+    "<div class='nb'><button type='button' id='nt-new'>Nueva</button><button type='button' id='nt-del'>Borrar</button><button type='button' id='nt-dl'>Descargar</button><button type='button' id='nt-ro' aria-pressed='true'>Romano</button><button type='button' id='nt-gl' aria-pressed='false'>Glifos</button></div>" +
+    "<textarea id='nt-txt' placeholder='Escribe tu nota en romano (o con el teclado de glifos)…' aria-label='Nota'></textarea><small id='nt-lab'>Así se ve en glifos:</small><div class='pv o' id='nt-pv'></div><small>Se guardan solo en este navegador, siempre en romano.</small></div>" +
+    "<div id='reme-m' aria-live='polite'></div><div id='reme-s'></div><div id='reme-n'>Responde con lo que hay en este sitio. No usa IA ni envía tus preguntas a ningún lado.</div><form id='reme-f'><input id='reme-q' type='text' placeholder='Pregúntale a Reme…' autocomplete='off' aria-label='Tu pregunta'><button type='submit'>Enviar</button></form>";
   document.body.appendChild(btn); document.body.appendChild(pan);
   var M = pan.querySelector("#reme-m"), S = pan.querySelector("#reme-s"), Q = pan.querySelector("#reme-q");
 
@@ -122,4 +129,44 @@
     cargar().then(function () { if (!IND) return say("rm-r", "No pude cargar el contenido del sitio. Recarga la página."); responder(q); });
   }
   pan.querySelector("#reme-f").addEventListener("submit", function (e) { e.preventDefault(); preguntar(Q.value); });
+
+  // ---- Mis notas: se escriben en romano o en glifos; se guardan siempre en romano, solo en este navegador
+  var NT = pan.querySelector("#reme-nt"), SEL = pan.querySelector("#nt-sel"), TXT = pan.querySelector("#nt-txt"), PV = pan.querySelector("#nt-pv"), LAB = pan.querySelector("#nt-lab");
+  var BR = pan.querySelector("#nt-ro"), BG = pan.querySelector("#nt-gl"), modo = "ro", notas = [], actual = 0;
+  function leer() { try { notas = JSON.parse(localStorage.getItem("reme-notas") || "[]"); } catch (e) { notas = []; } if (!notas.length) notas = [{ t: "", f: Date.now() }]; }
+  function guardar() { try { localStorage.setItem("reme-notas", JSON.stringify(notas)); } catch (e) {} }
+  function aRomano(v) { return modo === "gl" && window.Owee && Owee.toRoman ? Owee.toRoman(v) : v; }
+  function aVista(romano) { return modo === "gl" && window.Owee && Owee.toScript ? Owee.toScript(romano, { digits: true }) : romano; }
+  function titulo(n, i) { var l = (n.t || "").split("\n")[0].trim(); return (i + 1) + ". " + (l ? l.slice(0, 32) : "(nota vacía)"); }
+  function pintaLista() { SEL.innerHTML = ""; notas.forEach(function (n, i) { var o = el("option", "", ""); o.value = i; o.textContent = titulo(n, i); SEL.appendChild(o); }); SEL.value = actual; }
+  function pintaNota() {
+    TXT.value = aVista(notas[actual].t);
+    TXT.className = modo === "gl" ? "o" : "";
+    TXT.style.fontSize = modo === "gl" ? "1.3rem" : "";
+    pintaPrevia();
+  }
+  function pintaPrevia() {
+    var r = notas[actual].t;
+    if (modo === "ro") { PV.className = "pv o"; PV.textContent = window.Owee && Owee.toScript ? Owee.toScript(r, { digits: true }) : r; LAB.textContent = "Así se ve en glifos:"; }
+    else { PV.className = "pv"; PV.textContent = r; LAB.textContent = "En romano (así se guarda):"; }
+  }
+  function modoNotas(m) { modo = m; BR.setAttribute("aria-pressed", m === "ro"); BG.setAttribute("aria-pressed", m === "gl"); pintaNota(); }
+  TXT.addEventListener("input", function () { notas[actual].t = aRomano(TXT.value); notas[actual].f = Date.now(); guardar(); pintaPrevia(); var o = SEL.options[actual]; if (o) o.textContent = titulo(notas[actual], actual); });
+  SEL.addEventListener("change", function () { actual = +SEL.value; pintaNota(); });
+  BR.addEventListener("click", function () { modoNotas("ro"); }); BG.addEventListener("click", function () { modoNotas("gl"); });
+  pan.querySelector("#nt-new").addEventListener("click", function () { notas.push({ t: "", f: Date.now() }); actual = notas.length - 1; guardar(); pintaLista(); pintaNota(); TXT.focus(); });
+  pan.querySelector("#nt-del").addEventListener("click", function () { if (notas[actual].t && !confirm("¿Borrar esta nota?")) return; notas.splice(actual, 1); if (!notas.length) notas = [{ t: "", f: Date.now() }]; actual = Math.max(0, actual - 1); guardar(); pintaLista(); pintaNota(); });
+  pan.querySelector("#nt-dl").addEventListener("click", function () {
+    var a = el("a"); a.href = URL.createObjectURL(new Blob([notas[actual].t], { type: "text/plain;charset=utf-8" })); a.download = "nota-owee-" + (actual + 1) + ".txt"; document.body.appendChild(a); a.click(); a.remove();
+  });
+  var TR = pan.querySelector("#tab-r"), TN = pan.querySelector("#tab-n");
+  function pestana(n) {
+    var enNotas = n === "n";
+    TR.setAttribute("aria-selected", !enNotas); TN.setAttribute("aria-selected", enNotas);
+    NT.classList.toggle("on", enNotas);
+    ["#reme-m", "#reme-s", "#reme-n", "#reme-f"].forEach(function (q) { pan.querySelector(q).style.display = enNotas ? "none" : ""; });
+    if (enNotas) { leer(); actual = Math.min(actual, notas.length - 1); pintaLista(); pintaNota(); TXT.focus(); } else Q.focus();
+  }
+  TR.addEventListener("click", function () { pestana("r"); }); TN.addEventListener("click", function () { pestana("n"); });
+  leer();
 })();
