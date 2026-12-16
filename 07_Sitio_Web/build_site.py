@@ -604,7 +604,7 @@ def page(fname, title, body, active=None, extra_head="", body_attrs="", chrome=T
 <link rel="icon" href="pad/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/owee.css"><style>{CSS}</style>{extra_head}</head>
 <body {body_attrs}>{top}<main>{ui_wrap(body)}</main>{ui_wrap(foot)}
-<script src="assets/owee.js"></script><script src="assets/audio.js"></script><script>{JS_COMMON}</script>{extra_js}</body></html>"""
+<script src="assets/owee.js"></script><script src="assets/audio.js"></script><script>{JS_COMMON}</script>{extra_js}{'<script src="assets/reme_widget.js" defer></script>' if chrome else ''}</body></html>"""
     if PUBLICO:
         doc = re.sub(r'<a [^>]*href=["\'](?:%s)(?:#[^"\']*)?["\'][^>]*>(.*?)</a>' % "|".join(re.escape(x) for x in INTERNAS), r"\1", doc, flags=re.S)
     (OUT / fname).write_text(doc, encoding="utf8")
@@ -1244,6 +1244,49 @@ def build_reme():
 <script>window.REME_DATA={data};</script>"""
     page("reme.html", "Reme, guía de estudio", body, "reme.html", extra_js='<script src="assets/reme.js"></script>')
 
+def build_reme_indice():
+    """Indice de busqueda de Reme (asistente flotante): trozos de texto de las paginas publicas, para responder sin IA."""
+    from html.parser import HTMLParser
+    shutil.copy2(Path(__file__).resolve().parent / "reme_widget.js", OUT / "assets/reme_widget.js")
+    PUA = re.compile("[\ue000-\uf8ff]")
+    class P(HTMLParser):
+        def __init__(self):
+            super().__init__(); self.skip = 0; self.cur = None; self.chunks = []; self.title = ""; self.h = ""; self.id = ""; self.buf = []; self.in_h = False; self.hb = []
+        def flush(self):
+            t = " ".join(" ".join(self.buf).split())
+            if len(t) > 40: self.chunks.append((self.id, self.h, t[:700]))
+            self.buf = []
+        def handle_starttag(self, tag, at):
+            a = dict(at)
+            if tag in ("script", "style", "nav", "header", "footer", "svg", "audio", "button", "details") and not (tag == "details" and "dd" not in a.get("class", "")):
+                self.skip += 1; self.stack_tags = getattr(self, "stack_tags", []) + [tag]
+            if tag in ("h1", "h2", "h3"):
+                self.flush(); self.in_h = True; self.hb = []; self.id = a.get("id", "")
+            if tag in ("p", "li", "tr", "div", "br"): self.buf.append(" ")
+        def handle_endtag(self, tag):
+            if tag in ("script", "style", "nav", "header", "footer", "svg", "audio", "button", "details") and self.skip and getattr(self, "stack_tags", []) and self.stack_tags[-1] == tag:
+                self.skip -= 1; self.stack_tags.pop()
+            if tag in ("h1", "h2", "h3") and self.in_h:
+                self.in_h = False; self.h = " ".join(" ".join(self.hb).split())
+                if tag == "h1" and not self.title: self.title = self.h
+        def handle_data(self, d):
+            if self.skip: return
+            d = PUA.sub("", d)
+            if self.in_h: self.hb.append(d)
+            else: self.buf.append(d)
+    paginas, total = [], 0
+    for f in sorted(OUT.glob("*.html")):
+        if f.name in INTERNAS or "imprimir" in f.name or f.name in ("diccionario.html", "certificado.html", "certificados.html", "revision.html", "revision-palabras.html", "auditoria.html"): continue
+        pr = P(); pr.feed(f.read_text(encoding="utf8")); pr.flush()
+        titulo = pr.title or f.stem
+        vistos = set()
+        for i, h, t in pr.chunks:
+            k = (h, t[:80])
+            if k in vistos: continue
+            vistos.add(k); paginas.append({"u": f.name + ("#" + i if i else ""), "p": titulo, "h": h, "x": t})
+    (OUT / "assets" / "reme_indice.json").write_text(json.dumps({"c": paginas}, ensure_ascii=False, separators=(",", ":")), encoding="utf8")
+    print(f"Reme: {len(paginas)} trozos indexados")
+
 def build_crear():
     """Crear palabras: el usuario prueba una palabra nueva con las reglas del idioma y obtiene la propuesta lista para enviar."""
     shutil.copy2(Path(__file__).resolve().parent / "crear.js", OUT / "assets/crear.js")
@@ -1466,6 +1509,7 @@ def main():
                 shutil.copy2(hum / f, OUT / "audio" / ("h_" + f)); idx[t.lower()] = "h_" + f
     (OUT / "assets/audio.js").write_text("window.OWEE_AUDIO=" + json.dumps(idx, ensure_ascii=False) + ";", encoding="utf8")
     (OUT / ".nojekyll").write_text("")
+    build_reme_indice()
     print(f"OK {OUT}: {len(LEX)} entradas, {len(poems)} textos poeticos, {npdf} PDFs, fuente literatura: {LIT.name}")
 
 if __name__ == "__main__":
