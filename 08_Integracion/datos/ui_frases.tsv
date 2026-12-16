@@ -8,7 +8,7 @@ Abrir	bure	botón
 Cerrar	kose	botón	
 Aplicar	fena-kade	botón	
 Siguiente	pu-nado	botón	
-Anterior	pe	botón	
+Anterior	pe-duma	botón	atrás / volver; `pe` solo es la marca de pasado
 Finalizar	gune-dare	botón	
 Omitir	paku-no	botón	
 Reintentar	kelo-pode-dare	botón	
@@ -36,24 +36,24 @@ Compartir	saro-pema	menú
 Enviar	pema	menú	
 Eliminar	nuse-dare	menú	
 Vaciar la papelera	dabo-kopa nuse-dare	menú	
-Salir	gune	menú	
+Salir	duma-ba	menú	salir (moverse hacia fuera)
 Iniciar sesión	nado-bure	cuenta	
 Cerrar sesión	nado-kose	cuenta	
 Cambiar contraseña	sena-fadu telo	cuenta	
 Contraseña incorrecta	sena-fadu kare-no	error	
 Acceso denegado	nado-kose	error	
-Cargando	pu-dure	estado	Barra de progreso
+Cargando	doke gura te	estado	recibir datos ahora; no confundir con esperar
 Guardando	mena-fena te	estado	
-Descargando	gura te	estado	
+Descargando	lu-doke-gura te	estado	recibir datos de lejos, ahora
 Actualizando	tame-telo te	estado	
 Guardado	mena-fena gune-pe	estado	
 Copiado	dare-se gune-pe	estado	
-Descarga completada	gura gune-pe	estado	
+Descarga completada	lu-doke-gura gune-pe	estado	
 Instalación completada	mado-foma-fena gune-pe	estado	
 Operación completada	dare gune-pe	estado	
 Operación fallida	dare kare-no	error	
-No se pudo guardar	mena-fena pe pode-no	error	
-No se pudo abrir el archivo	doke-kopa bure pe pode-no	error	
+No se pudo guardar	mena-fena pode no	error	guardar no es posible
+No se pudo abrir el archivo	doke-kopa bure pode no	error	
 Archivo no encontrado	doke-kopa luma-kera no	error	
 El archivo ya existe	doke-kopa te mora	aviso	
 ¿Reemplazar el archivo?	doke-kopa kume-dare ka	pregunta	
@@ -61,7 +61,7 @@ El archivo ya existe	doke-kopa te mora	aviso
 ¿Quiere confirmar?	tu tare-dare nume ka	pregunta	
 ¿Quiere continuar?	tu pu-duma nume ka	pregunta	
 Se perderán los datos	doke pu pase-no	aviso	
-Esta acción no se puede deshacer	dare pe-telo pode-no	aviso	
+Esta acción no se puede deshacer	pe-telo pode no	aviso	deshacer no es posible
 Espera un momento	mota pu-dure	aviso	
 Sin resultados	kera-seta-nuse	aviso	
 Error desconocido	kare-no lare-no	error	
@@ -71,7 +71,7 @@ Sin conexión	rela mora no	estado
 Conectado	rela mora	estado	
 Red inalámbrica	rela-sura	ajustes	
 Almacenamiento lleno	mena-kopa mude	aviso	
-Batería baja	enu-kopa po	aviso	
+Batería baja	enu po	aviso	menos energía
 Batería cargada	enu-kopa mude	estado	
 Conecte el cargador	enu-pema-feke rela-dare	aviso	
 Actualización disponible	tame-telo nado-tare	aviso	
@@ -82,7 +82,7 @@ Denegar	nado-kose	botón
 No molestar	dema-no-mode	ajustes	
 Tienes un mensaje nuevo	tu reka-sena tame gura	aviso	
 Mensaje enviado	reka-sena pema gune-pe	estado	
-No se pudo enviar el mensaje	reka-sena pema pe pode-no	error	
+No se pudo enviar el mensaje	reka-sena pema pode no	error	
 Llamada perdida	shuse-pase-no	aviso	
 Llamada entrante	shuse-duma-bo	aviso	
 Copia de seguridad	dare-se-fadu	ajustes	
@@ -96,5 +96,4 @@ Hoy	te-fusu	tiempo
 Ayer	pe-fusu	tiempo	
 Mañana	pu-fusu	tiempo	
 Gracias	gura-lena	cortesía	
-Bienvenida	reme	cortesía	
 Perdón	bosa-rude	cortesía	
