@@ -1110,7 +1110,7 @@ bora-faro-rela	bora-faro-rela	construcción	tendón (unión del músculo)	APROBA
 sabe-suna	sabe-suna	construcción	saliva (agua de la boca)	APROBADA	Cuerpo y sentidos	Cuerpo humano (lote 12)	
 loke-suna-gume	loke-suna-gume	construcción	lágrima (materia del llanto)	APROBADA	Cuerpo y sentidos	Cuerpo humano (lote 12)	
 reka-sone-dore	reka-sone-dore	construcción	voz (forma del sonido al hablar)	APROBADA	Cuerpo y sentidos	Cuerpo humano (lote 12)	
-doma-kelo	doma-kelo	construcción	latido (ciclo del corazón)	APROBADA	Cuerpo y sentidos	Cuerpo humano (lote 12)	
+doma-kelo	doma-kelo	construcción	latido / pulso (ciclo del corazón)	APROBADA	Cuerpo y sentidos	Cuerpo humano (lote 12)	
 suma-dure	suma-dure	construcción	edad (duración de la vida)	APROBADA	Cuerpo y sentidos	Cuerpo humano (lote 12)	
 bora-dabo-suna	bora-dabo-suna	construcción	orina (agua de desecho del cuerpo)	APROBADA	Cuerpo y sentidos	Cuerpo humano (lote 12)	
 bora-dabo-gume	bora-dabo-gume	construcción	excremento (materia de desecho del cuerpo)	APROBADA	Cuerpo y sentidos	Cuerpo humano (lote 12)	
@@ -1542,7 +1542,7 @@ doke-nara	doke-nara	construcción	periodista (persona de la información)	APROBA
 sado-gura	sado-gura	construcción	paciente (recibe salud)	APROBADA	Medicina	Estudio, profesiones y signos (lote 22)	
 bosa-sena	bosa-sena	construcción	síntoma (signo del daño)	APROBADA	Medicina	Estudio, profesiones y signos (lote 22)	
 bosa-lare	bosa-lare	construcción	diagnóstico (saber del daño)	APROBADA	Medicina	Estudio, profesiones y signos (lote 22)	
-sado-foma	sado-foma	construcción	tratamiento (regla de salud)	APROBADA	Medicina	Estudio, profesiones y signos (lote 22)	
+sado-foma	sado-foma	construcción	tratamiento / terapia (regla de salud)	APROBADA	Medicina	Estudio, profesiones y signos (lote 22)	
 bora-bure	bora-bure	construcción	cirugía / operación (abrir el cuerpo)	APROBADA	Medicina	Estudio, profesiones y signos (lote 22)	
 sado-goda	sado-goda	construcción	pastilla (medicina sólida)	APROBADA	Medicina	Estudio, profesiones y signos (lote 22)	
 sado-nado	sado-nado	construcción	inyección (acceso de la salud)	APROBADA	Medicina	Estudio, profesiones y signos (lote 22)	
@@ -2057,3 +2057,18 @@ taro-gu-dure	taro-gu-dure	construcción	sedimento (tierra que dura abajo)	VERIFI
 gule-suma-taro	gule-suma-taro	construcción	fósil (vida vieja en la tierra)	VERIFICADA	Ciencias de la tierra	L_IT	
 mune-suna-kelo	mune-suna-kelo	construcción	marea (ciclo del agua de la luna)	VERIFICADA	Ciencias de la tierra	L_IT	
 sura-faro-kelo	sura-faro-kelo	construcción	huracán (aire fuerte en círculo)	VERIFICADA	Ciencias de la tierra	L_IT	
+bora-sule-feke	bora-sule-feke	construcción	anestesia (herramienta que duerme el cuerpo)	VERIFICADA	Medicina	L_IT	
+bora-bosa-sena	bora-bosa-sena	construcción	cicatriz (signo de la herida)	VERIFICADA	Medicina	L_IT	
+sado-feke-luda	sado-feke-luda	construcción	jarabe (medicina líquida)	VERIFICADA	Medicina	L_IT	
+bora-salo-remu	bora-salo-remu	construcción	radiografía (imagen del cuerpo con luz)	VERIFICADA	Medicina	L_IT	
+sado-bosa-saro	sado-bosa-saro	construcción	epidemia (enfermedad de la comunidad)	VERIFICADA	Medicina	L_IT	
+sado-bosa-duma	sado-bosa-duma	construcción	contagio (enfermedad que se mueve)	VERIFICADA	Medicina	L_IT	
+bora-gase-dare	bora-gase-dare	construcción	higiene (hacer limpio el cuerpo)	VERIFICADA	Medicina	L_IT	
+fame-sado	fame-sado	construcción	nutrición (comida de salud)	VERIFICADA	Medicina	L_IT	
+sado-gume	sado-gume	construcción	vitamina (materia de salud)	VERIFICADA	Medicina	L_IT	
+nara-remu	nara-remu	construcción	retrato (imagen de persona)	VERIFICADA	Arte	L_IT	
+lena-sone-seta	lena-sone-seta	construcción	acorde (conjunto de sonidos agradables)	VERIFICADA	Arte	L_IT	
+kume-bado-pa	kume-bado-pa	construcción	inflación (más valor del comercio)	VERIFICADA	Sociedad y economía	L_IT	
+foma-kuma	foma-kuma	construcción	tribunal (casa de la ley)	VERIFICADA	Sociedad y economía	L_IT	
+rena-kare	rena-kare	construcción	lógica (pensar correcto)	VERIFICADA	Filosofía y mente	L_IT	
+nume-faro	nume-faro	construcción	voluntad (deseo con fuerza)	VERIFICADA	Filosofía y mente	L_IT	

@@ -673,7 +673,7 @@ COMPUESTOS += [
  ("sabe-suna","saliva (agua de la boca)",L12,"Cuerpo y sentidos"),
  ("loke-suna-gume","lágrima (materia del llanto)",L12,"Cuerpo y sentidos"),
  ("reka-sone-dore","voz (forma del sonido al hablar)",L12,"Cuerpo y sentidos"),
- ("doma-kelo","latido (ciclo del corazón)",L12,"Cuerpo y sentidos"),
+ ("doma-kelo","latido / pulso (ciclo del corazón)",L12,"Cuerpo y sentidos"),
  ("suma-dure","edad (duración de la vida)",L12,"Cuerpo y sentidos"),
  ("bora-dabo-suna","orina (agua de desecho del cuerpo)",L12,"Cuerpo y sentidos"),
  ("bora-dabo-gume","excremento (materia de desecho del cuerpo)",L12,"Cuerpo y sentidos"),
@@ -1417,7 +1417,7 @@ COMPUESTOS += [
  ("sado-gura","paciente (recibe salud)",L22,"Medicina"),
  ("bosa-sena","síntoma (signo del daño)",L22,"Medicina"),
  ("bosa-lare","diagnóstico (saber del daño)",L22,"Medicina"),
- ("sado-foma","tratamiento (regla de salud)",L22,"Medicina"),
+ ("sado-foma","tratamiento / terapia (regla de salud)",L22,"Medicina"),
  ("bora-bure","cirugía / operación (abrir el cuerpo)",L22,"Medicina"),
  ("sado-goda","pastilla (medicina sólida)",L22,"Medicina"),
  ("sado-nado","inyección (acceso de la salud)",L22,"Medicina"),
@@ -2048,4 +2048,24 @@ COMPUESTOS += [
  ("gule-suma-taro","fósil (vida vieja en la tierra)",L_IT,"Ciencias de la tierra"),
  ("mune-suna-kelo","marea (ciclo del agua de la luna)",L_IT,"Ciencias de la tierra"),
  ("sura-faro-kelo","huracán (aire fuerte en círculo)",L_IT,"Ciencias de la tierra"),
+]
+
+# L_IT: generado con analizar_it.py desde propuestas (contexto = dominio en que se usa). Compuestos de 2-3 elementos con raíces existentes.
+L_IT = "L_IT"
+COMPUESTOS += [
+ ("bora-sule-feke","anestesia (herramienta que duerme el cuerpo)",L_IT,"Medicina"),
+ ("bora-bosa-sena","cicatriz (signo de la herida)",L_IT,"Medicina"),
+ ("sado-feke-luda","jarabe (medicina líquida)",L_IT,"Medicina"),
+ ("bora-salo-remu","radiografía (imagen del cuerpo con luz)",L_IT,"Medicina"),
+ ("sado-bosa-saro","epidemia (enfermedad de la comunidad)",L_IT,"Medicina"),
+ ("sado-bosa-duma","contagio (enfermedad que se mueve)",L_IT,"Medicina"),
+ ("bora-gase-dare","higiene (hacer limpio el cuerpo)",L_IT,"Medicina"),
+ ("fame-sado","nutrición (comida de salud)",L_IT,"Medicina"),
+ ("sado-gume","vitamina (materia de salud)",L_IT,"Medicina"),
+ ("nara-remu","retrato (imagen de persona)",L_IT,"Arte"),
+ ("lena-sone-seta","acorde (conjunto de sonidos agradables)",L_IT,"Arte"),
+ ("kume-bado-pa","inflación (más valor del comercio)",L_IT,"Sociedad y economía"),
+ ("foma-kuma","tribunal (casa de la ley)",L_IT,"Sociedad y economía"),
+ ("rena-kare","lógica (pensar correcto)",L_IT,"Filosofía y mente"),
+ ("nume-faro","voluntad (deseo con fuerza)",L_IT,"Filosofía y mente"),
 ]
