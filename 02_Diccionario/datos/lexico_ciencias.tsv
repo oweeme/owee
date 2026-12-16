@@ -2072,3 +2072,47 @@ kume-bado-pa	kume-bado-pa	construcción	inflación (más valor del comercio)	VER
 foma-kuma	foma-kuma	construcción	tribunal (casa de la ley)	VERIFICADA	Sociedad y economía	L_IT	
 rena-kare	rena-kare	construcción	lógica (pensar correcto)	VERIFICADA	Filosofía y mente	L_IT	
 nume-faro	nume-faro	construcción	voluntad (deseo con fuerza)	VERIFICADA	Filosofía y mente	L_IT	
+lena-duma-nara	lena-duma-nara	construcción	jugador (persona del juego)	VERIFICADA	Deporte	L_IT	
+faro-lena	faro-lena	construcción	competir / competición (juego de fuerza)	VERIFICADA	Deporte	L_IT	
+faro-lena-seta	faro-lena-seta	construcción	torneo / campeonato (conjunto de competiciones)	VERIFICADA	Deporte	L_IT	
+faro-lena-kore	faro-lena-kore	construcción	estadio (lugar de la competición)	VERIFICADA	Deporte	L_IT	
+bora-tase	bora-tase	construcción	entrenar / entrenamiento (aprender con el cuerpo)	VERIFICADA	Deporte	L_IT	
+lurufa-sena	lurufa-sena	construcción	medalla (signo de la victoria)	VERIFICADA	Deporte	L_IT	
+lurufa-no	lurufa-no	construcción	derrota (sin victoria)	VERIFICADA	Deporte	L_IT	
+lurufa-se	lurufa-se	construcción	empate / empatar (victoria igual)	VERIFICADA	Deporte	L_IT	
+ruma-delo-nara	ruma-delo-nara	construcción	cazador (persona que caza)	VERIFICADA	Caza y pesca	L_IT	
+ruma-delo-feke	ruma-delo-feke	construcción	trampa (herramienta de caza)	VERIFICADA	Caza y pesca	L_IT	
+ruma-suna-delo	ruma-suna-delo	construcción	pescar (cazar pez)	VERIFICADA	Caza y pesca	L_IT	
+kalu-sena	kalu-sena	construcción	rastro (signo del pie)	VERIFICADA	Caza y pesca	L_IT	
+ruma-seta	ruma-seta	construcción	manada (conjunto de animales)	VERIFICADA	Caza y pesca	L_IT	
+paku-luma	paku-luma	construcción	acechar (mirar con atención)	VERIFICADA	Caza y pesca	L_IT	
+fadu-kuma	fadu-kuma	construcción	refugio (casa de seguridad)	VERIFICADA	Caza y pesca	L_IT	
+naro-bade	naro-bade	construcción	capitán / jefe de grupo (autoridad del grupo)	VERIFICADA	Guerra	L_IT	
+reme-no-nara	reme-no-nara	construcción	enemigo (persona sin amistad)	VERIFICADA	Guerra	L_IT	
+reme-naro	reme-naro	construcción	aliado (amistad de grupos)	VERIFICADA	Guerra	L_IT	
+bora-fadu-lobe	bora-fadu-lobe	construcción	armadura (cubierta de seguridad del cuerpo)	VERIFICADA	Guerra	L_IT	
+fadu-kuma-pa	fadu-kuma-pa	construcción	fortaleza (gran casa de seguridad)	VERIFICADA	Guerra	L_IT	
+fadu-kado	fadu-kado	construcción	muralla / muro (borde de seguridad)	VERIFICADA	Guerra	L_IT	
+faro-tada-pado	faro-tada-pado	construcción	atacar (empezar la pelea)	VERIFICADA	Guerra	L_IT	
+naro-malo-tera	naro-malo-tera	construcción	tregua (tiempo de calma entre grupos)	VERIFICADA	Guerra	L_IT	
+lurufa-pema	lurufa-pema	construcción	rendirse (dar la victoria)	VERIFICADA	Guerra	L_IT	
+saku-nara	saku-nara	construcción	cobarde (persona de miedo)	VERIFICADA	Guerra	L_IT	
+saku-no	saku-no	construcción	valiente (sin miedo)	VERIFICADA	Guerra	L_IT	
+sura-sone-pa	sura-sone-pa	construcción	trompeta (flauta grande)	VERIFICADA	Guerra	L_IT	
+pu-reka	pu-reka	construcción	profecía (decir del futuro)	VERIFICADA	Mitología y ritual	L_IT	
+pu-reka-nara	pu-reka-nara	construcción	oráculo / profeta (persona de la profecía)	VERIFICADA	Mitología y ritual	L_IT	
+pase-pema	pase-pema	construcción	sacrificio (dar lo que se tiene)	VERIFICADA	Mitología y ritual	L_IT	
+noke-pema-tabe	noke-pema-tabe	construcción	altar (superficie de la ofrenda)	VERIFICADA	Mitología y ritual	L_IT	
+fonu-dare	fonu-dare	construcción	ritual (hacer sagrado)	VERIFICADA	Mitología y ritual	L_IT	
+fonu-lena-reka	fonu-lena-reka	construcción	bendición / bendecir (decir agradable sagrado)	VERIFICADA	Mitología y ritual	L_IT	
+bosa-reka	bosa-reka	construcción	maldición / maldecir (decir rotura)	VERIFICADA	Mitología y ritual	L_IT	
+tare-pelo-reka	tare-pelo-reka	construcción	juramento / jurar (promesa verdadera)	VERIFICADA	Mitología y ritual	L_IT	
+fonu-sabe-sone	fonu-sabe-sone	construcción	himno (canto sagrado)	VERIFICADA	Mitología y ritual	L_IT	
+fonu-kema-reka	fonu-kema-reka	construcción	plegaria / rezar (decir al dios)	VERIFICADA	Mitología y ritual	L_IT	
+fonu-pubu	fonu-pubu	construcción	peregrinación (viaje sagrado)	VERIFICADA	Mitología y ritual	L_IT	
+suma-gune-fonu	suma-gune-fonu	construcción	funeral (ritual de la muerte)	VERIFICADA	Mitología y ritual	L_IT	
+gule-pade	gule-pade	construcción	ancestro / antepasado (progenitor viejo)	VERIFICADA	Mitología y ritual	L_IT	
+reme-gura	reme-gura	construcción	bienvenida (recibir amistad)	VERIFICADA	Expresiones	L_IT	
+lena-nobe-reka	lena-nobe-reka	construcción	brindis (decir agradable con bebida)	VERIFICADA	Expresiones	L_IT	
+doma-bosa-reka	doma-bosa-reka	construcción	pésame (decir tristeza)	VERIFICADA	Expresiones	L_IT	
+gule-reka	gule-reka	construcción	refrán (decir viejo)	VERIFICADA	Expresiones	L_IT	

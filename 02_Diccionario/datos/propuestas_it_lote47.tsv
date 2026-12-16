@@ -1,0 +1,46 @@
+owee	espanol	ingles	contexto	seccion
+# Lote 47 (propuesta): deporte, caza, guerra, ritual y expresiones para la mitologia. Solo compuestos de raices existentes.
+lena-duma-nara	jugador (persona del juego)	player	Deporte	Deporte
+faro-lena	competir / competición (juego de fuerza)	to compete	Deporte	Deporte
+faro-lena-seta	torneo / campeonato (conjunto de competiciones)	tournament	Deporte	Deporte
+faro-lena-kore	estadio (lugar de la competición)	stadium	Deporte	Deporte
+bora-tase	entrenar / entrenamiento (aprender con el cuerpo)	to train	Deporte	Deporte
+lurufa-sena	medalla (signo de la victoria)	medal	Deporte	Deporte
+lurufa-no	derrota (sin victoria)	defeat	Deporte	Deporte
+lurufa-se	empate / empatar (victoria igual)	tie	Deporte	Deporte
+ruma-delo-nara	cazador (persona que caza)	hunter	Caza	Caza y pesca
+ruma-delo-feke	trampa (herramienta de caza)	trap	Caza	Caza y pesca
+ruma-suna-delo	pescar (cazar pez)	to fish	Caza	Caza y pesca
+kalu-sena	rastro (signo del pie)	track	Caza	Caza y pesca
+ruma-seta	manada (conjunto de animales)	herd / pack	Caza	Caza y pesca
+paku-luma	acechar (mirar con atención)	to stalk	Caza	Caza y pesca
+fadu-kuma	refugio (casa de seguridad)	shelter	Caza	Caza y pesca
+naro-bade	capitán / jefe de grupo (autoridad del grupo)	captain	Guerra	Guerra
+reme-no-nara	enemigo (persona sin amistad)	enemy	Guerra	Guerra
+reme-naro	aliado (amistad de grupos)	ally	Guerra	Guerra
+bora-fadu-lobe	armadura (cubierta de seguridad del cuerpo)	armor	Guerra	Guerra
+fadu-kuma-pa	fortaleza (gran casa de seguridad)	fortress	Guerra	Guerra
+fadu-kado	muralla / muro (borde de seguridad)	wall	Guerra	Guerra
+faro-tada-pado	atacar (empezar la pelea)	to attack	Guerra	Guerra
+naro-malo-tera	tregua (tiempo de calma entre grupos)	truce	Guerra	Guerra
+lurufa-pema	rendirse (dar la victoria)	to surrender	Guerra	Guerra
+saku-nara	cobarde (persona de miedo)	coward	Guerra	Guerra
+saku-no	valiente (sin miedo)	brave	Guerra	Guerra
+sura-sone-pa	trompeta (flauta grande)	trumpet	Guerra	Guerra
+pu-reka	profecía (decir del futuro)	prophecy	Ritual	Mitología y ritual
+pu-reka-nara	oráculo / profeta (persona de la profecía)	oracle	Ritual	Mitología y ritual
+pase-pema	sacrificio (dar lo que se tiene)	sacrifice	Ritual	Mitología y ritual
+noke-pema-tabe	altar (superficie de la ofrenda)	altar	Ritual	Mitología y ritual
+fonu-dare	ritual (hacer sagrado)	ritual	Ritual	Mitología y ritual
+fonu-lena-reka	bendición / bendecir (decir agradable sagrado)	blessing	Ritual	Mitología y ritual
+bosa-reka	maldición / maldecir (decir rotura)	curse	Ritual	Mitología y ritual
+tare-pelo-reka	juramento / jurar (promesa verdadera)	oath	Ritual	Mitología y ritual
+fonu-sabe-sone	himno (canto sagrado)	hymn	Ritual	Mitología y ritual
+fonu-kema-reka	plegaria / rezar (decir al dios)	prayer	Ritual	Mitología y ritual
+fonu-pubu	peregrinación (viaje sagrado)	pilgrimage	Ritual	Mitología y ritual
+suma-gune-fonu	funeral (ritual de la muerte)	funeral	Ritual	Mitología y ritual
+gule-pade	ancestro / antepasado (progenitor viejo)	ancestor	Ritual	Mitología y ritual
+reme-gura	bienvenida (recibir amistad)	welcome	Expresiones	Expresiones
+lena-nobe-reka	brindis (decir agradable con bebida)	toast	Expresiones	Expresiones
+doma-bosa-reka	pésame (decir tristeza)	condolences	Expresiones	Expresiones
+gule-reka	refrán (decir viejo)	proverb	Expresiones	Expresiones

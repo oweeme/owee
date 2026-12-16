@@ -1715,3 +1715,132 @@ suma mora
 *el pastor iba con las vacas / el pastor tocó la flauta / el sonido, agradable / el animal, feliz / la gente, feliz / la gente llamó «dios» al pastor / el pastor rió: «yo no soy dios» // dos grupos de una misma familia iban a pelear / los dos querían batalla / el campo estaba abierto / el arquero estaba en su carro / el arquero tomó su flecha / el arquero miró: «los dos son mi familia» / el arquero dejó su flecha / el arquero, tristeza // el pastor miró al arquero / el pastor no habló / el pastor tocó la flauta / el sonido, calma / el pastor dijo: «tu deber: actúa / no desees el fruto / no tomes el fruto / no busques tomar» // el arquero dijo: «yo actúo / yo no deseo el fruto / yo, en calma interior» / el pastor dijo: «el agua se mueve / el agua baja / el agua no vuelve atrás / el agua actúa / el agua no desea» // el arquero tomó la flecha / el arquero recibió su deber / la batalla terminó / el arquero no sabía / el arquero, sin tristeza // el pastor fue al río / el pastor fue con las vacas / el pastor tocó la flauta / el sonido, calma / las personas no vieron al pastor / la vida existe.*
 
 **Estructura:** tres tiempos: el pastor y la flauta (la calma), el campo y la duda (el arco abajo), y la enseñanza (sin palabras primero, con la flauta; después con el agua). El único `pe` va en el verso del campo, cuando entra el hecho. El pastor es un humano al que el pueblo llama «dios» por su talento: `kuna-nara` ahora se usa para eso (Mundo 0.1 §6), no para un dios de verdad. Termina como el 12.1: la vida existe, y quien enseñó no queda como figura.
+
+## 13. Expresiones del mundo de Owee
+
+*Borrador de trabajo (2026-12-15). Son frases hechas, gritos, juramentos, bendiciones, proverbios y epítetos para usar en relatos, cantos y ceremonias del mundo de Owee. Solo usan palabras existentes (lotes 1-47). Nada es canon hasta que el autor lo apruebe. Los principios del mundo (Mundo_Owee_0.1.md) mandan: nada es bueno ni malo; lo importante se recibe, no se toma; los dioses solo se debilitan; la guerra existe pero nadie es malo por hacerla.*
+
+### 13.1 Saludos, despedidas y cortesía
+
+```owee
+lena-fusu
+reme-gura, pubu-nara
+suma mora, pu-reme
+gura-lena
+bosa-rude
+```
+
+*buenos días // bienvenida, viajera // la vida existe, hasta la próxima // gracias // perdón.* La despedida lleva siempre `suma mora`: ninguna despedida es un final.
+
+### 13.2 Brindis y pésame
+
+```owee
+lena-nobe-reka
+suma gura
+suma pema
+
+doma-bosa-reka
+suma mora
+me le mora
+```
+
+*brindis: se recibe la vida, se da la vida // pésame: la vida existe, yo estoy cerca.* Quien da el pésame no consuela con palabras: se queda cerca (`le mora`).
+
+### 13.3 Juramento, bendición y maldición
+
+```owee
+tare-pelo-reka
+me suna gu duma
+
+fonu-lena-reka
+tu salo gura
+
+bosa-reka
+tu pore faro-po
+```
+
+*juramento: yo bajo como el agua (es decir, yo cedo, no me elevo) // bendición: que recibas luz // maldición: que se te debilite el fuego.* La maldición de Owee no desea la muerte (nadie muere): desea que la ambición (el fuego) se debilite. Es la peor frase que se dice.
+
+### 13.4 Plegarias y ofrendas
+
+```owee
+fonu-kema-reka
+fonu-kema, noke-pema
+fonu-kema, faro gura
+
+fonu-sabe-sone
+fonu-kema mora
+suma mora
+salo mora
+```
+
+*plegaria: dios, ofrenda; dios, recibe fuerza // himno: el dios existe, la vida existe, la luz existe.* La plegaria no pide nada: da olor y da fuerza. El himno solo afirma.
+
+### 13.5 Caza
+
+```owee
+ruma-delo-nara reka
+«ruma, gura-lena»
+ruma-delo-nara reka
+«me suma gura
+tu suma pema»
+```
+
+*el cazador dice: «animal, gracias» // el cazador dice: «yo recibo la vida, tú das la vida».* El cazador agradece siempre antes de comer: cazar es recibir.
+
+### 13.6 Deporte
+
+```owee
+faro-lena-kore
+faro-lena-seta
+lurufa nume no
+lena nume
+
+lurufa-no
+pa tase
+```
+
+*en el estadio, en el torneo, no se desea la victoria, se desea el juego // en la derrota, se aprende más.* El grito de ánimo es `faro-pa`, «fuerte»; el de despedida del juego, `pu-reme`.
+
+### 13.7 Guerra
+
+```owee
+naro-bade reka
+«suna duma
+naro duma»
+
+naro-malo-tera
+naro du reme-nara
+
+saku-nara reka
+«saku mora»
+naro-bade reka
+«saku-no tase»
+```
+
+*el jefe dice: «como el agua se mueve, el grupo se mueve» (grito de guerra, sin odio) // en la tregua (`naro-malo-tera`), los dos grupos son amigos // el cobarde dice: «el miedo existe»; el jefe dice: «el valor se aprende».* Nadie es malo por pelear y nadie es malo por temer. El cobarde no es castigado: se le enseña.
+
+### 13.8 Proverbios (`gule-reka`)
+
+```owee
+suna gu duma, suna gura
+taro-go sone-nuse reka
+kopa nuse kade
+salo delo no, salo gura
+fonu-kema suma gura
+suma fonu-kema gura no
+```
+
+*el agua baja y recibe // la montaña calla y responde // de la vasija se usa el vacío // la luz no se toma, se recibe // el dios recibe la vida // la vida no recibe del dios.* Son los seis proverbios mayores del mundo: resumen los relatos 12.1 a 12.7.
+
+### 13.9 Epítetos (para nombrar sin nombre propio)
+
+```owee
+suna-duma gule
+taro-go sone-nuse
+sade salo-pa
+pore-fonu-kema faro-pa
+mune-fonu-kema gule
+```
+
+*el río viejo, la montaña callada, el sol de mucha luz, el dios fuerte del fuego, el dios viejo de la luna.* Como en los poemas antiguos, un nombre se acompaña de una cualidad fija y no se cambia.
