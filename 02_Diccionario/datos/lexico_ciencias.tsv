@@ -2024,3 +2024,36 @@ doke-gura-meka	doke-gura-meka	construcción	dispositivo de entrada (máquina que
 doke-pema-meka	doke-pema-meka	construcción	dispositivo de salida (máquina que da datos)	VERIFICADA	Hardware y dispositivos	L_IT	
 remu-seta	remu-seta	construcción	galería de imágenes (conjunto de imágenes)	VERIFICADA	Aplicaciones cotidianas	L_IT	
 remu-telo-mado	remu-telo-mado	construcción	editor de fotos (programa que cambia imágenes)	VERIFICADA	Aplicaciones cotidianas	L_IT	
+bora-dare-gume	bora-dare-gume	construcción	proteína (materia que hace el cuerpo)	VERIFICADA	Ciencias de la vida	L_IT	
+telo-dare-gume	telo-dare-gume	construcción	enzima (materia que cambia y hace)	VERIFICADA	Ciencias de la vida	L_IT	
+suma-reka-gume	suma-reka-gume	construcción	hormona (materia de comunicación de la vida)	VERIFICADA	Ciencias de la vida	L_IT	
+nelo-sura-gume	nelo-sura-gume	construcción	polen (materia de planta que va por el aire)	VERIFICADA	Ciencias de la vida	L_IT	
+pade-doke	pade-doke	construcción	herencia genética (información del progenitor)	VERIFICADA	Ciencias de la vida	L_IT	
+suma-doke-telo	suma-doke-telo	construcción	mutación (cambio de la información de vida)	VERIFICADA	Ciencias de la vida	L_IT	
+delo-ruma	delo-ruma	construcción	depredador (animal que toma)	VERIFICADA	Ciencias de la vida	L_IT	
+saku-duma-ruma	saku-duma-ruma	construcción	presa (animal que huye)	VERIFICADA	Ciencias de la vida	L_IT	
+suna-lobe-taro	suna-lobe-taro	construcción	golfo (agua cubierta por tierra)	VERIFICADA	Geografía	L_IT	
+suna-duma-gu	suna-duma-gu	construcción	cascada (agua que baja)	VERIFICADA	Geografía	L_IT	
+suna-duma-gune	suna-duma-gune	construcción	delta / desembocadura (fin del río)	VERIFICADA	Geografía	L_IT	
+taro-se	taro-se	construcción	llanura (tierra igual)	VERIFICADA	Geografía	L_IT	
+taro-go-se	taro-go-se	construcción	meseta (tierra alta e igual)	VERIFICADA	Geografía	L_IT	
+taro-suna-gune	taro-suna-gune	construcción	cabo (fin de la tierra en el agua)	VERIFICADA	Geografía	L_IT	
+gora-doma-loka	gora-doma-loka	construcción	ecuador (línea del centro del mundo)	VERIFICADA	Geografía	L_IT	
+gora-gune	gora-gune	construcción	polo (extremo del mundo)	VERIFICADA	Geografía	L_IT	
+suna-pado-kore	suna-pado-kore	construcción	manantial (origen del agua)	VERIFICADA	Geografía	L_IT	
+suna-mude-kore	suna-mude-kore	construcción	pantano (lugar lleno de agua)	VERIFICADA	Geografía	L_IT	
+lu-bade-saro	lu-bade-saro	construcción	colonia (comunidad con autoridad lejana)	VERIFICADA	Historia	L_IT	
+rena-se-beka	rena-se-beka	construcción	tratado (escritura del acuerdo)	VERIFICADA	Historia	L_IT	
+kore-delo-faro	kore-delo-faro	construcción	conquista (tomar un lugar con fuerza)	VERIFICADA	Historia	L_IT	
+tame-luma-kera	tame-luma-kera	construcción	descubrimiento (encontrar lo nuevo)	VERIFICADA	Historia	L_IT	
+tame-kema-dare	tame-kema-dare	construcción	invención (hacer un objeto nuevo)	VERIFICADA	Historia	L_IT	
+saro-lare-pa	saro-lare-pa	construcción	civilización (comunidad de más saber)	VERIFICADA	Historia	L_IT	
+bade-pa-nara	bade-pa-nara	construcción	emperador (persona de más autoridad)	VERIFICADA	Historia	L_IT	
+bade-mela	bade-mela	construcción	dinastía (familia de la autoridad)	VERIFICADA	Historia	L_IT	
+gule-tera	gule-tera	construcción	antigüedad (tiempo viejo)	VERIFICADA	Historia	L_IT	
+kuma-bosa-gule	kuma-bosa-gule	construcción	ruina (casa rota y vieja)	VERIFICADA	Historia	L_IT	
+taro-delo	taro-delo	construcción	erosión (tierra que se lleva)	VERIFICADA	Ciencias de la tierra	L_IT	
+taro-gu-dure	taro-gu-dure	construcción	sedimento (tierra que dura abajo)	VERIFICADA	Ciencias de la tierra	L_IT	
+gule-suma-taro	gule-suma-taro	construcción	fósil (vida vieja en la tierra)	VERIFICADA	Ciencias de la tierra	L_IT	
+mune-suna-kelo	mune-suna-kelo	construcción	marea (ciclo del agua de la luna)	VERIFICADA	Ciencias de la tierra	L_IT	
+sura-faro-kelo	sura-faro-kelo	construcción	huracán (aire fuerte en círculo)	VERIFICADA	Ciencias de la tierra	L_IT	

@@ -297,3 +297,36 @@ doke-gura-meka	0	0.83	d→t ɡ→k
 doke-pema-meka	0	0.92	d→t
 remu-seta	0	0.88	ɾ→∅
 remu-telo-mado	0	0.92	ɾ→k
+bora-dare-gume	0	0.92	ɡ→k
+telo-dare-gume	4	1.00	
+suma-reka-gume	0	0.92	ɡ→p
+nelo-sura-gume	1	0.92	n→∅
+pade-doke	0	1.00	
+suma-doke-telo	3	1.00	
+delo-ruma	0	0.88	d→p
+saku-duma-ruma	0	0.92	ɾ→∅
+suna-lobe-taro	0	1.00	
+suna-duma-gu	2	0.80	ɡ→t u→o
+suna-duma-gune	0	1.00	
+taro-se	2	1.00	
+taro-go-se	0	0.75	t→p ɡ→k
+taro-suna-gune	0	0.92	ɡ→v
+gora-doma-loka	0	0.92	ɡ→t
+gora-gune	0	0.62	ɡ→k ɡ→k n→ɲ
+suna-pado-kore	0	1.00	
+suna-mude-kore	0	1.00	
+lu-bade-saro	0	1.00	
+rena-se-beka	0	0.90	ɾ→∅
+kore-delo-faro	0	1.00	
+tame-luma-kera	0	1.00	
+tame-kema-dare	4	0.92	e→i
+saro-lare-pa	1	1.00	
+bade-pa-nara	0	1.00	
+bade-mela	5	1.00	
+gule-tera	0	0.88	ɡ→k
+kuma-bosa-gule	4	1.00	
+taro-delo	0	0.88	ɾ→l
+taro-gu-dure	1	0.90	ɡ→p
+gule-suma-taro	0	0.92	ɡ→p
+mune-suna-kelo	0	1.00	
+sura-faro-kelo	4	1.00	
