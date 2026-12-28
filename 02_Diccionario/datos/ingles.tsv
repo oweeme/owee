@@ -1012,7 +1012,7 @@ dabo-gora	pollution
 kade-pu-kelo	recycling
 tase-kuma	school
 fela-nara	teacher
-tase-nara	student
+tase-nara	student / disciple
 beka-seta	book
 beka-feke	pen / pencil
 tase-mede	exam
@@ -1466,7 +1466,7 @@ daro-kuma	office / workshop / studio
 dare-kema-kuma	factory
 kuma-seta-doma	square
 nelo-lena-kore	park
-fonu-kema-kuma	church
+fonu-kema-kuma	church / temple / synagogue
 pore-gune-nara	firefighter
 kuma-seta-palo	neighbourhood
 sura-suna-gu	fog / mist
@@ -1999,7 +1999,7 @@ gule-kade-no	obsolete
 kema-rela	merge / combine / combination / concatenate
 loka-fena	deploy
 se-tera-no	asynchronous
-kore-fese	scope
+kore-fese	scope / border
 sena-kore	reference
 rela-duma	navigate / scroll
 kefe-fena	pin
@@ -2412,3 +2412,55 @@ sape-nufa	instant
 tare-dese	commitment
 doke-kume	data exchange
 du-saro-reka	bilingual
+fonu-beka	sacred book
+fonu-nara	holy person
+fonu-dare-nara	priest
+fonu-fela-nara	religious teacher
+fonu-bosa	sin
+suma-kefe	to save
+fonu-kore	paradise
+fonu-reka-kema	angel
+reka-duma-nara	messenger
+pu-galo-nara	messiah
+suna-fonu-dare	baptism
+foma-rela	covenant
+fonu-foma	commandment
+kuma-lu-duma	exile
+fonu-pode	miracle
+suma-pe-duma	resurrection
+du-loka	cross
+gora-dare	creation
+fonu-fusu	holy day
+fonu-naro	congregation
+malo-fonu-nara	monk
+malo-rena	to meditate
+be-mora	only
+ruma-noke-pema	animal offering
+lore-pema	devotion
+nume-nuse	renunciation
+daro-reda	karma
+pelo-foma	duty / dharma
+putubo-reka	epic
+dochu-geru	chariot
+lema-feke	bow
+kuna-duma-feke	arrow
+delo-lu-duma	to abduct
+pu-kelo-kera	to rescue
+fese-nado-kuma	customs
+fese-nado-fedo	tariff
+kume-kema	merchandise
+kema-duma-fedo	freight
+kume-dese	to negotiate
+kema-duma-mado	logistics
+danufu-bume	silk
+taro-fale	porcelain
+nara-galo	humanitarian
+so-fedo-pema	to donate
+nume-galo-nara	volunteer
+so-kuma-nara	refugee
+galo-kuma	shelter
+foma-nado	rights
+fedo-kopa	funds
+galo-gura-nara	beneficiary
+daro-sora	campaign
+pelo-daro	mission

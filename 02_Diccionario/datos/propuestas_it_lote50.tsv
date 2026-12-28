@@ -1,0 +1,54 @@
+owee	espanol	ingles	contexto	seccion
+# Lote 50 (propuesta): religion (descriptivo y neutral), India, comercio China y ONG. Solo compuestos de raices existentes.
+fonu-beka	libro sagrado / escritura sagrada (escritura de lo sagrado)	sacred book	Religión	Religion y cultura
+fonu-nara	santo / persona sagrada (persona de lo sagrado)	holy person	Religión	Religion y cultura
+fonu-dare-nara	oficiante / sacerdote (persona que hace el ritual)	priest	Religión	Religion y cultura
+fonu-fela-nara	maestro religioso (persona que enseña lo sagrado)	religious teacher	Religión	Religion y cultura
+fonu-bosa	pecado / transgresión (rotura de lo sagrado)	sin	Religión	Religion y cultura
+suma-kefe	salvar / salvación (sostener la vida)	to save	Religión	Religion y cultura
+fonu-kore	paraíso / lugar sagrado (lugar de lo sagrado)	paradise	Religión	Religion y cultura
+fonu-reka-kema	ángel / mensajero sagrado (ser del mensaje sagrado)	angel	Religión	Religion y cultura
+reka-duma-nara	mensajero / apóstol (persona que lleva el mensaje)	messenger	Religión	Religion y cultura
+pu-galo-nara	mesías / salvador esperado (persona de la ayuda futura)	messiah	Religión	Religion y cultura
+suna-fonu-dare	bautismo / ritual del agua (ritual del agua)	baptism	Religión	Religion y cultura
+foma-rela	pacto / alianza (regla de la unión)	covenant	Religión	Religion y cultura
+fonu-foma	mandamiento / ley sagrada (regla de lo sagrado)	commandment	Religión	Religion y cultura
+kuma-lu-duma	exilio / destierro (alejarse del hogar)	exile	Religión	Religion y cultura
+fonu-pode	milagro (poder de lo sagrado, según la creencia)	miracle	Religión	Religion y cultura
+suma-pe-duma	resurrección (la vida que vuelve)	resurrection	Religión	Religion y cultura
+du-loka	cruz (dos líneas)	cross	Religión	Religion y cultura
+gora-dare	creación del mundo (hacer el mundo)	creation	Religión	Religion y cultura
+fonu-fusu	festividad / día sagrado (día de lo sagrado)	holy day	Religión	Religion y cultura
+fonu-naro	congregación / comunidad religiosa (grupo de lo sagrado)	congregation	Religión	Religion y cultura
+malo-fonu-nara	monje (persona sagrada de la calma)	monk	Religión	Religion y cultura
+malo-rena	meditar / meditación (pensar en calma)	to meditate	Religión	Religion y cultura
+be-mora	único (una sola existencia)	only / unique	Religión	Religion y cultura
+ruma-noke-pema	ofrenda de animal / sacrificio ritual (ofrenda de animal)	animal offering	Religión	Religion y cultura
+lore-pema	entrega por amor (dar con afecto)	devotion / self-giving	Religión	Religion y cultura
+nume-nuse	renuncia (deseo vacío)	renunciation	Religión	Religion y cultura
+daro-reda	karma (resultado de las acciones, según la tradición india)	karma	India	Cultura y comercio
+pelo-foma	deber moral / dharma (regla del deber)	duty / dharma	India	Cultura y comercio
+putubo-reka	epopeya (relato del héroe)	epic	India	Cultura y comercio
+dochu-geru	carro / carruaje (coche del caballo)	chariot	India	Cultura y comercio
+lema-feke	arma de flechas (herramienta elástica)	bow	India	Cultura y comercio
+kuna-duma-feke	saeta / proyectil de arco (herramienta que se mueve por el cielo)	arrow	India	Cultura y comercio
+delo-lu-duma	secuestrar / secuestro (tomar y llevar lejos)	to abduct	India	Cultura y comercio
+pu-kelo-kera	rescatar (obtener otra vez)	to rescue	India	Cultura y comercio
+fese-nado-kuma	aduana (casa del paso del límite)	customs	Comercio	Cultura y comercio
+fese-nado-fedo	arancel (pago por pasar el límite)	tariff	Comercio	Cultura y comercio
+kume-kema	mercancía (objeto de intercambio)	merchandise	Comercio	Cultura y comercio
+kema-duma-fedo	flete (pago por mover objetos)	freight	Comercio	Cultura y comercio
+kume-dese	negociar / negociación (decisión de intercambio)	to negotiate	Comercio	Cultura y comercio
+kema-duma-mado	logística (cálculo del movimiento de objetos)	logistics	Comercio	Cultura y comercio
+danufu-bume	seda (tela del gusano)	silk	Comercio	Cultura y comercio
+taro-fale	porcelana (tierra blanca)	porcelain	Comercio	Cultura y comercio
+nara-galo	ayuda humanitaria / humanitario (ayuda de personas)	humanitarian	ONG	Cultura y comercio
+so-fedo-pema	donar / donación (dar sin pago)	to donate	ONG	Cultura y comercio
+nume-galo-nara	voluntario/a (persona que ayuda por deseo)	volunteer	ONG	Cultura y comercio
+so-kuma-nara	refugiado / persona sin hogar (persona sin hogar)	refugee	ONG	Cultura y comercio
+galo-kuma	albergue (casa de ayuda)	shelter	ONG	Cultura y comercio
+foma-nado	derechos (acceso por la ley)	rights	ONG	Cultura y comercio
+fedo-kopa	fondos / fondo común (contenedor de pago)	funds	ONG	Cultura y comercio
+galo-gura-nara	beneficiario/a (persona que recibe ayuda)	beneficiary	ONG	Cultura y comercio
+daro-sora	campaña (secuencia de trabajo)	campaign	ONG	Cultura y comercio
+pelo-daro	misión / encargo (trabajo del deber)	mission	ONG	Cultura y comercio

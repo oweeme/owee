@@ -779,7 +779,7 @@ dabo-gora	dabo-gora	construcción	contaminación (suciedad del entorno)	APROBADA
 kade-pu-kelo	kade-pu-kelo	construcción	reciclaje (usar en ciclo)	APROBADA	Tierra y clima	Ciencia y sociedad (lote 3)	
 tase-kuma	tase-kuma	construcción	escuela (casa de aprender)	APROBADA	Educación	Ciencia y sociedad (lote 3)	
 fela-nara	fela-nara	construcción	maestro (persona que enseña)	APROBADA	Educación	Ciencia y sociedad (lote 3)	
-tase-nara	tase-nara	construcción	alumno / estudiante (persona que aprende)	APROBADA	Educación	Ciencia y sociedad (lote 3)	
+tase-nara	tase-nara	construcción	alumno / estudiante / discípulo (persona que aprende)	APROBADA	Educación	Ciencia y sociedad (lote 3)	
 beka-seta	beka-seta	construcción	libro (objeto de escritura)	APROBADA	Educación	Ciencia y sociedad (lote 3)	
 beka-feke	beka-feke	construcción	bolígrafo / lápiz (herramienta de escritura)	APROBADA	Educación	Ciencia y sociedad (lote 3)	
 tase-mede	tase-mede	construcción	examen (medir el aprendizaje)	APROBADA	Educación	Ciencia y sociedad (lote 3)	
@@ -1233,7 +1233,7 @@ daro-kuma	daro-kuma	construcción	oficina / taller / estudio (casa de trabajo)	A
 dare-kema-kuma	dare-kema-kuma	construcción	fábrica (casa de productos hechos)	APROBADA	Escuela y ciudad	Ampliación diaria (lote 15)	
 kuma-seta-doma	kuma-seta-doma	construcción	plaza (centro de la ciudad)	APROBADA	Escuela y ciudad	Ampliación diaria (lote 15)	
 nelo-lena-kore	nelo-lena-kore	construcción	parque (lugar agradable de plantas)	APROBADA	Escuela y ciudad	Ampliación diaria (lote 15)	
-fonu-kema-kuma	fonu-kema-kuma	construcción	iglesia (casa del dios)	APROBADA	Escuela y ciudad	Ampliación diaria (lote 15)	
+fonu-kema-kuma	fonu-kema-kuma	construcción	iglesia / templo / sinagoga (casa del dios)	APROBADA	Escuela y ciudad	Ampliación diaria (lote 15)	
 pore-gune-nara	pore-gune-nara	construcción	bombero (persona que acaba el fuego)	APROBADA	Escuela y ciudad	Ampliación diaria (lote 15)	
 kuma-seta-palo	kuma-seta-palo	construcción	barrio (parte de la ciudad)	APROBADA	Escuela y ciudad	Ampliación diaria (lote 15)	
 sura-suna-gu	sura-suna-gu	construcción	niebla / neblina (nube baja)	APROBADA	Naturaleza y clima	Ampliación diaria (lote 15)	
@@ -1766,7 +1766,7 @@ gule-kade-no	gule-kade-no	construcción	obsoleto (viejo sin uso)	APROBADA	Progra
 kema-rela	kema-rela	construcción	fusión / fusionar / combinar / combinación / concatenar (unir objetos)	APROBADA	Programación	Lote 26 programación, seguridad y mensajes	
 loka-fena	loka-fena	construcción	despliegue / desplegar (poner en línea)	APROBADA	Programación	Lote 26 programación, seguridad y mensajes	
 se-tera-no	se-tera-no	construcción	asíncrono (sin igual tiempo)	APROBADA	Programación	Lote 26 programación, seguridad y mensajes	
-kore-fese	kore-fese	construcción	ámbito / alcance (límite del lugar)	APROBADA	Programación	Lote 26 programación, seguridad y mensajes	
+kore-fese	kore-fese	construcción	ámbito / alcance / frontera (límite del lugar)	APROBADA	Programación	Lote 26 programación, seguridad y mensajes	
 sena-kore	sena-kore	construcción	referencia (signo de lugar)	APROBADA	Programación	Lote 26 programación, seguridad y mensajes	
 rela-duma	rela-duma	construcción	navegar / navegación / desplazarse (moverse por la conexión)	APROBADA	Web	Lote 27 navegadores y apps del equipo	
 kefe-fena	kefe-fena	construcción	fijar (poner soporte)	APROBADA	Interfaz	Lote 27 navegadores y apps del equipo	
@@ -2179,3 +2179,55 @@ sape-nufa	sape-nufa	construcción	instantáneo / inmediato (velocidad infinita)	
 tare-dese	tare-dese	construcción	compromiso (decisión verdadera)	APROBADA	Negocio	L_IT	
 doke-kume	doke-kume	construcción	prueba de entrega / intercambio de datos (intercambio de información)	APROBADA	Negocio	L_IT	
 du-saro-reka	du-saro-reka	construcción	bilingüe (de dos idiomas)	APROBADA	Negocio	L_IT	
+fonu-beka	fonu-beka	construcción	libro sagrado / escritura sagrada (escritura de lo sagrado)	VERIFICADA	Religion y cultura	L_IT	
+fonu-nara	fonu-nara	construcción	santo / persona sagrada (persona de lo sagrado)	VERIFICADA	Religion y cultura	L_IT	
+fonu-dare-nara	fonu-dare-nara	construcción	oficiante / sacerdote (persona que hace el ritual)	VERIFICADA	Religion y cultura	L_IT	
+fonu-fela-nara	fonu-fela-nara	construcción	maestro religioso (persona que enseña lo sagrado)	VERIFICADA	Religion y cultura	L_IT	
+fonu-bosa	fonu-bosa	construcción	pecado / transgresión (rotura de lo sagrado)	VERIFICADA	Religion y cultura	L_IT	
+suma-kefe	suma-kefe	construcción	salvar / salvación (sostener la vida)	VERIFICADA	Religion y cultura	L_IT	
+fonu-kore	fonu-kore	construcción	paraíso / lugar sagrado (lugar de lo sagrado)	VERIFICADA	Religion y cultura	L_IT	
+fonu-reka-kema	fonu-reka-kema	construcción	ángel / mensajero sagrado (ser del mensaje sagrado)	VERIFICADA	Religion y cultura	L_IT	
+reka-duma-nara	reka-duma-nara	construcción	mensajero / apóstol (persona que lleva el mensaje)	VERIFICADA	Religion y cultura	L_IT	
+pu-galo-nara	pu-galo-nara	construcción	mesías / salvador esperado (persona de la ayuda futura)	VERIFICADA	Religion y cultura	L_IT	
+suna-fonu-dare	suna-fonu-dare	construcción	bautismo / ritual del agua (ritual del agua)	VERIFICADA	Religion y cultura	L_IT	
+foma-rela	foma-rela	construcción	pacto / alianza (regla de la unión)	VERIFICADA	Religion y cultura	L_IT	
+fonu-foma	fonu-foma	construcción	mandamiento / ley sagrada (regla de lo sagrado)	VERIFICADA	Religion y cultura	L_IT	
+kuma-lu-duma	kuma-lu-duma	construcción	exilio / destierro (alejarse del hogar)	VERIFICADA	Religion y cultura	L_IT	
+fonu-pode	fonu-pode	construcción	milagro (poder de lo sagrado, según la creencia)	VERIFICADA	Religion y cultura	L_IT	
+suma-pe-duma	suma-pe-duma	construcción	resurrección (la vida que vuelve)	VERIFICADA	Religion y cultura	L_IT	
+du-loka	du-loka	construcción	cruz (dos líneas)	VERIFICADA	Religion y cultura	L_IT	
+gora-dare	gora-dare	construcción	creación del mundo (hacer el mundo)	VERIFICADA	Religion y cultura	L_IT	
+fonu-fusu	fonu-fusu	construcción	festividad / día sagrado (día de lo sagrado)	VERIFICADA	Religion y cultura	L_IT	
+fonu-naro	fonu-naro	construcción	congregación / comunidad religiosa (grupo de lo sagrado)	VERIFICADA	Religion y cultura	L_IT	
+malo-fonu-nara	malo-fonu-nara	construcción	monje (persona sagrada de la calma)	VERIFICADA	Religion y cultura	L_IT	
+malo-rena	malo-rena	construcción	meditar / meditación (pensar en calma)	VERIFICADA	Religion y cultura	L_IT	
+be-mora	be-mora	construcción	único (una sola existencia)	VERIFICADA	Religion y cultura	L_IT	
+ruma-noke-pema	ruma-noke-pema	construcción	ofrenda de animal / sacrificio ritual (ofrenda de animal)	VERIFICADA	Religion y cultura	L_IT	
+lore-pema	lore-pema	construcción	entrega por amor (dar con afecto)	VERIFICADA	Religion y cultura	L_IT	
+nume-nuse	nume-nuse	construcción	renuncia (deseo vacío)	VERIFICADA	Religion y cultura	L_IT	
+daro-reda	daro-reda	construcción	karma (resultado de las acciones, según la tradición india)	VERIFICADA	Cultura y comercio	L_IT	
+pelo-foma	pelo-foma	construcción	deber moral / dharma (regla del deber)	VERIFICADA	Cultura y comercio	L_IT	
+putubo-reka	putubo-reka	construcción	epopeya (relato del héroe)	VERIFICADA	Cultura y comercio	L_IT	
+dochu-geru	dochu-geru	construcción	carro / carruaje (coche del caballo)	VERIFICADA	Cultura y comercio	L_IT	
+lema-feke	lema-feke	construcción	arma de flechas (herramienta elástica)	VERIFICADA	Cultura y comercio	L_IT	
+kuna-duma-feke	kuna-duma-feke	construcción	saeta / proyectil de arco (herramienta que se mueve por el cielo)	VERIFICADA	Cultura y comercio	L_IT	
+delo-lu-duma	delo-lu-duma	construcción	secuestrar / secuestro (tomar y llevar lejos)	VERIFICADA	Cultura y comercio	L_IT	
+pu-kelo-kera	pu-kelo-kera	construcción	rescatar (obtener otra vez)	VERIFICADA	Cultura y comercio	L_IT	
+fese-nado-kuma	fese-nado-kuma	construcción	aduana (casa del paso del límite)	VERIFICADA	Cultura y comercio	L_IT	
+fese-nado-fedo	fese-nado-fedo	construcción	arancel (pago por pasar el límite)	VERIFICADA	Cultura y comercio	L_IT	
+kume-kema	kume-kema	construcción	mercancía (objeto de intercambio)	VERIFICADA	Cultura y comercio	L_IT	
+kema-duma-fedo	kema-duma-fedo	construcción	flete (pago por mover objetos)	VERIFICADA	Cultura y comercio	L_IT	
+kume-dese	kume-dese	construcción	negociar / negociación (decisión de intercambio)	VERIFICADA	Cultura y comercio	L_IT	
+kema-duma-mado	kema-duma-mado	construcción	logística (cálculo del movimiento de objetos)	VERIFICADA	Cultura y comercio	L_IT	
+danufu-bume	danufu-bume	construcción	seda (tela del gusano)	VERIFICADA	Cultura y comercio	L_IT	
+taro-fale	taro-fale	construcción	porcelana (tierra blanca)	VERIFICADA	Cultura y comercio	L_IT	
+nara-galo	nara-galo	construcción	ayuda humanitaria / humanitario (ayuda de personas)	VERIFICADA	Cultura y comercio	L_IT	
+so-fedo-pema	so-fedo-pema	construcción	donar / donación (dar sin pago)	VERIFICADA	Cultura y comercio	L_IT	
+nume-galo-nara	nume-galo-nara	construcción	voluntario/a (persona que ayuda por deseo)	VERIFICADA	Cultura y comercio	L_IT	
+so-kuma-nara	so-kuma-nara	construcción	refugiado / persona sin hogar (persona sin hogar)	VERIFICADA	Cultura y comercio	L_IT	
+galo-kuma	galo-kuma	construcción	albergue (casa de ayuda)	VERIFICADA	Cultura y comercio	L_IT	
+foma-nado	foma-nado	construcción	derechos (acceso por la ley)	VERIFICADA	Cultura y comercio	L_IT	
+fedo-kopa	fedo-kopa	construcción	fondos / fondo común (contenedor de pago)	VERIFICADA	Cultura y comercio	L_IT	
+galo-gura-nara	galo-gura-nara	construcción	beneficiario/a (persona que recibe ayuda)	VERIFICADA	Cultura y comercio	L_IT	
+daro-sora	daro-sora	construcción	campaña (secuencia de trabajo)	VERIFICADA	Cultura y comercio	L_IT	
+pelo-daro	pelo-daro	construcción	misión / encargo (trabajo del deber)	VERIFICADA	Cultura y comercio	L_IT	
