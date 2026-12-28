@@ -11,9 +11,9 @@
       avanzado: [["nivel-2.html", "Nivel 2", "Más estructuras y lectura."], ["nivel-3.html", "Nivel 3", "Textos y conversación."]]
     },
     leer: {
-      nuevo: [["literatura.html", "Literatura y canciones", "Empieza por la canción de cuna «Naku sule» (12.4): son versos cortos."]],
-      basico: [["literatura.html", "Relatos del mundo de Owee", "Lee «La viajera y el mensaje» (12.3) y «Los seis y el vacío» (12.5), con audio."]],
-      avanzado: [["literatura.html", "Epopeya y cánticos", "Los cánticos 12.9 a 12.11 y la epopeya 12.8, con glifos y romano."]]
+      nuevo: [["lit-canticos.html", "Cánticos con arpa", "Empieza por la canción de cuna «Naku sule» (12.4): son versos cortos."]],
+      basico: [["lit-mitos.html", "Mitos, fábulas y cuentos", "Lee «La viajera y el mensaje» (12.3) y «Los seis y el vacío» (12.5), con audio."]],
+      avanzado: [["lit-epopeyas.html", "Epopeyas y cánticos", "Los cánticos 12.9 a 12.11 y la epopeya 12.8, con glifos y romano."]]
     },
     palabra: {
       nuevo: [["diccionario.html", "Diccionario", "Busca una palabra en español o en Owee."], ["traductor.html", "Traductor", "Prueba una frase."]],

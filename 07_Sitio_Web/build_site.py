@@ -18,7 +18,7 @@ OUT = Path(os.environ.get("OWEE_OUT") or Path(__file__).resolve().parent / "docs
 # Modo publico (OWEE_PUBLICO=1 o --publico): sin la seccion "Proyecto" (registro maestro, estado, auditoria, plan, integracion, revision):
 # es material de trabajo interno. El sitio publico solo muestra aprender, leer, ciencias y descargas.
 PUBLICO = os.environ.get("OWEE_PUBLICO") == "1" or "--publico" in sys.argv
-INTERNAS = ("idioma.html", "estado.html", "revision.html", "revision-palabras.html", "auditoria.html", "plan.html", "integracion.html")
+INTERNAS = ("idioma.html", "estado.html", "revision.html", "revision-palabras.html", "auditoria.html", "plan.html", "integracion.html", "lit-notas.html")
 GM = ROOT / "04_Fuentes/actual_3.3_fuente_y_glifos/Owee_Glyph_Master_3.3"
 LIT = sorted((ROOT / "03_Material_Ensenanza/Literatura_Poesia").glob("Owee_Literatura_y_Poesia_*.md"))[-1]
 REG = ROOT / "00_Registro_Maestro/Owee_Registro_Maestro_Completo.md"
@@ -369,7 +369,9 @@ def md(text, convert=True):
 NAV = [("index.html", "Inicio", "pado"),
        ("Aprender", [("reme.html", "Reme, guía de estudio", "reme"), ("curso.html", "Curso por niveles", "tase-kelo"), ("escritura.html", "Escritura", "beka"), ("pronunciacion.html", "Pronunciación", "sone"),
                      ("gramatica.html", "Gramática", "foma"), ("diccionario.html", "Diccionario", "reka-doke"), ("traductor.html", "Traductor", "telo-reka"), ("calculadora.html", "Calculadora de números", "banu-meka"), ("teclado.html", "Teclado Owee", "maku-tabe"), ("nombres.html", "Nombres propios", "sena-nara"), ("crear.html", "Crear palabras", "reka-palo dare"), ("certificacion.html", "Certificación y maestros", "lare-sena")], "tase"),
-       ("Leer", [("literatura.html", "Literatura y canciones", "lodu-lena")], "lodu"),
+       ("Leer", [("literatura.html", "Literatura: portada", "lodu-lena"), ("lit-poesia.html", "Poesía y prosa", "lena-beka"), ("lit-canciones.html", "Canciones", "lenapu"),
+                ("lit-mitos.html", "Mitos, fábulas y cuentos", "fonu"), ("lit-epopeyas.html", "Epopeyas y leyendas", "putubo-reka"), ("lit-canticos.html", "Cánticos con arpa", "sone-lena"),
+                ("lit-expresiones.html", "Expresiones del mundo y de la vida", "reka-palo"), ("lit-modelos.html", "Modelos de textos", "beka-dore")], "lodu"),
        ("Ciencias", [("matematicas.html", "Matemáticas", "lare-banu"), ("fisica.html", "Física", "lare-fasa"), ("quimica.html", "Química", "lare-gume-rela"), ("astronomia.html", "Astronomía y astrología", "lare-sade-mune"),
                      ("informatica.html", "Informática", "lare-meka")], "lare"),
        ("Proyecto", [("idioma.html", "Registro Maestro", "bade-doke"), ("estado.html", "Estado y pendientes", "te-dore re moke"), ("revision.html", "Revisión semántica", "kare soma-karo"), ("revision-palabras.html", "Revisar palabras nuevas", "kare-lodu"), ("auditoria.html", "Auditoría inicial", "kare pado"), ("plan.html", "Plan de ampliación", "foma pa"),
@@ -734,7 +736,7 @@ def build_dic(use):
         cards = []
         for e in es:
             w = e["w"]; u = use.get(w, {})
-            links = "".join(f'<a href="literatura.html#{pid}">{esc(t)}</a>, ' for pid, t in u.items()).rstrip(", ")
+            links = "".join(f'<a href="{lit_pagina(pid)}#{pid}">{esc(t)}</a>, ' for pid, t in u.items()).rstrip(", ")
             comp = ""
             if e["parts"]:
                 comp = " · " + " + ".join(f'<a href="#w-{p}">{p}</a>' if p in LEXSET else p for p in e["parts"])
@@ -803,6 +805,31 @@ apply()})();</script>"""
     export_diccionario(ENG)
     page("diccionario.html", "Diccionario", body, "diccionario.html", extra_js=js)
 
+LIT_PAGINAS = {
+    "lit-poesia.html": ("Poesía y prosa", "Por qué Owee es buena para la poesía, reglas métricas, formas poéticas, poemas y textos en prosa."),
+    "lit-canciones.html": ("Canciones", "Música y canciones con ritmo y acordes."),
+    "lit-mitos.html": ("Mitos, fábulas y cuentos", "Mitos de creación, fábulas, el libro de los ciclos y los primeros relatos del universo Owee."),
+    "lit-epopeyas.html": ("Epopeyas y leyendas", "Los seis y el vacío, las leyendas de los dioses y el largo regreso de Kefe-nara."),
+    "lit-canticos.html": ("Cánticos con arpa", "Canción de cuna y cánticos para leer con calma, con audio y arpa."),
+    "lit-expresiones.html": ("Expresiones del mundo y de la vida", "Saludos, juramentos, proverbios, caza, deporte, guerra, cortejo, trabajo y vejez."),
+    "lit-modelos.html": ("Modelos de textos", "Carta de presentación, invitación, ensayo y artículos de ciencia, cultura, comercio, ayuda y religión."),
+    "lit-notas.html": ("Notas del autor (interno)", "Composiciones sugeridas, decisiones pendientes y siguientes pasos."),
+}
+
+def lit_pagina(pid):
+    m = re.match(r"(\d+)(?:-(\d+)-)?", pid)
+    a = int(m.group(1)); b = int(m.group(2)) if m.group(2) else None
+    if a in (1, 2, 3, 4, 5, 6): return "lit-poesia.html"
+    if a in (7, 10): return "lit-notas.html"
+    if a == 8: return "lit-canciones.html"
+    if a in (9, 11): return "lit-mitos.html"
+    if a == 12:
+        if b in (5, 6, 7, 8): return "lit-epopeyas.html"
+        if b in (4, 9, 10, 11): return "lit-canticos.html"
+        return "lit-mitos.html"
+    if a in (13, 14): return "lit-expresiones.html"
+    return "lit-modelos.html"
+
 def build_lit(html_body, toc, imprimir=False):
     t = "".join(f'<a class="l{n}" href="#{i}">{esc(x)}</a>' for n, x, i in toc if n in (2, 3))
     ctrl = ('<div class="controls"><span style="color:var(--ink2)">Ver versos como:</span><div class="seg" role="group">'
@@ -815,8 +842,31 @@ def build_lit(html_body, toc, imprimir=False):
 .poema{max-width:none}.poema .v .o{font-size:21pt}h2{break-after:avoid}h3{break-after:avoid}.o{font-size:15pt}td .o{font-size:14pt}</style>"""
         page("literatura-imprimir.html", "Literatura y Poesía (impresión)", cover + html_body, extra_head=css, chrome=False, body_attrs='data-forcemode="ambos"')
         return
-    body = f'{ctrl}<div class="layout"><aside class="toc">{t}</aside><article>{html_body}</article></div>'
-    page("literatura.html", "Literatura y poesía", body, "literatura.html")
+    # la literatura se reparte en paginas por tema; literatura.html es la portada
+    chunks = [c for c in re.split(r'(?=<h[23] id=")', html_body) if c.strip()]
+    paginas = {f: [] for f in LIT_PAGINAS}
+    for c in chunks:
+        m = re.match(r'<h[23] id="([^"]+)"', c)
+        paginas[lit_pagina(m.group(1) if m else "1")].append((m.group(1) if m else "", c))
+    def barra_de(actual):
+        return '<p class="litnav">' + " ".join(f'<a class="chip" href="{f}"' + (' aria-current=page style="background:var(--sel);color:var(--sel-ink)"' if f == actual else "") + f'>{esc(v[0])}</a>' for f, v in LIT_PAGINAS.items() if (f != "lit-notas.html" or not PUBLICO)) + '</p>'
+    cards = []
+    for f, (titulo, desc) in LIT_PAGINAS.items():
+        if f == "lit-notas.html" and PUBLICO: continue
+        ids = paginas[f]
+        obras = [i for i, _ in ids if re.match(r"\d+-\d+", i) or i]
+        cards.append(f'<a class="card" href="{f}"><h3>{esc(titulo)}</h3><p>{esc(desc)}</p><p><span class="chip">{sum(1 for i, _ in ids if i.count("-") >= 1 and re.match(r"\d+-\d+-", i))} textos</span></p></a>')
+    portada = (f'<h1>Literatura y canciones</h1><p>Poemas, mitos, cuentos, epopeyas, cánticos y modelos de textos escritos en Owee. '
+               f'Cada obra se lee en glifos, en romano o en las dos formas; muchas tienen audio.</p>{ctrl}<div class="grid">{"".join(cards)}</div>')
+    page("literatura.html", "Literatura y canciones", portada, "literatura.html")
+    for f, (titulo, desc) in LIT_PAGINAS.items():
+        if f == "lit-notas.html" and PUBLICO: continue
+        cuerpo = "".join(c for _, c in paginas[f])
+        idset = {i for i, _ in paginas[f]}
+        tt = "".join(f'<a class="l{n}" href="#{i}">{esc(x)}</a>' for n, x, i in toc if n in (2, 3) and i in idset)
+        encabezado = f'<h1>{esc(titulo)}</h1><p>{esc(desc)}</p>'
+        body = f'{encabezado}{barra_de(f)}{ctrl}<div class="layout"><aside class="toc">{tt}</aside><article>{cuerpo}</article></div>'
+        page(f, titulo, body, f)
 
 GUIAS = [
     # (archivo, titulo, md, aviso_borrador, pdf_imprimible, activo_nav)
