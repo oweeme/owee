@@ -2314,3 +2314,10 @@ COMPUESTOS += [
  ("kume-raga","catálogo (comercio + fila/lista de productos)",L_IT,"Dinero y comercio"),
  ("luma-beka","leer (percepción + escritura)",L_IT,"Conocimiento, información y tecnología"),
 ]
+
+# L_IT: lote 54, huecos encontrados al traducir el menú del panel de oweeme.com (Fase 4), aprobados por el autor.
+L_IT = "Lote 54 panel (nota, presentación)"
+COMPUESTOS += [
+ ("mena-beka","nota / apunte (memoria + escritura)",L_IT,"Conocimiento, información y tecnología"),
+ ("luma-tabe","presentación / diapositivas (percepción + panel)",L_IT,"Interfaz"),
+]

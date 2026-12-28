@@ -2170,3 +2170,6 @@ dema-gune
 daro-palo
 kume-raga
 luma-beka
+# Aprobadas el 2026-12-28 (lote 54, menú del panel Fase 4 de oweeme.com):
+mena-beka
+luma-tabe

@@ -1,0 +1,4 @@
+owee	espanol	ingles	contexto	seccion
+# Lote 54 (propuesta): huecos encontrados al traducir el menú del panel de oweeme.com (Fase 4, solo barra lateral). Solo compuestos de raíces existentes; se revisaron colisiones exactas contra lexico.tsv y lexico_ciencias.tsv antes de proponer.
+mena-beka	nota / apunte (memoria + escritura; distinto de mena-reka "recordatorio" y lafe-banu "nota/calificación de examen")	note	Panel: sección "Notas"	Conocimiento, información y tecnología
+luma-tabe	presentación / diapositivas (percepción + panel; distinto de loke-tabe "pantalla" y luma-tada-tabe "panel táctil")	presentation slides	Panel: sección "Presentaciones"	Interfaz
