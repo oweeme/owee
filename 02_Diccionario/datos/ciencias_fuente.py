@@ -2297,3 +2297,11 @@ COMPUESTOS += [
  ("dema-bema","complejidad (cantidad de dificultad)",L_IT,"Programación"),
  ("karo-fese","definición (límite de la comprensión)",L_IT,"Enseñanza"),
 ]
+
+# L_IT: lote 52, huecos puntuales para traducir oweeme.com (panel, ofimática propia), aprobados por el autor.
+L_IT = "L_IT"
+COMPUESTOS += [
+ ("daro-rela","colaborador (persona conectada al trabajo de un proyecto)",L_IT,"Negocio"),
+ ("feke-gore-po","widget (herramienta pequeña de interfaz en un panel)",L_IT,"Interfaz"),
+ ("saro-reka-dare","idioma construido / conlang (idioma que se hace adrede)",L_IT,"Lengua"),
+]

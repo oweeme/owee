@@ -1,0 +1,5 @@
+owee	espanol	ingles	contexto	seccion
+# Lote 52 (propuesta): huecos puntuales para traducir oweeme.com (panel, ofimática propia) por concepto, no palabra por palabra. Solo compuestos de raíces existentes; se revisaron colisiones contra lexico.tsv y lexico_ciencias.tsv antes de proponer. Donde una palabra ya existente cubre el concepto (no hace falta una nueva), se deja anotado abajo en vez de inventar.
+daro-rela	colaborador (persona conectada al trabajo de un proyecto; distinto de nara-daro "trabajador" genérico, daro-reme "colega/amistad de trabajo" y daro-saro "empresa")	collaborator	Panel: miembros de un proyecto con acceso	Negocio y proyectos
+feke-gore-po	widget (herramienta pequeña, pieza de interfaz en un panel; distinto de sena-gore-po "icono", que es un signo, no una herramienta)	widget	Panel: piezas del escritorio/paneles	Interfaz
+saro-reka-dare	idioma construido / conlang (idioma hecho adrede, no de evolución natural; usa saro-reka "idioma" + dare "hacer")	constructed language	Página /owee: descripción del propio idioma	Lengua
