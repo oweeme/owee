@@ -2305,3 +2305,12 @@ COMPUESTOS += [
  ("feke-gore-po","widget (herramienta pequeña de interfaz en un panel)",L_IT,"Interfaz"),
  ("saro-reka-dare","idioma construido / conlang (idioma que se hace adrede)",L_IT,"Lengua"),
 ]
+
+# L_IT: lote 53, huecos encontrados al traducir los casos de estudio de oweeme.com (Fase 3), aprobados por el autor.
+L_IT = "Lote 53 casos de estudio (reto, rol, catálogo, leer)"
+COMPUESTOS += [
+ ("dema-gune","reto / desafío (dificultad + fin)",L_IT,"Trabajo"),
+ ("daro-palo","rol (trabajo + parte)",L_IT,"Trabajo"),
+ ("kume-raga","catálogo (comercio + fila/lista de productos)",L_IT,"Dinero y comercio"),
+ ("luma-beka","leer (percepción + escritura)",L_IT,"Conocimiento, información y tecnología"),
+]

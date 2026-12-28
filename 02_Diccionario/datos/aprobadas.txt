@@ -2165,3 +2165,8 @@ karo-fese
 daro-rela
 feke-gore-po
 saro-reka-dare
+# Aprobadas el 2026-12-28 (lote 53, casos de estudio Fase 3 de oweeme.com):
+dema-gune
+daro-palo
+kume-raga
+luma-beka
