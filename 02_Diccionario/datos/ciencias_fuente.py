@@ -139,7 +139,7 @@ COMPUESTOS += [
  # seguridad
  ("sena-fadu","contraseña (signo de seguridad)",INF,SE),("doke-kose","cifrar (datos cerrados)",INF,SE),("doke-bure","descifrar (datos abiertos)",INF,SE),
  # calidad y depuracion
- ("kare-no","error / fallo / fallar / incorrecto (no corrección)",INF,DE),("bomo-kera","depurar (obtener el bug)",INF,DE),("kare-mede","prueba / test / comprobar / verificar (medir la corrección)",INF,DE),
+ ("kare-no","error / fallo / fallar / incorrecto (no corrección)",INF,DE),("bomo-kera","depurar (obtener el bug)",INF,DE),("kare-mede","prueba / test / comprobar / verificar / validar / validación (medir la corrección)",INF,DE),
  # inteligencia artificial
  ("meka-rena","inteligencia artificial (máquina que piensa)",INF,IA),("meka-tase","aprendizaje automático (máquina que aprende)",INF,IA),("doke-fela","datos de entrenamiento (datos que enseñan)",INF,IA),
 ]
@@ -820,7 +820,7 @@ COMPUESTOS += [
 COMPUESTOS += [
  ("beka-seta-po","cuaderno (libro pequeño)",L15,"Escuela y ciudad"),
  ("fela-beka-tabe","pizarra (superficie de escritura para enseñar)",L15,"Escuela y ciudad"),
- ("daro-kuma","oficina (casa de trabajo)",L15,"Escuela y ciudad"),
+ ("daro-kuma","oficina / taller / estudio (casa de trabajo)",L15,"Escuela y ciudad"),
  ("dare-kema-kuma","fábrica (casa de productos hechos)",L15,"Escuela y ciudad"),
  ("kuma-seta-doma","plaza (centro de la ciudad)",L15,"Escuela y ciudad"),
  ("nelo-lena-kore","parque (lugar agradable de plantas)",L15,"Escuela y ciudad"),
@@ -1799,7 +1799,7 @@ COMPUESTOS += [
  ("po-gore","contraer / reducir tamano",L_IT,"Interfaz"),
  ("choma-fena","centrar",L_IT,"Interfaz"),
  ("tulupo-dare","liberar",L_IT,"Interfaz"),
- ("telo-pode","dinamico",L_IT,"Interfaz"),
+ ("telo-pode","dinamico / flexible / adaptable",L_IT,"Interfaz"),
  ("telo-bema","variacion",L_IT,"Interfaz"),
  ("sena-sone","subtitulo",L_IT,"Interfaz"),
  ("loka-palo","segmento",L_IT,"Interfaz"),
@@ -2156,4 +2156,38 @@ COMPUESTOS += [
  ("daro-ba","despido / despedir (sacar del trabajo)",L_IT,"Trabajo"),
  ("fusu-sule-po","siesta (sueño menor del día)",L_IT,"Vida diaria"),
  ("kuma-nara","anfitrión (persona de la casa)",L_IT,"Vida diaria"),
+]
+
+# L_IT: generado con analizar_it.py desde propuestas (contexto = dominio en que se usa). Compuestos de 2-3 elementos con raíces existentes.
+L_IT = "L_IT"
+COMPUESTOS += [
+ ("dore-rela","estructura / arquitectura (forma de las uniones)",L_IT,"Negocio"),
+ ("dore-nara","arquitecto / diseñador (persona de la forma)",L_IT,"Negocio"),
+ ("dure-palo","etapa / fase (parte de la duración)",L_IT,"Negocio"),
+ ("dure-pota","hito (punto de la duración)",L_IT,"Negocio"),
+ ("pado-fedo","anticipo / depósito inicial (pago del comienzo)",L_IT,"Negocio"),
+ ("tera-sora","cronograma (secuencia de tiempo)",L_IT,"Negocio"),
+ ("kare-dese","aprobar / aprobación (decisión correcta)",L_IT,"Negocio"),
+ ("pado-pema","lanzar / lanzamiento (dar comienzo)",L_IT,"Negocio"),
+ ("pado-nara","fundador (persona del comienzo)",L_IT,"Negocio"),
+ ("reme-duma-nara","visitante (persona que visita)",L_IT,"Negocio"),
+ ("daro-pema","contratar / emplear (dar trabajo)",L_IT,"Negocio"),
+ ("so-bade","independiente (sin autoridad)",L_IT,"Negocio"),
+ ("rela-mude","integrado / integrar (unión completa)",L_IT,"Negocio"),
+ ("daro-lare","profesional / experto (trabajo y saber)",L_IT,"Negocio"),
+ ("suma-lare","experiencia (saber de la vida)",L_IT,"Negocio"),
+ ("tare-tera","tiempo real / en vivo (tiempo verdadero)",L_IT,"Negocio"),
+ ("daro-kopa","portafolio (contenedor de trabajos)",L_IT,"Negocio"),
+ ("daro-tabe","tablero de tareas / kanban (superficie de trabajo)",L_IT,"Negocio"),
+ ("seta-gade","categoría / rubro (conjunto de identidad)",L_IT,"Negocio"),
+ ("mora-bema","asistencia (cuenta de presencia)",L_IT,"Negocio"),
+ ("bado-mede","cotización / estimar el costo (medir el valor)",L_IT,"Negocio"),
+ ("feke-reka","jerga técnica (comunicación de herramienta)",L_IT,"Negocio"),
+ ("pa-fere","usualmente / a menudo (más frecuencia)",L_IT,"Negocio"),
+ ("nado-gade","credenciales (acceso de identidad)",L_IT,"Negocio"),
+ ("rela-nara","intermediario (persona de conexión)",L_IT,"Negocio"),
+ ("sape-nufa","instantáneo / inmediato (velocidad infinita)",L_IT,"Negocio"),
+ ("tare-dese","compromiso (decisión verdadera)",L_IT,"Negocio"),
+ ("doke-kume","prueba de entrega / intercambio de datos (intercambio de información)",L_IT,"Negocio"),
+ ("du-saro-reka","bilingüe (de dos idiomas)",L_IT,"Negocio"),
 ]

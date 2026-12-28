@@ -554,7 +554,7 @@ doke-kose	doke-kose	construcción	cifrar (datos cerrados)	APROBADA	Seguridad	Inf
 doke-bure	doke-bure	construcción	descifrar (datos abiertos)	APROBADA	Seguridad	Informática	
 kare-no	kare-no	construcción	error / fallo / fallar / incorrecto (no corrección)	APROBADA	Calidad y depuración	Informática	
 bomo-kera	bomo-kera	construcción	depurar (obtener el bug)	APROBADA	Calidad y depuración	Informática	
-kare-mede	kare-mede	construcción	prueba / test / comprobar / verificar (medir la corrección)	APROBADA	Calidad y depuración	Informática	
+kare-mede	kare-mede	construcción	prueba / test / comprobar / verificar / validar / validación (medir la corrección)	APROBADA	Calidad y depuración	Informática	
 meka-rena	meka-rena	construcción	inteligencia artificial (máquina que piensa)	APROBADA	Inteligencia artificial	Informática	
 meka-tase	meka-tase	construcción	aprendizaje automático (máquina que aprende)	APROBADA	Inteligencia artificial	Informática	
 doke-fela	doke-fela	construcción	datos de entrenamiento (datos que enseñan)	APROBADA	Inteligencia artificial	Informática	
@@ -1229,7 +1229,7 @@ doma-faro	doma-faro	construcción	ánimo (fuerza del corazón)	APROBADA	Emocione
 sule-soma	sule-soma	construcción	sueño / soñar (idea de dormir)	APROBADA	Emociones y salud	Ampliación diaria (lote 15)	
 beka-seta-po	beka-seta-po	construcción	cuaderno (libro pequeño)	APROBADA	Escuela y ciudad	Ampliación diaria (lote 15)	
 fela-beka-tabe	fela-beka-tabe	construcción	pizarra (superficie de escritura para enseñar)	APROBADA	Escuela y ciudad	Ampliación diaria (lote 15)	
-daro-kuma	daro-kuma	construcción	oficina (casa de trabajo)	APROBADA	Escuela y ciudad	Ampliación diaria (lote 15)	
+daro-kuma	daro-kuma	construcción	oficina / taller / estudio (casa de trabajo)	APROBADA	Escuela y ciudad	Ampliación diaria (lote 15)	
 dare-kema-kuma	dare-kema-kuma	construcción	fábrica (casa de productos hechos)	APROBADA	Escuela y ciudad	Ampliación diaria (lote 15)	
 kuma-seta-doma	kuma-seta-doma	construcción	plaza (centro de la ciudad)	APROBADA	Escuela y ciudad	Ampliación diaria (lote 15)	
 nelo-lena-kore	nelo-lena-kore	construcción	parque (lugar agradable de plantas)	APROBADA	Escuela y ciudad	Ampliación diaria (lote 15)	
@@ -1879,7 +1879,7 @@ kema-duma	kema-duma	construcción	transporte	APROBADA	Interfaz	L_IT
 po-gore	po-gore	construcción	contraer / reducir tamano	APROBADA	Interfaz	L_IT	
 choma-fena	choma-fena	construcción	centrar	APROBADA	Interfaz	L_IT	
 tulupo-dare	tulupo-dare	construcción	liberar	APROBADA	Interfaz	L_IT	
-telo-pode	telo-pode	construcción	dinamico	APROBADA	Interfaz	L_IT	
+telo-pode	telo-pode	construcción	dinamico / flexible / adaptable	APROBADA	Interfaz	L_IT	
 telo-bema	telo-bema	construcción	variacion	APROBADA	Interfaz	L_IT	
 sena-sone	sena-sone	construcción	subtitulo	APROBADA	Interfaz	L_IT	
 loka-palo	loka-palo	construcción	segmento	APROBADA	Interfaz	L_IT	
@@ -2150,3 +2150,32 @@ go-duma	go-duma	construcción	ascenso / ascender (movimiento hacia arriba)	APROB
 daro-ba	daro-ba	construcción	despido / despedir (sacar del trabajo)	APROBADA	Trabajo	L_IT	
 fusu-sule-po	fusu-sule-po	construcción	siesta (sueño menor del día)	APROBADA	Vida diaria	L_IT	
 kuma-nara	kuma-nara	construcción	anfitrión (persona de la casa)	APROBADA	Vida diaria	L_IT	
+dore-rela	dore-rela	construcción	estructura / arquitectura (forma de las uniones)	VERIFICADA	Negocio	L_IT	
+dore-nara	dore-nara	construcción	arquitecto / diseñador (persona de la forma)	VERIFICADA	Negocio	L_IT	
+dure-palo	dure-palo	construcción	etapa / fase (parte de la duración)	VERIFICADA	Negocio	L_IT	
+dure-pota	dure-pota	construcción	hito (punto de la duración)	VERIFICADA	Negocio	L_IT	
+pado-fedo	pado-fedo	construcción	anticipo / depósito inicial (pago del comienzo)	VERIFICADA	Negocio	L_IT	
+tera-sora	tera-sora	construcción	cronograma (secuencia de tiempo)	VERIFICADA	Negocio	L_IT	
+kare-dese	kare-dese	construcción	aprobar / aprobación (decisión correcta)	VERIFICADA	Negocio	L_IT	
+pado-pema	pado-pema	construcción	lanzar / lanzamiento (dar comienzo)	VERIFICADA	Negocio	L_IT	
+pado-nara	pado-nara	construcción	fundador (persona del comienzo)	VERIFICADA	Negocio	L_IT	
+reme-duma-nara	reme-duma-nara	construcción	visitante (persona que visita)	VERIFICADA	Negocio	L_IT	
+daro-pema	daro-pema	construcción	contratar / emplear (dar trabajo)	VERIFICADA	Negocio	L_IT	
+so-bade	so-bade	construcción	independiente (sin autoridad)	VERIFICADA	Negocio	L_IT	
+rela-mude	rela-mude	construcción	integrado / integrar (unión completa)	VERIFICADA	Negocio	L_IT	
+daro-lare	daro-lare	construcción	profesional / experto (trabajo y saber)	VERIFICADA	Negocio	L_IT	
+suma-lare	suma-lare	construcción	experiencia (saber de la vida)	VERIFICADA	Negocio	L_IT	
+tare-tera	tare-tera	construcción	tiempo real / en vivo (tiempo verdadero)	VERIFICADA	Negocio	L_IT	
+daro-kopa	daro-kopa	construcción	portafolio (contenedor de trabajos)	VERIFICADA	Negocio	L_IT	
+daro-tabe	daro-tabe	construcción	tablero de tareas / kanban (superficie de trabajo)	VERIFICADA	Negocio	L_IT	
+seta-gade	seta-gade	construcción	categoría / rubro (conjunto de identidad)	VERIFICADA	Negocio	L_IT	
+mora-bema	mora-bema	construcción	asistencia (cuenta de presencia)	VERIFICADA	Negocio	L_IT	
+bado-mede	bado-mede	construcción	cotización / estimar el costo (medir el valor)	VERIFICADA	Negocio	L_IT	
+feke-reka	feke-reka	construcción	jerga técnica (comunicación de herramienta)	VERIFICADA	Negocio	L_IT	
+pa-fere	pa-fere	construcción	usualmente / a menudo (más frecuencia)	VERIFICADA	Negocio	L_IT	
+nado-gade	nado-gade	construcción	credenciales (acceso de identidad)	VERIFICADA	Negocio	L_IT	
+rela-nara	rela-nara	construcción	intermediario (persona de conexión)	VERIFICADA	Negocio	L_IT	
+sape-nufa	sape-nufa	construcción	instantáneo / inmediato (velocidad infinita)	VERIFICADA	Negocio	L_IT	
+tare-dese	tare-dese	construcción	compromiso (decisión verdadera)	VERIFICADA	Negocio	L_IT	
+doke-kume	doke-kume	construcción	prueba de entrega / intercambio de datos (intercambio de información)	VERIFICADA	Negocio	L_IT	
+du-saro-reka	du-saro-reka	construcción	bilingüe (de dos idiomas)	VERIFICADA	Negocio	L_IT	
