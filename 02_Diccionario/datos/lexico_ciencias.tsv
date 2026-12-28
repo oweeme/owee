@@ -2150,32 +2150,32 @@ go-duma	go-duma	construcción	ascenso / ascender (movimiento hacia arriba)	APROB
 daro-ba	daro-ba	construcción	despido / despedir (sacar del trabajo)	APROBADA	Trabajo	L_IT	
 fusu-sule-po	fusu-sule-po	construcción	siesta (sueño menor del día)	APROBADA	Vida diaria	L_IT	
 kuma-nara	kuma-nara	construcción	anfitrión (persona de la casa)	APROBADA	Vida diaria	L_IT	
-dore-rela	dore-rela	construcción	estructura / arquitectura (forma de las uniones)	VERIFICADA	Negocio	L_IT	
-dore-nara	dore-nara	construcción	arquitecto / diseñador (persona de la forma)	VERIFICADA	Negocio	L_IT	
-dure-palo	dure-palo	construcción	etapa / fase (parte de la duración)	VERIFICADA	Negocio	L_IT	
-dure-pota	dure-pota	construcción	hito (punto de la duración)	VERIFICADA	Negocio	L_IT	
-pado-fedo	pado-fedo	construcción	anticipo / depósito inicial (pago del comienzo)	VERIFICADA	Negocio	L_IT	
-tera-sora	tera-sora	construcción	cronograma (secuencia de tiempo)	VERIFICADA	Negocio	L_IT	
-kare-dese	kare-dese	construcción	aprobar / aprobación (decisión correcta)	VERIFICADA	Negocio	L_IT	
-pado-pema	pado-pema	construcción	lanzar / lanzamiento (dar comienzo)	VERIFICADA	Negocio	L_IT	
-pado-nara	pado-nara	construcción	fundador (persona del comienzo)	VERIFICADA	Negocio	L_IT	
-reme-duma-nara	reme-duma-nara	construcción	visitante (persona que visita)	VERIFICADA	Negocio	L_IT	
-daro-pema	daro-pema	construcción	contratar / emplear (dar trabajo)	VERIFICADA	Negocio	L_IT	
-so-bade	so-bade	construcción	independiente (sin autoridad)	VERIFICADA	Negocio	L_IT	
-rela-mude	rela-mude	construcción	integrado / integrar (unión completa)	VERIFICADA	Negocio	L_IT	
-daro-lare	daro-lare	construcción	profesional / experto (trabajo y saber)	VERIFICADA	Negocio	L_IT	
-suma-lare	suma-lare	construcción	experiencia (saber de la vida)	VERIFICADA	Negocio	L_IT	
-tare-tera	tare-tera	construcción	tiempo real / en vivo (tiempo verdadero)	VERIFICADA	Negocio	L_IT	
-daro-kopa	daro-kopa	construcción	portafolio (contenedor de trabajos)	VERIFICADA	Negocio	L_IT	
-daro-tabe	daro-tabe	construcción	tablero de tareas / kanban (superficie de trabajo)	VERIFICADA	Negocio	L_IT	
-seta-gade	seta-gade	construcción	categoría / rubro (conjunto de identidad)	VERIFICADA	Negocio	L_IT	
-mora-bema	mora-bema	construcción	asistencia (cuenta de presencia)	VERIFICADA	Negocio	L_IT	
-bado-mede	bado-mede	construcción	cotización / estimar el costo (medir el valor)	VERIFICADA	Negocio	L_IT	
-feke-reka	feke-reka	construcción	jerga técnica (comunicación de herramienta)	VERIFICADA	Negocio	L_IT	
-pa-fere	pa-fere	construcción	usualmente / a menudo (más frecuencia)	VERIFICADA	Negocio	L_IT	
-nado-gade	nado-gade	construcción	credenciales (acceso de identidad)	VERIFICADA	Negocio	L_IT	
-rela-nara	rela-nara	construcción	intermediario (persona de conexión)	VERIFICADA	Negocio	L_IT	
-sape-nufa	sape-nufa	construcción	instantáneo / inmediato (velocidad infinita)	VERIFICADA	Negocio	L_IT	
-tare-dese	tare-dese	construcción	compromiso (decisión verdadera)	VERIFICADA	Negocio	L_IT	
-doke-kume	doke-kume	construcción	prueba de entrega / intercambio de datos (intercambio de información)	VERIFICADA	Negocio	L_IT	
-du-saro-reka	du-saro-reka	construcción	bilingüe (de dos idiomas)	VERIFICADA	Negocio	L_IT	
+dore-rela	dore-rela	construcción	estructura / arquitectura (forma de las uniones)	APROBADA	Negocio	L_IT	
+dore-nara	dore-nara	construcción	arquitecto / diseñador (persona de la forma)	APROBADA	Negocio	L_IT	
+dure-palo	dure-palo	construcción	etapa / fase (parte de la duración)	APROBADA	Negocio	L_IT	
+dure-pota	dure-pota	construcción	hito (punto de la duración)	APROBADA	Negocio	L_IT	
+pado-fedo	pado-fedo	construcción	anticipo / depósito inicial (pago del comienzo)	APROBADA	Negocio	L_IT	
+tera-sora	tera-sora	construcción	cronograma (secuencia de tiempo)	APROBADA	Negocio	L_IT	
+kare-dese	kare-dese	construcción	aprobar / aprobación (decisión correcta)	APROBADA	Negocio	L_IT	
+pado-pema	pado-pema	construcción	lanzar / lanzamiento (dar comienzo)	APROBADA	Negocio	L_IT	
+pado-nara	pado-nara	construcción	fundador (persona del comienzo)	APROBADA	Negocio	L_IT	
+reme-duma-nara	reme-duma-nara	construcción	visitante (persona que visita)	APROBADA	Negocio	L_IT	
+daro-pema	daro-pema	construcción	contratar / emplear (dar trabajo)	APROBADA	Negocio	L_IT	
+so-bade	so-bade	construcción	independiente (sin autoridad)	APROBADA	Negocio	L_IT	
+rela-mude	rela-mude	construcción	integrado / integrar (unión completa)	APROBADA	Negocio	L_IT	
+daro-lare	daro-lare	construcción	profesional / experto (trabajo y saber)	APROBADA	Negocio	L_IT	
+suma-lare	suma-lare	construcción	experiencia (saber de la vida)	APROBADA	Negocio	L_IT	
+tare-tera	tare-tera	construcción	tiempo real / en vivo (tiempo verdadero)	APROBADA	Negocio	L_IT	
+daro-kopa	daro-kopa	construcción	portafolio (contenedor de trabajos)	APROBADA	Negocio	L_IT	
+daro-tabe	daro-tabe	construcción	tablero de tareas / kanban (superficie de trabajo)	APROBADA	Negocio	L_IT	
+seta-gade	seta-gade	construcción	categoría / rubro (conjunto de identidad)	APROBADA	Negocio	L_IT	
+mora-bema	mora-bema	construcción	asistencia (cuenta de presencia)	APROBADA	Negocio	L_IT	
+bado-mede	bado-mede	construcción	cotización / estimar el costo (medir el valor)	APROBADA	Negocio	L_IT	
+feke-reka	feke-reka	construcción	jerga técnica (comunicación de herramienta)	APROBADA	Negocio	L_IT	
+pa-fere	pa-fere	construcción	usualmente / a menudo (más frecuencia)	APROBADA	Negocio	L_IT	
+nado-gade	nado-gade	construcción	credenciales (acceso de identidad)	APROBADA	Negocio	L_IT	
+rela-nara	rela-nara	construcción	intermediario (persona de conexión)	APROBADA	Negocio	L_IT	
+sape-nufa	sape-nufa	construcción	instantáneo / inmediato (velocidad infinita)	APROBADA	Negocio	L_IT	
+tare-dese	tare-dese	construcción	compromiso (decisión verdadera)	APROBADA	Negocio	L_IT	
+doke-kume	doke-kume	construcción	prueba de entrega / intercambio de datos (intercambio de información)	APROBADA	Negocio	L_IT	
+du-saro-reka	du-saro-reka	construcción	bilingüe (de dos idiomas)	APROBADA	Negocio	L_IT	
