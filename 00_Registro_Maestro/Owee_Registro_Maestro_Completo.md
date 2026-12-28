@@ -1960,3 +1960,15 @@ Por petición del autor (referencia: el widget «Meka» de su sitio personal), R
 ## §149. Reme: pestaña «Mis notas», 2026-12-16
 
 El widget de Reme tiene dos pestañas: **Reme** (preguntas) y **Mis notas**. Las notas se escriben en romano o en glifos (botones Romano / Glifos; en modo glifos el texto se convierte a romano con `Owee.toRoman`), se guardan **siempre en romano** y solo en el navegador (`localStorage`, clave `reme-notas`), con varias notas, borrar y descargar `.txt`; una vista previa muestra la otra forma (glifos o romano). Probado en Chrome real: escribir en romano, ver los glifos, escribir con glifos y recuperar el romano, nueva nota, cambiar de pestaña.
+
+## §150. CLI `owee` 0.1 (fases 1 y 2), 2026-12-16
+
+Nueva carpeta `09_CLI/`: terminal en Owee sobre el bash real. Se teclea en romano y se ve en glifos al instante (`owee/editor.py`); las órdenes se escriben en orden SOV y se traducen a órdenes reales (`owee/ordenes.py`, 26 órdenes, todas con palabras del léxico); los nombres de archivo se guardan en romano y se muestran adaptados por el sonido; la salida se muestra en glifos con una traducción básica de errores (`owee/salida.py`). Subcomandos: `owee frase`, `owee roman`, `owee dic`. Pruebas en `09_CLI/tests`. Pendiente: fases 3 a 8 (salida con plantillas, editor tipo nano, red, ayuda, empaquetado, modo sin fuente). Para ver los glifos hace falta la fuente Owee instalada y elegida en la terminal.
+
+## §151. Lotes 49, 50 y 51, 2026-12-28
+
+Tres lotes aprobados por el autor (2134 palabras aprobadas): **49** negocio y proyectos (29, para poder describir un servicio de software); **50** religión (en tono descriptivo y neutral), India, comercio y ONG (52); **51** matemáticas, física, programación y enseñanza (44). Criterio del autor para religiones: no hay palabra distinta para «dios único» (se usa `fonu-kema` con `be-mora` solo dentro de lo que esa cultura cree) y «sacrificio» no tiene forma universal (ofrenda de animal `ruma-noke-pema`, entrega por amor `lore-pema`, renuncia `nume-nuse`, ofrenda `noke-pema`). Glosas ampliadas: `kare-mede` (validar), `telo-pode` (flexible), `daro-kuma` (taller / estudio), `fonu-kema-kuma` (templo / sinagoga), `tase-nara` (discípulo), `kore-fese` (frontera), `kado-pota` (vértice).
+
+## §152. Guía de textos de enseñanza y modelos de textos, 2026-12-28
+
+`03_Material_Ensenanza/Guia_Textos_de_Ensenanza_0.1.md`: modelos de enunciado, definición, teorema, demostración, solución, lectura de fórmulas, experimento y código. En la Literatura (0.5), nuevo **§15 Modelos de textos**: carta de presentación, invitación, ensayo, y artículos de ciencia, cultura (epopeya de la India), comercio (seda), humanitario y religión (descriptivo).

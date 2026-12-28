@@ -1935,3 +1935,119 @@ pu-reme
 ```
 
 *la vejez: se recibe saber // la muerte: silencio / la vida existe / hasta la próxima.* Al morir una persona, no se dice nada: se calla, se afirma la vida y se dice `pu-reme`.
+
+## 15. Modelos de textos
+
+*Plantillas cortas para escribir cartas, ensayos y artículos en Owee. Se copia la forma y se cambia el contenido. Mismas reglas de siempre: palabras existentes, frases cortas, una sola marca de tiempo por texto. En los artículos sobre culturas y religiones reales se atribuye lo que cree cada comunidad («ellos piensan…») y no se afirma nada propio. Los nombres propios se escriben por el sonido.*
+
+### 15.1 Carta de presentación
+
+Forma: saludo, quién soy, qué sé hacer, qué deseo, despedida.
+
+```owee
+lena-fusu, galo-naro
+me Lara
+me mado-nara
+me daro lare, me tase nume
+tune daro bo, me galo pode
+me tune naro bo mora nume
+gura-lena, Lara
+```
+
+*Buenos días, equipo de ayuda. Yo soy Lara. Soy programadora. Sé trabajar y deseo aprender. En vuestro trabajo puedo ayudar. Deseo estar en vuestro grupo. Gracias, Lara.* La carta no pide: dice qué se puede dar (`galo pode`) y qué se desea.
+
+### 15.2 Invitación
+
+```owee
+nosho-pedobo
+me tune pedobo
+Lara nosho bo, tune le mora ka
+fame re lenapu mora
+```
+
+*Invitación de cumpleaños. Os invito. En el cumpleaños de Lara, ¿estaréis cerca? Habrá comida y canción.*
+
+### 15.3 Ensayo breve: la amistad
+
+Forma: tesis, razón, ejemplo, contraste, cierre.
+
+```owee
+reme
+reme se kuma ba
+kasu: reme bo, dune malo
+me reme gura, me lena mude
+balo reme no, nara lu mora
+reme dare, kuma dare
+```
+
+*La amistad. La amistad es un hogar fuera de casa. Porque en la amistad el sentir es calma. Yo recibo amistad y estoy lleno de agrado. Pero sin amistad, la persona está lejos. Hacer amistad es hacer hogar.*
+
+### 15.4 Artículo de ciencia: el ciclo del agua
+
+Forma: título, un hecho por línea, el hecho final cierra el ciclo.
+
+```owee
+suna-kelo
+sade suna fure pa dare
+suna boga kuna to duma
+kuna bo, suna luda dore
+suna taro to gu duma
+kelo gune no
+```
+
+*El ciclo del agua. El sol sube la temperatura del agua. El agua en forma de gas va hacia el cielo. En el cielo se forma agua líquida. El agua cae a la tierra. El ciclo no termina.*
+
+### 15.5 Artículo de cultura: la epopeya de la India
+
+Se atribuye cada creencia a quien la tiene (`rane rena`).
+
+```owee
+putubo-reka
+Enedea saro bo, putubo-reka mora
+putubo pe kuma-lu-duma
+fagosu putubo gusha delo-lu-duma
+putubo gusha pu-kelo-kera
+rane rena: pelo-foma putubo galo
+```
+
+*La epopeya. En la comunidad de la India existe la epopeya. El héroe se alejó de su hogar. Un guerrero se llevó a su esposa. El héroe la rescata. Ellos piensan: el deber ayuda al héroe.* (`pe` marca el pasado una sola vez; el resto del relato queda en presente narrativo.)
+
+### 15.6 Artículo de comercio: la seda
+
+```owee
+danufu-bume
+Chena saro bo, danufu-bume dare
+kume-kema ba duma
+fese-nado-kuma bo, fese-nado-fedo fedo
+kema-duma-mado kume pode
+```
+
+*La seda. En la comunidad de China se hace seda. La mercancía sale hacia afuera. En la aduana se paga el arancel. La logística hace posible el comercio.*
+
+### 15.7 Artículo humanitario: la ayuda
+
+```owee
+nara-galo
+so-kuma-nara galo moke
+nume-galo-nara daro
+so-fedo-pema galo pema
+fedo-kopa, galo-kuma re fame kefe
+galo-gura-nara suma mora
+```
+
+*La ayuda humanitaria. La persona sin hogar necesita ayuda. El voluntario trabaja. La donación da ayuda. Los fondos sostienen el albergue y la comida. La persona que recibe ayuda vive.*
+
+### 15.8 Artículo de religión (descriptivo): los libros sagrados
+
+Forma neutral: se dice lo que hacen y lo que creen, sin afirmar nada.
+
+```owee
+fonu-beka
+Tora se fonu-beka
+Bebelea se fonu-beka
+rane rena: fonu-kema reka bo mora
+fonu-naro lodu, fonu-fusu bo
+rane fonu-kema-reka
+```
+
+*Los libros sagrados. La Torá es un libro sagrado. La Biblia es un libro sagrado. Ellos piensan: en ellos existe la palabra de su dios. La comunidad lee en los días sagrados. Ellos rezan.*
