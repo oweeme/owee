@@ -2119,7 +2119,7 @@ loka-palo	segment
 loka-dare	draw a line
 pa-fena	add
 taro-dore	landscape
-kado-pota	corner
+kado-pota	corner / vertex
 so-gune	continuous
 rela-fena	link
 dore-reka	describe
@@ -2464,3 +2464,47 @@ fedo-kopa	funds
 galo-gura-nara	beneficiary
 daro-sora	campaign
 pelo-daro	mission
+banu-fese	integer
+kebu-banu	multiple
+faku-banu	divisor
+selo-loka	circumference
+selo-dase	diameter
+fese-mede	perimeter
+se-tora	parallel
+kare-tora-telo	right angle
+se-dore	symmetry
+tare-soma	theorem
+soma-reka	proposition
+tare-loke-pema	to prove
+pado-tare	axiom
+ke-soma	hypothesis
+mata-banu	determinant
+se-no-rebo	inequality
+teda-seta	polynomial
+loka-rata	slope
+se-palo	intersection
+seta-palo	subset
+raga-bema	combinatorics
+raga-telo	permutation
+desa-mede	variance
+desa-mede-raku	standard deviation
+selo-bola	sphere
+se-kado-bola	cube
+kado-pota-loka	diagonal
+balo-dare	inverse
+pa-cho	positive
+magu-kema	magnet
+kelo-duma-kema	pendulum
+lema-kema	spring
+tada-faro	collision
+pose-rela	relativity
+kedo-palo	quantum
+salo-kedo	photon
+shome-enu	thermodynamics
+mede-sufugo	uncertainty
+lare-dare-kuma	laboratory
+gade-kelo	recursion
+tare-bado	boolean
+go-seta	stack
+dema-bema	complexity
+karo-fese	definition

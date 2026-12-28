@@ -1886,7 +1886,7 @@ loka-palo	loka-palo	construcción	segmento	APROBADA	Interfaz	L_IT
 loka-dare	loka-dare	construcción	trazar	APROBADA	Interfaz	L_IT	
 pa-fena	pa-fena	construcción	agregar / anadir	APROBADA	Interfaz	L_IT	
 taro-dore	taro-dore	construcción	paisaje	APROBADA	Interfaz	L_IT	
-kado-pota	kado-pota	construcción	esquina	APROBADA	Interfaz	L_IT	
+kado-pota	kado-pota	construcción	esquina / vértice	APROBADA	Interfaz	L_IT	
 so-gune	so-gune	construcción	continuo	APROBADA	Interfaz	L_IT	
 rela-fena	rela-fena	construcción	vincular / enlazar	APROBADA	Interfaz	L_IT	
 dore-reka	dore-reka	construcción	describir (comunicar la forma)	APROBADA	Interfaz	L_IT	
@@ -2231,3 +2231,47 @@ fedo-kopa	fedo-kopa	construcción	fondos / fondo común (contenedor de pago)	APR
 galo-gura-nara	galo-gura-nara	construcción	beneficiario/a (persona que recibe ayuda)	APROBADA	Cultura y comercio	L_IT	
 daro-sora	daro-sora	construcción	campaña (secuencia de trabajo)	APROBADA	Cultura y comercio	L_IT	
 pelo-daro	pelo-daro	construcción	misión / encargo (trabajo del deber)	APROBADA	Cultura y comercio	L_IT	
+banu-fese	banu-fese	construcción	entero / número entero (número completo)	VERIFICADA	Matemáticas	L_IT	
+kebu-banu	kebu-banu	construcción	múltiplo (número de multiplicación)	VERIFICADA	Matemáticas	L_IT	
+faku-banu	faku-banu	construcción	divisor (número de división)	VERIFICADA	Matemáticas	L_IT	
+selo-loka	selo-loka	construcción	circunferencia (línea del círculo)	VERIFICADA	Matemáticas	L_IT	
+selo-dase	selo-dase	construcción	diámetro (distancia del círculo)	VERIFICADA	Matemáticas	L_IT	
+fese-mede	fese-mede	construcción	perímetro (medida del límite)	VERIFICADA	Matemáticas	L_IT	
+se-tora	se-tora	construcción	paralelo (misma dirección)	VERIFICADA	Matemáticas	L_IT	
+kare-tora-telo	kare-tora-telo	construcción	ángulo recto / perpendicular (cambio de dirección correcto)	VERIFICADA	Matemáticas	L_IT	
+se-dore	se-dore	construcción	simetría (forma igual)	VERIFICADA	Matemáticas	L_IT	
+tare-soma	tare-soma	construcción	teorema (idea verdadera)	VERIFICADA	Matemáticas	L_IT	
+soma-reka	soma-reka	construcción	proposición (idea comunicada)	VERIFICADA	Matemáticas	L_IT	
+tare-loke-pema	tare-loke-pema	construcción	demostrar / demostración (dar a ver la verdad)	VERIFICADA	Matemáticas	L_IT	
+pado-tare	pado-tare	construcción	axioma / postulado (verdad del comienzo)	VERIFICADA	Matemáticas	L_IT	
+ke-soma	ke-soma	construcción	hipótesis / conjetura (idea condicional)	VERIFICADA	Matemáticas	L_IT	
+mata-banu	mata-banu	construcción	determinante (número de la matriz)	VERIFICADA	Matemáticas	L_IT	
+se-no-rebo	se-no-rebo	construcción	desigualdad / inecuación (expresión sin igualdad)	VERIFICADA	Matemáticas	L_IT	
+teda-seta	teda-seta	construcción	polinomio (conjunto de términos)	VERIFICADA	Matemáticas	L_IT	
+loka-rata	loka-rata	construcción	pendiente (razón de la línea)	VERIFICADA	Matemáticas	L_IT	
+se-palo	se-palo	construcción	intersección / parte común (parte igual)	VERIFICADA	Matemáticas	L_IT	
+seta-palo	seta-palo	construcción	subconjunto (parte del conjunto)	VERIFICADA	Matemáticas	L_IT	
+raga-bema	raga-bema	construcción	combinatoria (cantidad de órdenes)	VERIFICADA	Matemáticas	L_IT	
+raga-telo	raga-telo	construcción	permutación (cambio de orden)	VERIFICADA	Matemáticas	L_IT	
+desa-mede	desa-mede	construcción	varianza (medida de la dispersión)	VERIFICADA	Matemáticas	L_IT	
+desa-mede-raku	desa-mede-raku	construcción	desviación estándar (raíz de la medida de dispersión)	VERIFICADA	Matemáticas	L_IT	
+selo-bola	selo-bola	construcción	esfera (círculo con volumen)	VERIFICADA	Matemáticas	L_IT	
+se-kado-bola	se-kado-bola	construcción	cubo (volumen de lados iguales)	VERIFICADA	Matemáticas	L_IT	
+kado-pota-loka	kado-pota-loka	construcción	diagonal (línea entre esquinas)	VERIFICADA	Matemáticas	L_IT	
+balo-dare	balo-dare	construcción	inverso / contrario (hacer lo contrario)	VERIFICADA	Matemáticas	L_IT	
+pa-cho	pa-cho	construcción	positivo (más que cero)	VERIFICADA	Matemáticas	L_IT	
+magu-kema	magu-kema	construcción	imán (objeto del magnetismo)	VERIFICADA	Física	L_IT	
+kelo-duma-kema	kelo-duma-kema	construcción	péndulo (objeto del movimiento cíclico)	VERIFICADA	Física	L_IT	
+lema-kema	lema-kema	construcción	resorte (objeto elástico)	VERIFICADA	Física	L_IT	
+tada-faro	tada-faro	construcción	choque / colisión (contacto con fuerza)	VERIFICADA	Física	L_IT	
+pose-rela	pose-rela	construcción	relatividad (relación entre posiciones)	VERIFICADA	Física	L_IT	
+kedo-palo	kedo-palo	construcción	cuanto / cuántico (parte unitaria)	VERIFICADA	Física	L_IT	
+salo-kedo	salo-kedo	construcción	fotón (unidad de luz)	VERIFICADA	Física	L_IT	
+shome-enu	shome-enu	construcción	termodinámica (calor y energía)	VERIFICADA	Física	L_IT	
+mede-sufugo	mede-sufugo	construcción	incertidumbre de la medida (medida quizás)	VERIFICADA	Física	L_IT	
+lare-dare-kuma	lare-dare-kuma	construcción	laboratorio (casa del experimento)	VERIFICADA	Física	L_IT	
+gade-kelo	gade-kelo	construcción	recursión / recursivo (ciclo sobre sí mismo)	VERIFICADA	Programación	L_IT	
+tare-bado	tare-bado	construcción	booleano / valor de verdad (valor verdadero o falso)	VERIFICADA	Programación	L_IT	
+go-seta	go-seta	construcción	pila (conjunto apilado)	VERIFICADA	Programación	L_IT	
+dema-bema	dema-bema	construcción	complejidad (cantidad de dificultad)	VERIFICADA	Programación	L_IT	
+karo-fese	karo-fese	construcción	definición (límite de la comprensión)	VERIFICADA	Enseñanza	L_IT	

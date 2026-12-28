@@ -3019,3 +3019,60 @@ encargo	mission
 discípulo	disciple
 sinagoga	synagogue
 templo	temple
+entero	integer
+número entero	integer
+múltiplo	multiple
+divisor	divisor
+circunferencia	circumference
+diámetro	diameter
+perímetro	perimeter
+paralelo	parallel
+ángulo recto	right angle
+perpendicular	right angle
+simetría	symmetry
+teorema	theorem
+proposición	proposition
+demostrar	to prove
+demostración	to prove
+axioma	axiom
+postulado	axiom
+hipótesis	hypothesis
+conjetura	hypothesis
+determinante	determinant
+desigualdad	inequality
+inecuación	inequality
+polinomio	polynomial
+pendiente	slope
+intersección	intersection
+parte común	intersection
+subconjunto	subset
+combinatoria	combinatorics
+permutación	permutation
+varianza	variance
+desviación estándar	standard deviation
+esfera	sphere
+cubo	cube
+diagonal	diagonal
+inverso	inverse
+contrario	inverse
+positivo	positive
+imán	magnet
+péndulo	pendulum
+resorte	spring
+choque	collision
+colisión	collision
+relatividad	relativity
+cuanto	quantum
+cuántico	quantum
+fotón	photon
+termodinámica	thermodynamics
+incertidumbre de la medida	uncertainty
+laboratorio	laboratory
+recursión	recursion
+recursivo	recursion
+booleano	boolean
+valor de verdad	boolean
+pila	stack
+complejidad	complexity
+definición	definition
+vértice	vertex

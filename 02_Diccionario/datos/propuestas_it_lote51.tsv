@@ -1,0 +1,46 @@
+owee	espanol	ingles	contexto	seccion
+# Lote 51 (propuesta): vocabulario de matematicas, fisica, programacion y ensenanza. Solo compuestos de raices existentes.
+banu-fese	entero / número entero (número completo)	integer	Matemáticas	Matemáticas
+kebu-banu	múltiplo (número de multiplicación)	multiple	Matemáticas	Matemáticas
+faku-banu	divisor (número de división)	divisor	Matemáticas	Matemáticas
+selo-loka	circunferencia (línea del círculo)	circumference	Matemáticas	Matemáticas
+selo-dase	diámetro (distancia del círculo)	diameter	Matemáticas	Matemáticas
+fese-mede	perímetro (medida del límite)	perimeter	Matemáticas	Matemáticas
+se-tora	paralelo (misma dirección)	parallel	Matemáticas	Matemáticas
+kare-tora-telo	ángulo recto / perpendicular (cambio de dirección correcto)	right angle	Matemáticas	Matemáticas
+se-dore	simetría (forma igual)	symmetry	Matemáticas	Matemáticas
+tare-soma	teorema (idea verdadera)	theorem	Matemáticas	Matemáticas
+soma-reka	proposición (idea comunicada)	proposition	Matemáticas	Matemáticas
+tare-loke-pema	demostrar / demostración (dar a ver la verdad)	to prove	Matemáticas	Matemáticas
+pado-tare	axioma / postulado (verdad del comienzo)	axiom	Matemáticas	Matemáticas
+ke-soma	hipótesis / conjetura (idea condicional)	hypothesis	Matemáticas	Matemáticas
+mata-banu	determinante (número de la matriz)	determinant	Matemáticas	Matemáticas
+se-no-rebo	desigualdad / inecuación (expresión sin igualdad)	inequality	Matemáticas	Matemáticas
+teda-seta	polinomio (conjunto de términos)	polynomial	Matemáticas	Matemáticas
+loka-rata	pendiente (razón de la línea)	slope	Matemáticas	Matemáticas
+se-palo	intersección / parte común (parte igual)	intersection	Matemáticas	Matemáticas
+seta-palo	subconjunto (parte del conjunto)	subset	Matemáticas	Matemáticas
+raga-bema	combinatoria (cantidad de órdenes)	combinatorics	Matemáticas	Matemáticas
+raga-telo	permutación (cambio de orden)	permutation	Matemáticas	Matemáticas
+desa-mede	varianza (medida de la dispersión)	variance	Matemáticas	Matemáticas
+desa-mede-raku	desviación estándar (raíz de la medida de dispersión)	standard deviation	Matemáticas	Matemáticas
+selo-bola	esfera (círculo con volumen)	sphere	Matemáticas	Matemáticas
+se-kado-bola	cubo (volumen de lados iguales)	cube	Matemáticas	Matemáticas
+kado-pota-loka	diagonal (línea entre esquinas)	diagonal	Matemáticas	Matemáticas
+balo-dare	inverso / contrario (hacer lo contrario)	inverse	Matemáticas	Matemáticas
+pa-cho	positivo (más que cero)	positive	Matemáticas	Matemáticas
+magu-kema	imán (objeto del magnetismo)	magnet	Física	Física
+kelo-duma-kema	péndulo (objeto del movimiento cíclico)	pendulum	Física	Física
+lema-kema	resorte (objeto elástico)	spring	Física	Física
+tada-faro	choque / colisión (contacto con fuerza)	collision	Física	Física
+pose-rela	relatividad (relación entre posiciones)	relativity	Física	Física
+kedo-palo	cuanto / cuántico (parte unitaria)	quantum	Física	Física
+salo-kedo	fotón (unidad de luz)	photon	Física	Física
+shome-enu	termodinámica (calor y energía)	thermodynamics	Física	Física
+mede-sufugo	incertidumbre de la medida (medida quizás)	uncertainty	Física	Física
+lare-dare-kuma	laboratorio (casa del experimento)	laboratory	Física	Física
+gade-kelo	recursión / recursivo (ciclo sobre sí mismo)	recursion	Programación	Programación
+tare-bado	booleano / valor de verdad (valor verdadero o falso)	boolean	Programación	Programación
+go-seta	pila (conjunto apilado)	stack	Programación	Programación
+dema-bema	complejidad (cantidad de dificultad)	complexity	Programación	Programación
+karo-fese	definición (límite de la comprensión)	definition	Enseñanza	Enseñanza
